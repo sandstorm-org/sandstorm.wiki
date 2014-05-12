@@ -2,11 +2,16 @@
 
 This tutorial will show you how to port an app to [Sandstorm](https://sandstorm.io) in five minutes.
 
+A Sandstorm application package includes the entire userspace needed to run your app, including all binaries, libraries, modules, etc. Normally, figuring out exactly what to put in a package could be tedious. Sandstorm makes it easy by employing a trick: it watches your server running on your development machine and pulls in all the files the server uses.
+
+Let's walk through an example.
+
 ## Prerequisites
 
 * Install Linux. Kernel version 3.12 or later. [Ubuntu](http://ubuntu.com) 14.04 is sufficient.
 * Install Sandstorm: `curl https://install.sandstorm.io | bash`
   * You will use this local Sandstorm server for development, so make sure it's running.
+  * Make sure to make yourself a member of the server's group, usually called `sandstorm`.
   * Be sure to choose "yes" when asked if you want to install the dev tools.
 
 ## Steps
@@ -64,10 +69,52 @@ This will build `my-app.spk` for distribution. You can upload this to any Sandst
 
 ### That's it
 
-Pretty easy, huh?
+Not so hard, was it?
 
-## WTF you're just pulling files off my hard drive?!!?!?!!1
+## Tips and Tricks
 
-Yes. A Sandstorm package must include all of the userspace files needed to run your server, including binaries, libraries, modules, shared data files, etc. The easiest way to find out what needs to be in your package is for Sandstorm to watch your app as it runs.
+### Reproducible builds
 
-That said, a serious project with multiple engineers will want something more hermetic and reproducible. By editing `sandstorm-pkgdef.capnp`, you can tell Sandstorm not to look for files on your actual host system, but rather look in some other directory that you set up yourself. So, you could create a clean "chroot" environment inside a separate directory, then tell Sandstorm to look for files there. The details of how to set up chroot environments are beyond the scope of this document, but are already widely-understood and not specific to Sandstorm; just Google it. :)
+The approach described above of copying files directly off your development machine is great for getting up-and-running quickly, but not great for long-term maintenance. As your project gets more serious, you'll want to think about setting up a hermetic build environment that other developers can easily reproduce.
+
+By editing `sandstorm-pkgdef.capnp`, you can tell Sandstorm not to look for files on your actual host system, but rather look in some other directory that you set up yourself. So, you could create a clean "chroot" environment inside a separate directory, then tell Sandstorm to look for files there. The details of how to set up chroot environments are beyond the scope of this document, but are already widely-understood and not specific to Sandstorm. [Try Googling it.](https://www.google.com/search?q=creating+a+chroot+environment)
+
+### Testing updates
+
+When you later make changes to your app, you can test it against existing data created with an older version. Whenever you run `spk dev`, the development version of the app will temporarily override any installed version, even when opening preexisting files.
+
+### Keyrings
+
+Your app package is cryptographically signed (using Ed25519, if you care). The public key acts as the application's global ID. All packages signed with the same key represent different releases of the same app.
+
+When you ran `spk init`, Sandstorm created a new keypair for you. You can see your app's ID in `sandstorm-pkgdef.capnp`. The corresponding private key was placed on your Sandstorm keyring, which by default is stored at `$HOME/.sandstorm-keyring`. You need to keep this file safe! If you lose it, you won't be able to build updates of your app, and if someone steals it, they'll be able to publish updates for your app.
+
+When running in dev mode (`spk dev`), the keyring is not actually needed. Since you're publishing on a local server over which you have complete control anyway, the server just trusts the ID you give it. This means that you need not distribute your private key to every developer working on your app. Only the person building releases needs to have the key.
+
+Keyrings can be merged by concatenating them (with plain old `cat`). To pull specific keys out of your keyring to send to people, use the `spk getkey` command (type `spk help getkey` for usage information).
+
+Currently, keyrings are not encrypted, which means they are vulnerable to any software running under your user account. This is probably bad and will be improved eventually, though in general if you have malware running as yourself then you're pretty screwed already.
+
+### What makes a good Sandstorm app?
+
+Not every web app makes sense as a Sandstorm app. Sandstorm is specifically intended for apps that store data which is logically owned by users. Each instance of an app is owned by an individual end user -- _not_ the app's developer. The user may share their instance with other users and collaborate, but ultimately each instance belongs to an individual.
+
+Things that make sense as Sandstorm apps:
+* Document editors, spreadsheets, and similar content creation.
+* E-mail/chat/communications.
+* Calendars, to-do lists, personal task management.
+* RSS readers.
+* Personal file/media storage.
+* Blogging apps (including microblogging).
+* Personal profiles.
+* Federated social networks.
+
+Things that do not make sense as Sandstorm apps:
+* Public search engines.
+* News portals.
+* Large discussion forums (although a federated forum where each user owns the threads they created could make sense).
+* Content distribution services.
+* Storefronts.
+* Centralized social networks.
+
+Users can create multiple instances of any app they install. Each instance is, by default, isolated from the others, and can be independently shared. Apps should strive to implement instances with a level of granularity that makes sharing make sense. For example, a document editor app should host every document in a separate instance, so that users can use the Sandstorm platform's sharing features to share access to their documents.
