@@ -12,7 +12,7 @@ Let's walk through an example.
 * Install Sandstorm: `curl https://install.sandstorm.io | bash`
   * You will use this local Sandstorm server for development, so make sure it's running.
   * Make sure to make yourself a member of the server's group, usually called `sandstorm`.
-  * Be sure to choose "yes" when asked if you want to install the dev tools.
+    You may have to log out and back in before this takes effect.
 
 ## Steps
 
