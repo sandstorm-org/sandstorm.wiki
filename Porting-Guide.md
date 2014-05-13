@@ -53,6 +53,14 @@ This command temporarily registers your app with your locally-installed Sandstor
 
 While in dev mode, make sure to test _all_ of the features of your app. Sandstorm is watching what your app does and is making a list of all of your app's runtime dependencies, so it can make a package out of them. If you fail to test in dev mode, it might not work in production.
 
+If you need to see your app's console output, you can find it in:
+
+    /opt/sandstorm/var/sandstorm/grains/$GRAIN_ID/log
+
+where `$GRAIN_ID` is the long random string you see in the URL when using an instance of the app. Also, it may be useful to check the Sandstorm server's main log in:
+
+    /opt/sandstorm/var/log/sandstorm.log
+
 When done, press `Ctrl+C` at your terminal to exit dev mode.
 
 ### Inspect the file list
