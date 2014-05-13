@@ -67,9 +67,9 @@ Type:
 
 This will build `my-app.spk` for distribution. You can upload this to any Sandstorm server by going to the `/install` URL.
 
-### That's it
+### Tell us about it
 
-Not so hard, was it?
+If you ported a cool app to Sandstorm, [we want to know about it](https://groups.google.com/group/sandstorm-dev)! We may even put your app on the [app list](https://sandstorm.io/apps).
 
 ## Tips and Tricks
 
