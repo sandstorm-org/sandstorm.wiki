@@ -39,7 +39,7 @@ In your app's source directory, type:
 
     spk init -p 10000 -- node main.js
 
-This tells Sandstorm that the command to start your app is `node main.js` and that it can then connect to the HTTP interface on 10000.
+This tells Sandstorm that the command to start your app is `node main.js` and that it can then connect to the HTTP interface on port 10000.
 
 This command will write the file `sandstorm-pkgdef.capnp` capturing the new configuration. Feel free to open it up and see what has been written. You can adjust a lot of things here.
 
