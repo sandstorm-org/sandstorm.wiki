@@ -51,17 +51,15 @@ Again in your package directory, type:
 
 This command temporarily registers your app with your locally-installed Sandstorm server. If you browse to your server and look at your files menu, you'll now see that your app is available there and you can create a new instance. Do so, and make sure it works.
 
-While in dev mode, make sure to test _all_ of the features of your app. Sandstorm is watching what your app does and is making a list of all of your app's runtime dependencies, so it can make a package out of them. If you fail to test in dev mode, it might not work in production.
+While in dev mode, make sure to test _all_ of the features of your app. Sandstorm is watching what your app does and is making a list of all of your app's runtime dependencies, so it can make a package out of them. If you don't test a feature in dev mode, it might not work in production.
 
-If you need to see your app's console output, you can find it in:
+Your app's console (debug) output can be viewed by clicking the wrench icon in the top bar.
 
-    /opt/sandstorm/var/sandstorm/grains/$GRAIN_ID/log
-
-where `$GRAIN_ID` is the long random string you see in the URL when using an instance of the app. Also, it may be useful to check the Sandstorm server's main log in:
+Sometimes, it may also be useful to check the Sandstorm server's main log. This is found in:
 
     /opt/sandstorm/var/log/sandstorm.log
 
-When done, press `Ctrl+C` at your terminal to exit dev mode.
+When done testing, press `Ctrl+C` at your terminal to exit dev mode.
 
 ### Inspect the file list
 
