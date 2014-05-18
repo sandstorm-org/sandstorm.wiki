@@ -55,7 +55,7 @@ While in dev mode, make sure to test _all_ of the features of your app. Sandstor
 
 Your app's console (debug) output can be viewed by clicking the wrench icon in the top bar.
 
-Sometimes, it may also be useful to check the Sandstorm server's main log. This is found in:
+If something is not working and your own debug logs aren't helping, you may also want to check the Sandstorm server's main logs in:
 
     /opt/sandstorm/var/log/sandstorm.log
 
