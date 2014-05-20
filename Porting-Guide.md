@@ -63,7 +63,9 @@ When done testing, press `Ctrl+C` at your terminal to exit dev mode.
 
 ### Inspect the file list
 
-The `spk` tool has created a text file called `sandstorm-files.list` listing all the files used by your app. Open it in a text editor and verify that it looks reasonable. You may in particular want to verify that it hasn't pulled in any personal files from your system, although the default configuration hides `/home`, `/etc`, and `/var` which should stop most leaks. If any files look wrong, you should remove them from the list, and then edit `sandstorm-pkgdef.capnp` to list those files as "hidden" so that they don't get re-added to the list the next time you run in dev mode. You should probably also re-run `spk dev` and test your app again.
+The `spk` tool has created a text file called `sandstorm-files.list` listing all the files used by your app. Open it in a text editor and verify that it looks reasonable. You may in particular want to verify that it hasn't pulled in any personal files from your system, although the default configuration hides `/home` and `/var` which should stop most leaks. If any files look wrong, you should remove them from the list, and then edit `sandstorm-pkgdef.capnp` to list those files as "hidden" so that they don't get re-added to the list the next time you run in dev mode. You should probably also re-run `spk dev` and test your app again.
+
+Pay particular attention to files taken from `/etc`. Unfortunately, many apps rely on configuration found it `/etc` for basic operation, but files in `/etc` are often fairly specific to your host system and thus may not belong in your app package. If you want to override a file from `/etc` that your app needs, simply create at `etc` directory in your source tree and put a different version of the file there. The default `sandstorm-pkgdef.capnp` maps `.` over `/`, so it will prefer `./etc/foo` over `/etc/foo` to satisfy a requirement for `etc/foo`.
 
 ### Build your package
 
