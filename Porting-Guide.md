@@ -8,7 +8,7 @@ Let's walk through an example.
 
 ## Prerequisites
 
-* Install Linux. Kernel version 3.12 or later. [Ubuntu](http://ubuntu.com) 14.04 is sufficient.
+* Install Linux. Kernel version 3.13 or later. [Ubuntu](http://ubuntu.com) 14.04 is sufficient.
 * Install Sandstorm: `curl https://install.sandstorm.io | bash`
   * You will use this local Sandstorm server for development, so make sure it's running.
   * Make sure to make yourself a member of the server's group, usually called `sandstorm`.
