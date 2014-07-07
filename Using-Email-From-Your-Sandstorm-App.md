@@ -68,6 +68,7 @@ email = req.email
 # only getUserAddress() or the grain's public address are allowed here
 # use setattr to deal with 'from' being a reserved keyword in Python
 setattr(email, 'from', email_cap.getUserAddress().wait())
+email.to = {address: 'example@example.com'}
 email.subject = 'Example e-mail'
 email.text = 'This is an example e-mail'
 
