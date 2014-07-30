@@ -14,7 +14,16 @@ Let's walk through an example.
   * Make sure to make yourself a member of the server's group, usually called `sandstorm`.
     You may have to log out and back in before this takes effect.
 
-## Steps
+## Framework-specific tools
+
+We have built specialized tools to make it extra-easy to port apps written using certain web frameworks:
+
+* [Meteor](https://meteor.com): Use [meteor-spk](https://github.com/sandstorm-io/meteor-spk).
+* (more soon!)
+
+Even if your framework is listed above, you should still read everything on this page as well in order to better understand Sandstorm.
+
+## Generic steps
 
 ### Write an app
 
