@@ -8,11 +8,19 @@ Let's walk through an example.
 
 ## Prerequisites
 
+If you run Linux:
+
 * Install Linux. Kernel version 3.13 or later. [Ubuntu](http://ubuntu.com) 14.04 is sufficient.
 * Install Sandstorm: `curl https://install.sandstorm.io | bash`
   * You will use this local Sandstorm server for development, so make sure it's running.
   * Make sure to make yourself a member of the server's group, usually called `sandstorm`.
     You may have to log out and back in before this takes effect.
+
+If you run Mac OS, or another platform supported by Vagrant:
+
+* Install [Vagrant](https://www.vagrantup.com/) for your operating system.
+* Do a `git clone` of the Sandstorm github repository, then run
+* `vagrant up`, and the system will configure itself.
 
 ## Framework-specific tools
 
