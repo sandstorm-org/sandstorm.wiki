@@ -5,5 +5,3 @@ Docs on the Sandstorm Wiki:
 * [E-mail guide](Using-Email-From-Your-Sandstorm-App): Learn how to write an app that sends and receives e-mail.
 * [E-mail configuration guide](Configuring-your-server-for-email): Learn how to configure your Sandstorm instance to support e-mail.
 * [Exporting HTTP APIs](Exporting-HTTP-APIs): Learn how to write an app that exports an HTTP-based API to the world, e.g. to allow integration with a mobile client app, server-to-server requests, and more.
-
-
