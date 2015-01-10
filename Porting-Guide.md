@@ -31,6 +31,21 @@ We have built specialized tools to make it extra-easy to port apps written using
 
 Even if your framework is listed above, you should still read everything on this page as well in order to better understand Sandstorm.
 
+### Framework-specific gotchas:
+
+python can't getpwuid(1000) under spk dev
+http://bugs.python.org/issue10496
+
+This can be worked around by defining the HOME environment variable, since all it's trying to do is find the user's home directory from its uid.
+
+```
+ environ = [
+      # Note that this defines the *entire* environment seen by your app.
+      (key = "PATH", value = "/usr/local/bin:/usr/bin:/bin"),
+      (key = "HOME", value = "/var")
+    ]
+```
+
 ## Generic steps
 
 ### Write an app
