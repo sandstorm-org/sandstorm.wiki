@@ -22,29 +22,15 @@ If you run Mac OS, or another platform supported by Vagrant:
 * Do a `git clone` of the Sandstorm github repository, then run
 * `vagrant up`, and the system will configure itself.
 
-## Framework-specific tools
+## Framework-specific tools/guides
 
-We have built specialized tools to make it extra-easy to port apps written using certain web frameworks:
+For some frameworks, we have special tools and/or guides to help you port apps more easily:
 
 * [Meteor](https://meteor.com): Use [meteor-spk](https://github.com/sandstorm-io/meteor-spk).
-* (more soon!)
+* Python: See [[Python]].
+* (more soon)
 
 Even if your framework is listed above, you should still read everything on this page as well in order to better understand Sandstorm.
-
-### Framework-specific gotchas:
-
-python can't getpwuid(1000) under spk dev
-http://bugs.python.org/issue10496
-
-This can be worked around by defining the HOME environment variable, since all it's trying to do is find the user's home directory from its uid.
-
-```
- environ = [
-      # Note that this defines the *entire* environment seen by your app.
-      (key = "PATH", value = "/usr/local/bin:/usr/bin:/bin"),
-      (key = "HOME", value = "/var")
-    ]
-```
 
 ## Generic steps
 
