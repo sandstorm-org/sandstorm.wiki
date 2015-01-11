@@ -2,6 +2,8 @@
 
 This page is a stub. Eventually it will contain a tutorial on how to use Python in a Sandstorm app. (Want to contribute? Edit this page!)
 
+For general information about porting apps in any language, see [[PortingGuide]].
+
 ## Gotchas
 
 Due to a [bug in Python](http://bugs.python.org/issue10496), an exception will be thrown at startup if Python can't determine the current uid's home directory. In general, the concept of a "home directory" does not make sense in Sandstorm.
