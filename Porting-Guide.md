@@ -28,6 +28,7 @@ For some frameworks, we have special tools and/or guides to help you port apps m
 
 * [Meteor](https://meteor.com): Use [meteor-spk](https://github.com/sandstorm-io/meteor-spk).
 * Python: See [[Python]].
+* Pure-client/browser-side: (e.g. [Unhosted](https://unhosted.org)-style) See [[Pure client apps]].
 * (more soon)
 
 Even if your framework is listed above, you should still read everything on this page as well in order to better understand Sandstorm.
