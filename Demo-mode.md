@@ -1,6 +1,6 @@
 # Demo mode
 
-This page documents some features of the Sandstorm demo mode, whose code exists in the main Sandstorm repository.
+This page documents some features of the Sandstorm demo mode, which is the mode in which [demo.sandstorm.io](https://demo.sandstorm.io) runs. The code for demo mode is in the main Sandstorm repository but usually is not enabled.
 
 ## Purpose of demo mode
 
@@ -10,11 +10,13 @@ A secondary purpose, the code for which is not yet fully implemented, is to enab
 
 ## Data deletion
 
-Data is in fact deleted periodically. To learn about how, read the [code implementing the demo](https://github.com/sandstorm-io/sandstorm/blob/master/shell/shared/demo.js).
+A demo user and their data is deleted one hour after the user is created. To learn about how, read the [code implementing the demo](https://github.com/sandstorm-io/sandstorm/blob/master/shell/shared/demo.js).
 
 At the time of writing, the period of data deletion is not configurable.
 
 ## Enabling demo mode
+
+Demo mode is mainly intended to run on [demo.sandstorm.io](https://demo.sandstorm.io), since the purpose is to show you what Sandstorm looks like before you've installed it. That said, you can enable it on your own installation.
 
 To enable demo mode, add the following line to `sandstorm.conf`:
 
