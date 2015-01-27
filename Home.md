@@ -6,4 +6,4 @@ Docs on the Sandstorm Wiki:
 * [E-mail configuration guide](Configuring-your-server-for-email): Learn how to configure your Sandstorm instance to support e-mail.
 * [Exporting HTTP APIs](Exporting-HTTP-APIs): Learn how to write an app that exports an HTTP-based API to the world, e.g. to allow integration with a mobile client app, server-to-server requests, and more.
 * [Demo mode](Demo-mode): Learn about Sandstorm platform's "demo" mode, its features, and security considerations.
-* [Frequently Asked Questions for self-hosters](Self-hosting FAQ): Learn about common solutions, explanations, and questions from people who run Sandstorm on their own servers.
+* [Frequently Asked Questions for self-hosters](Self-hosting-FAQ): Learn about common solutions, explanations, and questions from people who run Sandstorm on their own servers.
