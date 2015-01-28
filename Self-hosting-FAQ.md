@@ -40,3 +40,15 @@ Another problem with password login is that it makes federation more complicated
 For now, by relying on Google and Github for login, we get top-notch security and straightforward federated authentication with very little work. This lets Sandstorm be focused on what it's good at. (We could add Twitter, Facebook, etc. login as well, but we are worried about people forgetting which one they used and ending up with multiple accounts.)
 
 We don't want things to stay this way forever. One way to address this is by building GPG login so you can create an account based on your public key. We're tracking that in [this issue](https://github.com/sandstorm-io/sandstorm/issues/220).
+
+## Why do I see an error when I try to launch an app, even when the Sandstorm interface works fine?
+
+When Sandstorm seems to be working fine, you might find that launching an instance of an app (in Sandstorm terms, a "grain") gives you a browser error window. For example you might see this error screen:
+
+![Unable to resolve, screenshot in Chromium](http://rose.makesad.us/~paulproteus/tmp/unable-to-resolve.png)
+
+even when the app management interface seems to work fine:
+
+![Skinny Sandstorm admin interface, showing your app instance](http://rose.makesad.us/~paulproteus/tmp/works-fine.png)
+
+The issue here is that Sandstorm runs each app on a unique, temporary subdomain, so you need to have wildcard DNS set up properly. See also [this issue in our repository](https://github.com/sandstorm-io/sandstorm/issues/114).
