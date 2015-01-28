@@ -28,6 +28,7 @@ For some frameworks, we have special tools and/or guides to help you port apps m
 
 * [Meteor](https://meteor.com): Use [meteor-spk](https://github.com/sandstorm-io/meteor-spk).
 * Python: See [[Python]].
+* Ruby on Rails: See [[Ruby on Rails]].
 * Pure-client/browser-side: (e.g. [Unhosted](https://unhosted.org)-style) See [[Pure client apps]].
 * (more soon)
 
