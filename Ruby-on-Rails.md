@@ -84,7 +84,7 @@ To cleanly separate concerns,
 we recommend that you start a new Git repository
 that brings in the original project as a subdirectory.
 For example, in our Lobsters port,
-we created a [new repo](https://github.com/dwrensha/lobsters)
+we created a [new repo](https://github.com/dwrensha/lobsters-sandstorm)
 called "lobsters-sandstorm",
 containing a [Makefile](https://github.com/dwrensha/lobsters-sandstorm/blob/master/Makefile)
 with a recipe that `git clone`s our
