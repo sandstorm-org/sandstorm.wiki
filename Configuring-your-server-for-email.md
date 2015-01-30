@@ -59,7 +59,7 @@ nginx requires that you provide an authentication handler for all SMTP proxies. 
         server_name localhost;
 
         location /fake-smtp-auth {
-            add_header Auth-Server 128.0.0.1;
+            add_header Auth-Server 127.0.0.1;
             add_header Auth-Port 30025;
             return 200;
         }
