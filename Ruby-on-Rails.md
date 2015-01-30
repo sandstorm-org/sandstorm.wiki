@@ -277,7 +277,7 @@ environment variables.
 
 If you're feeling particularly ambitious, you could
 try to eliminate entirely your app's runtime dependency on Bundler,
-as discussed in (this blog post)[http://andre.arko.net/2014/06/27/rails-in-05-seconds/].
+as discussed in [this blog post](http://andre.arko.net/2014/06/27/rails-in-05-seconds/).
 Perhaps we Sandstorm developers should develop our own tools
 that statically does what Bundler.setup and Bundler.require do dynamically.
 
