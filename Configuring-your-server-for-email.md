@@ -22,7 +22,7 @@ Sandstorm's SMTP server runs on port 30025, and is intended to sit behind a reve
         ssl_certificate /etc/keys/my-ssl.crt;
         ssl_certificate_key /etc/keys/my-ssl.key;
         ssl_session_timeout 5m;
-        ssl_protocols SSLv3 TLSv1 TLSv1.1 TLSv1.2;
+        ssl_protocols TLSv1 TLSv1.1 TLSv1.2;
         ssl_ciphers ECDH+AESGCM:DH+AESGCM:ECDH+AES256:DH+AES256:ECDH+AES128:DH+AES:ECDH+3DES:DH+3DES:RSA+AESGCM:RSA+AES:RSA+3DES:!aNULL:!MD5:!DSS;
         ssl_prefer_server_ciphers on;
 
