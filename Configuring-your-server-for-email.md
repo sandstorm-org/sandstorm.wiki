@@ -67,10 +67,6 @@ nginx requires that you provide an authentication handler for all SMTP proxies. 
 
 ### Outgoing SMTP
 
-All you need to do is set `MAIL_URL` in sandstorm.conf (by default at `/opt/sandstorm/sandstorm.conf`) to a working SMTP server that will accept e-mails with the SMTP envelope's bounce address set to your grain's local address. If running at home, you can usually use your ISP's SMTP server. Otherwise, [Sendgrid](https://sendgrid.com/) and [Mailgun](http://www.mailgun.com/) also provide such services. Set the `MAIL_URL` like so:
+All you need to do is set `MAIL_URL` in sandstorm.conf (by default at `/opt/sandstorm/sandstorm.conf`) to a working SMTP server that will accept e-mails with the SMTP envelope's bounce address set to your grain's local address. If running at home, you can usually use your ISP's SMTP server. Otherwise, [Sendgrid](https://sendgrid.com/), [Mailgun](http://www.mailgun.com/), and [Mandrill](http://mandrill.com/) also provide such services, some with free tiers. Set the `MAIL_URL` like so:
 
     MAIL_URL=smtp://USERNAME:PASSWORD@SMTP_HOST:SMTP_PORT
-
-Of those two third-party email options for sending, Sendgrid costs money (as at 2015-01-30, USD 9.95/mo) and Mailgun has a freemium setup where the free option is 10,000 emails per month, which is better suited to the self-hoster. Mailgun will lead you through setting up your DNS records with copy/paste entries and interactive buttons for checking the status of your particular DNS records.
-
-Given that you already need a domain name, [ClouDNS](https://cloudns.net/) is a simple and free choice for DNS. You can use it for up to three free domains and it supports wild card DNS and cronjobs for dynamic url updates. In the end, your domain name is 10-15$/yr and everything else is without any cost beyond what you already pay for your internet connection.
