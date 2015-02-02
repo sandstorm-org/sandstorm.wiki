@@ -95,9 +95,13 @@ Type:
 
 This will build `my-app.spk` for distribution. You can upload this to any Sandstorm server by going to the `/install` URL.
 
-### Tell us about it
+### Publish your app
 
-If you ported a cool app to Sandstorm, [we want to know about it](https://groups.google.com/group/sandstorm-dev)! We may even put your app on the [app list](https://sandstorm.io/apps).
+If you ported a cool app to Sandstorm, [we want to know about it](https://groups.google.com/group/sandstorm-dev)!
+
+You can submit your app to the [app list](https://sandstorm.io/apps) by submitting a pull request on our [website repo](https://github.com/sandstorm-io/sandstorm-website/blob/master/apps/index.html). You can get your data-app-id from your `sandstorm-pkgdef.capnp` file, and you can get your data-package-id by running the following command:
+
+    sha256sum package.spk | head -c 32; echo
 
 ## Tips and Tricks
 
