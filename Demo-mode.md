@@ -36,4 +36,9 @@ At that URL, we show a screen to the visitor indicating that their data will van
 
 This hinges on the app named by `appId` being installed on the server.
 
-An easy way to find an app's ID is to look in the `data-app-id` attribute on https://sandstorm.io/apps/. Another way is to download the SPK file, and run `spk unpack` on it; the value it prints out is the app's ID.
+Your app's ID can be found near the top of the package definition file (`sandstorm-pkgdef.capnp`), where it will be defined something like this:
+
+    const pkgdef :Spk.PackageDefinition = (
+      id = "nqmcqs9spcdpmqyuxemf0tsgwn8awfvswc58wgk375g4u25xv6yh",
+
+To find the ID of an already-built `.spk` package, run `spk unpack` on it; it will print the ID to the console. For apps on the [Sandstorm app list](https://sandstorm.io/apps/), you can also look at the `data-app-id` attribute on the "install" button.
