@@ -36,4 +36,4 @@ At that URL, we show a screen to the visitor indicating that their data will van
 
 This hinges on the app named by `appId` being installed on the server.
 
-An easy to find an app's ID is to look in the `data-app-id` attribute on https://sandstorm.io/apps/. Another way is to run `spk unpack`; the value it prints out is the app's ID.
+An easy way to find an app's ID is to look in the `data-app-id` attribute on https://sandstorm.io/apps/. Another way is to run `spk unpack`; the value it prints out is the app's ID.
