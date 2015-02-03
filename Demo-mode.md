@@ -23,3 +23,17 @@ To enable demo mode, add the following line to `sandstorm.conf`:
 ```
 ALLOW_DEMO_ACCOUNTS=true
 ```
+
+## App demos
+
+When a Sandstorm instance allows demo accounts, a visitor can surf to:
+
+`/appdemo/:appId`
+
+(where `appId` is the key ID of an app installed on that server).
+
+At that URL, we show a screen to the visitor indicating that their data will vanish in a hour. When they click on the "Try appName" button, they find themselves in a working instance of the app.
+
+This hinges on the app named by `appId` being installed on the server.
+
+An easy to find an app's ID is to look in the `data-app-id` attribute on https://sandstorm.io/apps/. Another way is to run `spk unpack`; the value it prints out is the app's ID.
