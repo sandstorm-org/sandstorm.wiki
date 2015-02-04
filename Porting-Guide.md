@@ -105,6 +105,10 @@ You can submit your app to the [app list](https://sandstorm.io/apps) by submitti
 
 ## Tips and Tricks
 
+### Accessing external resources
+
+By default, your app does not have network access, even on the server side. It can only answer HTTP request from the user. If you need access to things in the outside world, you will have to request them through the Sandstorm APIs. Guides for accessing specific kinds of external resources -- including sending outgoing HTTP requests, sending and receiving e-mail, etc. -- can be found [on the wiki](../wiki).
+
 ### Reproducible builds
 
 The approach described above of copying files directly off your development machine is great for getting up-and-running quickly, but not great for long-term maintenance. As your project gets more serious, you'll want to think about setting up a hermetic build environment that other developers can easily reproduce.
