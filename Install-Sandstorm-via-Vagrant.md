@@ -1,10 +1,10 @@
 Developing Sandstorm apps on a Mac
 ====
 
-Sandstorm only runs on LInux, which means if you've got a shiny new Macbook, you've got a couple of options for hacking on Sandstorm, or developing new apps for it.
+Sandstorm only runs on Linux, which means if you've got a shiny new Macbook, you've got a couple of options for hacking on Sandstorm, or developing new apps for it.
 
 1. Dual boot some flavor of Linux (kind of a pain to set up!)
-2. Run a VM on your machine (slow!)
+2. Run a VM on your machine as a desktop app (slow!)
 3. Run a VM on your machine using Vagrant (awesome!)
 
 This page should help you get up and running with Vagrant.
