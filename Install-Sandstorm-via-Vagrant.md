@@ -21,14 +21,14 @@ In addition to getting a pre-configured VM up and running, Vagrant gives you eas
 
 Vagrant works with a bunch of different virtualization systems. VirtualBox is free, and easy to set up on your Mac. So your first two steps:
 
-1. Install [Vagrant](https://www.vagrantup.com/downloads.html), or just `brew install vagrant`
+1. Install [Vagrant](https://www.vagrantup.com/downloads.html), or `brew install vagrant`
 2. Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 
 While that's getting set up, make sure you grab the Sandstorm source files:
 
 ```git clone git@github.com:sandstorm-io/sandstorm.git```
 
-When you've got Virtualbox and Vagrant installed, cd into the sandstorm directory (where you just checked out the source) and run:
+When you've got Virtualbox and Vagrant installed, cd into the sandstorm directory (where you checked out the source) and run:
     
 ```vagrant up```
 
