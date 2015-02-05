@@ -52,7 +52,7 @@ That way you can run `spk` or `meteor-spk` inside of vagrant, and have your app 
 
 ## Some Hacks for Meteor ##
 
-Meteor is awesome, but there's at least one gotcha when trying to run it in Vagrant. After installing Meteor on your Vagrant VM, with the standard meteor installer, and also setting up the `meteor-spk` tool, you'll might run into an issue where `mongodb` refuses to start.
+Meteor is awesome, but there's at least one gotcha when trying to run it in Vagrant. After installing Meteor on your Vagrant VM, with the standard meteor installer, and also setting up the `meteor-spk` tool, you might run into an issue where `mongodb` refuses to start.
 
 There's a weird interaction between `mongodb` and Vagrant's folder sharing. A simple workaround is to mount your `/vagrant/<project-dir>/.meteor/local` folder from somewhere outside of the share. Credit goes to [this post on StackOverflow](http://stackoverflow.com/questions/25712468/cant-create-working-meteor-js-project-on-a-vagrant-box)
 
