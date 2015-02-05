@@ -18,9 +18,7 @@ If you run Linux:
 
 If you run Mac OS, or another platform supported by Vagrant:
 
-* Install [Vagrant](https://www.vagrantup.com/) for your operating system.
-* Do a `git clone` of the Sandstorm github repository, then run
-* `vagrant up`, and the system will configure itself.
+* Follow the [[Install Sandstorm via Vagrant]] guide.
 
 ## Framework-specific tools/guides
 
