@@ -21,7 +21,7 @@ In addition to getting a pre-configured VM up and running, Vagrant gives you eas
 
 ## Getting Started ##
 
-Vagrant works with a bunch of different virtualization systems. VirtualBox is free, and easy to set up on your Mac. So your first two steps:
+Vagrant works with a bunch of different virtualization systems. VirtualBox is free, and easy to set up on your machine. So your first two steps:
 
 1. Install [Vagrant](https://www.vagrantup.com/downloads.html), or `brew install vagrant`
 2. Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
@@ -50,7 +50,7 @@ Make an edit to the `sandstorm/Vagrantfile` to mount your app's directory, or ma
       config.vm.synced_folder "/Users/<username>/<project-dir>", "/vagrant/<project-dir>" # mount my app's directory to /vagrant
 ```
 
-That way you can run `spk` or `meteor-spk` inside of vagrant, and have your app files sync'd with my mac for development.
+That way you can run `spk` or `meteor-spk` inside of vagrant, and have your app files sync'd with my machine for development.
 
 ## Some Hacks for Meteor ##
 
