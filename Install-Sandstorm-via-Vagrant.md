@@ -44,9 +44,11 @@ If you're developing an app for Sandstorm, you might want to mount your app's di
 
 Make an edit to the `sandstorm/Vagrantfile` to mount your app's directory, or make a copy of sandstorm's Vagrant file with similar edits:
 
-```
-config.vm.synced_folder ".", "/vagrant", disabled: true   # disable the default mounting config.vm.synced_folder ".", "/vagrant/sandstorm"         # mount sandstorm to /vagrant/config.vm.synced_folder "/Users/<username>/<project-dir>", "/vagrant/<project-dir>" # mount my app's directory to /vagrant
-```
+~~~
+config.vm.synced_folder ".", "/vagrant", disabled: true   # disable the default mounting 
+config.vm.synced_folder ".", "/vagrant/sandstorm"         # mount sandstorm to /vagrant/
+config.vm.synced_folder "/Users/<username>/<project-dir>", "/vagrant/<project-dir>" # mount my app's directory to /vagrant
+~~~
 
 That way you can run `spk` or `meteor-spk` inside of vagrant, and have your app files sync'd with my machine for development.
 
