@@ -26,13 +26,13 @@ Vagrant works with a bunch of different virtualization systems. VirtualBox is fr
 
 While that's getting set up, make sure you grab the Sandstorm source files:
 
-git clone git@github.com:sandstorm-io/sandstorm.git
+```git clone git@github.com:sandstorm-io/sandstorm.git```
 
 When you've got Virtualbox and Vagrant installed, cd into the sandstorm directory (where you just checked out the source) and run:
     
-    vagrant up
+```vagrant up```
 
-This will go and fetch a simple version of ubuntu, and get it set up for Sandstorm. When it's ready, you can run vagrant ssh to access your box, and start up your sandstorm server.
+This will go and fetch a simple version of Ubuntu, and get it set up for Sandstorm. When it's ready, you can run vagrant ssh to access your box, and start up your sandstorm server.
 
 ## What's Next ##
 
@@ -41,10 +41,12 @@ If you're working on Sandstorm itself, you're in pretty good shape. Vagrant will
 If you're developing an app for Sandstorm, you might want to mount your app's directory as well.
 
 Make an edit to the sandstorm/Vagrantfile to mount your app's directory, or make a copy of sandstorm's Vagrant file with similar edits:
-    
+
+```
       config.vm.synced_folder ".", "/vagrant", disabled: true   # disable the default mounting behavior
       config.vm.synced_folder ".", "/vagrant/sandstorm"         # mount sandstorm to /vagrant/sandstorm  
       config.vm.synced_folder "/Users/<username>/<project-dir>", "/vagrant/<project-dir>" # mount my app's directory to /vagrant
+```
 
 That way you can run spk or meteor-spk inside of vagrant, and have your app files sync'd with my mac for development.
 
@@ -54,6 +56,8 @@ Meteor is awesome, but there's at least one gotcha when trying to run it in Vagr
 
 There's a weird interaction between mongodb and Vagrant's folder sharing. A simple workaround is to mount your /vagrant/<project-dir>/.meteor/local folder from somewhere outside of the share. Credit goes to [this post on StackOverflow](http://stackoverflow.com/questions/25712468/cant-create-working-meteor-js-project-on-a-vagrant-box)
 
+```
 sudo mount --bind /home/vagrant/<project-dir>/.meteor/local/ /vagrant/<project-dir>/.meteor/local/
+```
 
 And you should be able to start up meteor after that!
