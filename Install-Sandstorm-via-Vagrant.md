@@ -42,6 +42,8 @@ If you're working on Sandstorm itself, you're in pretty good shape. Vagrant will
 
 If you're developing an app for Sandstorm, you might want to mount your app's directory as well.
 
+Before you do that, you should `vagrant up` at least once so the provisioning scripts run correctly (or if you're clever, edit the Vagrantfile to move 'em to the right place.)
+
 Make an edit to the `sandstorm/Vagrantfile` to mount your app's directory, or make a copy of sandstorm's Vagrant file with similar edits:
 
 ~~~
