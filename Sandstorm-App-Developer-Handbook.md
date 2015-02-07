@@ -10,7 +10,7 @@ This document serves as a conceptual overview but is not the authoritative sourc
 
 # Change history
 
-* 2014-02-06: Initial version.
+* 2015-02-06: Initial version.
 
 # A great Sandstorm app
 
