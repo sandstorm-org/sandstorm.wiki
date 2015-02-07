@@ -1,9 +1,18 @@
 Docs on the Sandstorm Wiki:
 
+# System overview
+
+* [Sandstorm App Developer Handbook](Sandstorm-App-Developer-Handbook): Read a technical overview of Sandstorm and understand its philosophy on security, app configuration, authentication, and more.
+
+# Technical reference documentation
+
 * [Porting Guide](Porting-Guide): Learn how to port an app to Sandstorm in 5 minutes.
 * [Web Publishing Guide](Publishing-to-the-user's-domain): Learn how to write an app that publishes a public web site to a user's domain name.
 * [E-mail guide](Using-Email-From-Your-Sandstorm-App): Learn how to write an app that sends and receives e-mail.
 * [E-mail configuration guide](Configuring-your-server-for-email): Learn how to configure your Sandstorm instance to support e-mail.
 * [Exporting HTTP APIs](Exporting-HTTP-APIs): Learn how to write an app that exports an HTTP-based API to the world, e.g. to allow integration with a mobile client app, server-to-server requests, and more.
 * [Demo mode](Demo-mode): Learn about Sandstorm platform's "demo" mode, its features, and security considerations.
+
+# Common problems and solutions
+
 * [Frequently Asked Questions for self-hosters](Self-hosting-FAQ): Learn about common solutions, explanations, and questions from people who run Sandstorm on their own servers.
