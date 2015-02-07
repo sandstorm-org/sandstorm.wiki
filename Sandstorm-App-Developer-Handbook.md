@@ -2,6 +2,16 @@ Sandstorm app developer handbook
 
 # About this document
 
+A great Sandstorm app:
+
+* Provides a personal network service
+* Works immediately
+* Is granular
+* Handles access control (but not identity)
+* Is isolated
+* Is maintained in Sandstorm by the community that develops it
+* Is open source software.
+
 This document explains the basic concepts of the Sandstorm platform by example and introduces the goals of the platform. The purpose is to enable you, a person interested in making a web application run on Sandstorm, understand the platform and provide the best experience possible. Before reading this document, we encourage you try Sandstorm, perhaps by visiting https://demo.sandstorm.io/.
 
 The platform is in alpha, so this document is likely to change. We will keep old versions of this document online, and we hope that you will watch this document over time to update your app as the platform updates. There will eventually be API deprecations and backwards-incompatible breakage, though we aim to keep that to a minimum.
@@ -14,17 +24,7 @@ This document serves as a conceptual overview but is not the authoritative sourc
 
 # A great Sandstorm app
 
-A great Sandstorm app:
-
-* Provides a personal network service
-* Works immediately
-* Is granular
-* Handles access control (but not identity)
-* Is isolated
-* Is maintained in Sandstorm by the community that develops it
-* Is open source software.
-
-This section explains what those mean for Sandstorm.
+This section explains each brief bullet-point above in more depth.
 
 ## Provides a personal network service
 
