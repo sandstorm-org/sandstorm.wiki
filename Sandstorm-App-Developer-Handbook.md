@@ -21,6 +21,7 @@ A great Sandstorm app:
 * Is granular
 * Handles access control (but not identity)
 * Is isolated
+* Is maintained in Sandstorm by the community that develops it
 * Is open source software.
 
 This section explains what those mean for Sandstorm.
