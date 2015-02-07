@@ -14,6 +14,17 @@ This document serves as a conceptual overview but is not the authoritative sourc
 
 # A great Sandstorm app
 
+A great Sandstorm app:
+
+* Provides a personal network service
+* Works immediately
+* Is granular
+* Handles access control (but not identity)
+* Is isolated
+* Is open source software.
+
+This section explains what those mean for Sandstorm.
+
 ## Provides a personal network service
 
 Every Sandstorm app provides a service to the person who creates an instance of it. It is initially available to the person who started the instance, and anyone they share it with, and no one else. By focusing on enabling personal computing on the web, Sandstorm aims to enable people to get creative with small apps created for a single purpose, with security provided by the platform.
