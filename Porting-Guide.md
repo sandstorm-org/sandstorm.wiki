@@ -8,17 +8,19 @@ Let's walk through an example.
 
 ## Prerequisites
 
-If you run Linux:
+1. Learn about Sandstorm, if you haven't already.
+  * [Try using Sandstorm](https://demo.sandstorm.io) to get a feel for how it operates.
+  * [[Read the App Developer Handbook|Sandstorm-App-Developer-Handbook]] to understand the higher-level design issues faced by Sandstorm apps.
 
-* Install Linux. Kernel version 3.13 or later. [Ubuntu](http://ubuntu.com) 14.04 is sufficient.
-* Install Sandstorm: `curl https://install.sandstorm.io | bash`
-  * You will use this local Sandstorm server for development, so make sure it's running.
-  * Make sure to make yourself a member of the server's group, usually called `sandstorm`.
-    You may have to log out and back in before this takes effect.
-
-If you run Mac OS, or another platform supported by Vagrant:
-
-* Follow the [[Install Sandstorm via Vagrant]] guide.
+2. Install Sandstorm on your local machine.
+  * If you run Linux:
+    * Install Linux. Kernel version 3.13 or later. [Ubuntu](http://ubuntu.com) 14.04 is sufficient.
+    * Install Sandstorm: `curl https://install.sandstorm.io | bash`
+      * You will use this local Sandstorm server for development, so make sure it's running.
+      * Make sure to make yourself a member of the server's group, usually called `sandstorm`.
+        You may have to log out and back in before this takes effect.
+  * If you run Mac OS, or another platform supported by Vagrant:
+    * Follow the [[Install Sandstorm via Vagrant]] guide.
 
 ## Framework-specific tools/guides
 
