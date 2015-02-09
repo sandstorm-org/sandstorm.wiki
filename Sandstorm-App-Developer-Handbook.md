@@ -1,5 +1,3 @@
-Sandstorm app developer handbook
-
 # About this document
 
 A great Sandstorm app:
@@ -7,7 +5,7 @@ A great Sandstorm app:
 * Provides a personal network service
 * Works immediately
 * Is granular
-* Handles access control (but not identity)
+* Does _not_ implement user accounts or access control
 * Is isolated
 * Is maintained in Sandstorm by the community that develops it
 * Is open source software.
@@ -20,6 +18,7 @@ This document serves as a conceptual overview but is not the authoritative sourc
 
 # Change history
 
+* 2015-02-08: Some clarifications, particularly around access control.
 * 2015-02-06: Initial version.
 
 # A great Sandstorm app
@@ -42,7 +41,7 @@ To provide some examples of the kinds of services an app might provide:
 
 These categories are just examples; there are surely other kinds of apps that people will dream up.
 
-The Sandstorm paradigm of app instances being primarily used by the person who created the instance may require rethinking your app. For example, the administration and editing interface of a blog is a great Sandstorm app, and the person who creates the instance can share it with others, allowing multiple people to edit the blog. The blog can have a public URL (which can change over time), but it always has its private URL within Sandstorm. (See more below on how apps can publish content to the public web.)
+The Sandstorm paradigm of app instances being primarily used by the person who created the instance may require rethinking your app. For example, the administration and editing interface of a blog is a great Sandstorm app, and the person who creates the instance can share it with others, allowing multiple people to edit the blog. Meanwhile, however, the _public_ view of the blog is a completely separate facet of the application accessed through different means. The public site may simply be mapped to a domain separate from the Sandstorm shell, whereas the edit interface is accessed exclusively within the Sandstorm shell. (See more below on how apps can publish content to the public web.)
 
 ## Works immediately
 
@@ -60,29 +59,35 @@ A note about service dependencies: many web applications rely on a  separate dat
 
 Users can always create multiple instances of an app; we call these instances "grains".
 
-Each grain should refer to a discrete collection of data. For example, one instance of an app should contain one blog, or one spreadsheet, or one photo album.
+Each grain should refer to a discrete collection of data. For example, one grain should contain one blog, or one spreadsheet, or one photo album.
 
-When a user wants to share an instance of an app, they copy-paste the URL in their address bar and send it to a friend. In Sandstorm, we call this sharing the grain URL. The grain URL is a random identifier for the instance and is intended to be unguessable.
+When a user wants to share a grain, they copy-paste the URL in their address bar and send it to a friend. In Sandstorm, we call this sharing the grain URL. The grain URL is a random identifier for the instance and is intended to be unguessable. (In the future, Sandstorm's sharing model will become more sophisticated, involving the ability to specify specific users and permissions when sharing, but this is mostly transparent to the app; see next section.)
 
-Choosing the right granularity is an editorial decision made by the person porting the app. For a document or spreadsheet editor, the answer is easy: a grain should contain one document. It could be that for a media gallery application, the best granularity is the a collection of photo albums, rather than one photo itself. For a web-based image editor, the best granularity might be a single image. As a general rule of thumb, a grain should usually represent a "unit of sharing" -- the smallest item that a user may want to share independently of other items. Choosing the finest granularity allows the app author to defer more access control to Sandstorm's code and its user interface. At the extreme end, an app can choose to implement no access control at all, and the data can remain safely behind the grain URL and Sandstorm's other protections. For example, this is how the EtherCalc port works.
+Choosing the right granularity is an editorial decision made by the person porting the app. For a document or spreadsheet editor, the answer is easy: a grain should contain one document. It could be that for a media gallery application, the best granularity is a photo album or a collection of photo albums, rather than one photo itself. For a web-based image editor, the best granularity might be a single image. As a general rule of thumb, a grain should usually represent a "unit of sharing" -- the smallest item that a user may want to share independently of other items. Choosing the finest granularity allows the app author to defer more access control to Sandstorm's code and its user interface. At the extreme end, an app can choose to implement no access control at all, and the data can remain safely behind the grain URL and Sandstorm's other protections. For example, this is how the EtherCalc port works.
 
 For those with a security background, grain URLs are [capability URLs](http://www.w3.org/TR/capability-urls/).
 
-## Handles access control (but not identity)
+## Does _not_ implement user accounts or access control
 
-When a user visits an instance of an app, the Sandstorm platform adds a `X-Sandstorm-User-Id` header to the HTTP request. This means that the app knows the Sandstorm identity of a logged-in user who is visiting the grain.
+When a user visits an instance of an app, the Sandstorm platform adds a `X-Sandstorm-User-Id` header to the HTTP request. This header contains a large hex string identifying the user, so that the app can tell when the same user visits again later.
 
-The app should do whatever preparatory work is required to log the user in, perhaps creating a row in a database table or just making the username visible on the page. Additionally, it should examine `X-Sandstorm-Permissions`; if this is the user that created the instance, Sandstorm provides the value `admin`. The admin should receive full control over the data the app creates. You can see an example of that in the Sandstorm plugin for GNU MediaGoblin. (See the [source code](https://github.com/jparyani/mediagoblin/blob/sandstorm-master/mediagoblin/plugins/sandstorm/views.py#L29).) 
+A second header, `X-Sandstorm-Username`, contains the user's "display name", suitable for identifying this user to other users (but this name can change over time). (Eventually, Sandstorm may also offer other user profile information, like a photo.)
 
-A different logged-in user can visit the grain URL if the owner of the grain sends them a link. At that time, the app will see an X-Sandstorm-User-Id that it has not seen before. It should typically create an account in its user model, whatever that means for the app, and automatically log the user into that account.
+A third header, `X-Sandstorm-Permissions`, specifies the permissions this user has on the particular app instance, such as "read" or "write". These permissions are set through the Sandstorm sharing UI, outside of the app itself, although the app defines what permissions are available in its package definition. (As of this writing, the sharing UI is still in development, but you can use permissions to distinguish between the grain's owner vs. other users. Currently, the owner will always have all defined permissions, whereas other users will have none, so you may simply define a permission called `owner` or `admin` to distinguish.)
+
+With these headers in hand, a Sandstorm app can and should avoid implementing any internal user model. An app should not ask users to log in and should not implement any notion of ACLs (access control lists) or other ways of assigning permissions internally.
+
+For apps which were originally developed outside of Sandstorm where they needed an internal notion of users, the app might already have a "users" table and lots of code built around this. That's OK! In this case, under Sandstorm, the app should automatically do whatever preparatory work is required to log the user in, such as creating a new row in that table. The app should examine `X-Sandstorm-Permissions` to detect the "admin" user, who should receive full control over the data the app creates. You can see an example of that in the Sandstorm plugin for GNU MediaGoblin. (See the [source code](https://github.com/jparyani/mediagoblin/blob/sandstorm-master/mediagoblin/plugins/sandstorm/views.py#L29).) 
+
+A different logged-in user can visit the grain URL if the owner of the grain sends them a link. At that time, the app will see an `X-Sandstorm-User-Id` that it has not seen before. It should typically create an account in its user model, whatever that means for the app, and automatically log the user into that account.
 
 This raises a question: what should the new user be allowed to do? In the future, the Sandstorm platform will provide a user interface where the owner of a grain can set user permissions for instances of an app. For now, though, your app needs to make its own decision about the permissions to grant.  As Sandstorm evolves, apps will be able to expose their own permission levels in the interface; you can read the [full description here](https://github.com/sandstorm-io/sandstorm/blob/master/src/sandstorm/grain.capnp#L179).
 
-For a logged-in user who is not the grain owner, apps have made different decisions. For a collaborative real-time editor like EtherCalc, the maintainer chose to grant total control to all users, so sharing the grain link means total authorization to edit the spreadsheet. By contrast, in the WordPress port, we made the decision to create an account with nearly no permissions. The administrator of the WordPress instance can use WordPress's built-in permissions system to grant higher access.
+For a logged-in user who is not the grain owner, apps have made different decisions. For a collaborative real-time editor like EtherCalc, the maintainer chose to grant total control to all users, so sharing the grain link means total authorization to edit the spreadsheet. By contrast, in the WordPress port, we made the decision to create an account with nearly no permissions. The administrator of the WordPress instance can use WordPress's built-in permissions system to grant higher access. (Again, keep in mind that this is a temporary measure until Sandstorm's own permissions system is complete.)
 
-A totally logged-out user can also visit the grain URL. One reason this can happen is that the owner of a grain sends a link to a friend because they want to collaborate on something. Another reason it might happen is if a secondary user Tweets a link to the document. The app can decide how to react to non-logged-in users visiting the instance. For a blog app, it could make sense to redirect to the public view of the blog, for example. For a collaborative spreadsheet, it could make sense to grant non-logged-in users the same power as the owner of the spreadsheet; this means that a visitor to a spreadsheet should exercise some care in how they share the grain URL.
+A totally logged-out user can also visit the grain URL. One reason this can happen is that the owner of a grain sends a link to a friend because they want to collaborate on something, but that friend doesn't have an account on the server. Another reason it might happen is if a secondary user Tweets a link to the document. The app can decide how to react to non-logged-in users visiting the instance, but usually you should give them the same power as would be granted to a never-before-seen yet logged-in user. Users will often want to collaborate with people who do not have accounts, and forcing collaborators to sign up for an account is often a huge barrier, especially for relatively non-technical users. This does, however, mean that users need to be careful about how they share grain URLs.
 
-For those with a security background, the app handles authorization but not authentication. As an implementation detail, these headers provided by the `sandstorm-http-bridge` tool. Apps can use a Cap'n Proto interface instead of HTTP and run more efficiently; we will document that here later.
+For those with a security background, the app enforces permissions but does not handle authorization (i.e. deciding which permissions to grant) nor authentication. As an implementation detail, these headers are provided by the `sandstorm-http-bridge` tool. Apps can use a Cap'n Proto interface instead of HTTP and run more efficiently; we will document that here later.
 
 ## Is isolated
 
@@ -92,13 +97,15 @@ For outbound network access for now, apps can request various specific network p
 
 For inbound communication, see the discussion below on public API endpoints.
 
-In the future, we plan to mediate this network access through "drivers" for each protocol. Rather than providing a raw interface for underlying protocols like SMTP, we will provide a more abstract representation that allows apps to get their work done very simply. The drivers will respect object-capability discipline, which we hope will make network code easier to write and also make it more secure. The generic  [TCP/IP networking interface definition](https://github.com/sandstorm-io/sandstorm/blob/5758eeeae1f0e9fd918156687a101339065e4e4d/src/sandstorm/ip.capnp) will be part of how we implement more drivers.
+In the future, we plan to mediate this network access through "drivers" for each protocol. Rather than providing a raw interface for underlying protocols like SMTP, we will provide a more abstract representation that allows apps to get their work done very simply. The drivers will respect object-capability discipline, which we hope will make network code easier to write and also make it more secure. The generic [TCP/IP networking interface definition](https://github.com/sandstorm-io/sandstorm/blob/5758eeeae1f0e9fd918156687a101339065e4e4d/src/sandstorm/ip.capnp) will be part of how we implement more drivers.
+
+In the future, when an app wishes to connect to another app or to an external resource through a driver, the app will make a "powerbox" request. The app essentially tells the platform: "I need an endpoint which implements the XYZ API." Sandstorm itself will then display a dialog to the user which helps them choose which endpoint to use. The user may choose another one of their apps on the same server, or may choose to connect to external resources through a driver. Either way, the requesting app will receive a Cap'n Proto object reference representing the endpoint, with which they can then communicate. The platform automatically arranges for the right permissions to be granted on the endpoint the user chooses, so apps do not need to make a separate "permission" request.
 
 ## Is maintained in Sandstorm by the community that develops it
 
 Over the course of 2014, volunteers and Sandstorm staff ported a number of existing open source web applications to Sandstorm to test out the platform, show that it can run a variety of software, and identify changes we need to make to support a wide range of apps.
 
-In the long run, we believe that the person/people maintaining the software itself should maintain the Sandstorm port, too. (We sometimes refer to the software's authors as the "upstream" author of the Sandstorm port.) If you want to port something to Sandstorm, but aren't part of the the main project's community yet, it's OK to go ahead! Do it, and then tell the upstream community about your work. You should join up with the broader community so that the whole community around the project is interested in the Sandstorm port being successful. We're very happy to help connect you with the upstream authors.
+In the long run, we believe that the person/people maintaining the software itself should maintain the Sandstorm port, too. (We sometimes refer to the software's authors as the "upstream" author of the Sandstorm port.) If you want to port something to Sandstorm, but aren't part of the the main project's community yet, it's OK to go ahead! Do it, and then tell both the upstream community and the Sandstorm community about your work. You should join up with the broader community so that the whole community around the project is interested in the Sandstorm port being successful. We're very happy to help connect you with the upstream authors.
 
 ## Is open source software
 
@@ -130,7 +137,7 @@ The key things to know here is that the app should write an HTML tree to /var/ww
 
 ## Apps can expose an external API for authorized users
 
-Sandstorm apps can create API keys. These API keys are bound to a specific user, so when you receive a request via this API, the platform has populated the X-Sandstorm-User-Id header.
+Sandstorm apps can export HTTP APIs for consumption by other servers or client apps, authorized using API keys. These API keys are bound to a specific user, so when you receive a request via this API, the platform has populated the `X-Sandstorm-User-Id` and related headers.
 
 You can [read more on the wiki](https://github.com/sandstorm-io/sandstorm/wiki/Exporting-HTTP-APIs).
 
@@ -172,7 +179,7 @@ Thanks for reading this far!
 
 Sandstorm is currently in alpha, and we are continuously developing it, so some of these details may change. I hope this has been a useful overview of the platform and helps you understand the platform's goals. I'm always eager for feedback; email me at asheesh@sandstorm.io. This handbook is very abbreviated; consider following the links in each section for more detail.
 
-To dig into the design of Sandstorm, read through the [Cap'n Proto protocols that govern how it communicates](https://github.com/sandstorm-io/sandstorm/search?l=cap%27n-proto&q=capnp&utf8=%E2%9C%93) .
+To dig into the design of Sandstorm, read through the [Cap'n Proto protocols that govern how it communicates](https://github.com/sandstorm-io/sandstorm/search?l=cap%27n-proto).
 
 As a developer or app packager, we hope Sandstorm lets you build and share great web-based software. There is lots of great software out there already, and if you port it to Sandstorm, you'll make it easier and safer for others to use.
 
