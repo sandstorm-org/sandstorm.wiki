@@ -245,6 +245,17 @@ module Devise
 end
 ```
 
+And then edit `config/initializers/devise.rb` to have the following block somewhere in `Devise.setup`:
+```ruby
+Devise.setup do |config|
+  ...
+  config.warden do |manager|
+    manager.intercept_401 = false
+    manager.strategies.add(:sandstorm, Devise::Strategies::Sandstorm)
+    manager.default_strategies(:scope => :user).unshift :sandstorm
+  end
+end
+```
 
 ## Boot Time
 
