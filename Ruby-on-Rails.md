@@ -1,6 +1,6 @@
 # Porting Ruby on Rails apps to Sandstorm
 
-## introduction
+## Introduction
 
 This guide collects some wisdom
 gained from working on Sandstorm ports of
@@ -76,9 +76,9 @@ to build Ruby from source, e.g.
 $ rvm install 2.1.5 --disable-binary
 ```
 
-## project setup
+## Project Setup
 
-### directory structure
+### Directory Structure
 
 To cleanly separate concerns,
 we recommend that you start a new Git repository
@@ -90,7 +90,7 @@ containing a [Makefile](https://github.com/dwrensha/lobsters-sandstorm/blob/mast
 with a recipe that `git clone`s our
 [fork of the original Lobsters repo](https://github.com/dwrensha/lobsters).
 
-### symlinks
+### Symlinks
 
 Rails projects have a standard directory structure,
 with subdirectories including `app/`, `config/`, `public/`,
@@ -109,7 +109,7 @@ Note that the `/tmp` directory mounted for apps
 has a limited capacity, currently 16MB per
 app instance.
 
-### database configuration
+### Database Configuration
 
 ActiveRecord conveniently allows us to use SQLite,
 which, for Sandstorm apps, is usually a much better fit
@@ -158,7 +158,7 @@ directly use whatever Ruby binary you need.
 For example, if you are using RBenv and Ruby 2.1.5, this would
 entail adding `/usr/local/rbenv/versions/2.1.5/bin` to your `PATH`.
 
-### session secret
+### Session Secret
 
 To freshly generate a new secret on each
 startup of the app, and pass it in through an environment variable,
@@ -176,7 +176,7 @@ export SECRET_KEY_BASE=`base64 /dev/urandom | head -c 30`
 ```
 
 
-### precompile assets
+### Precompile Assets
 
 Make sure that your `config/environments/production.rb` is configured like this:
 
@@ -198,7 +198,7 @@ should generate assets in `read-only-cache/assets` and `public/assets`.
 
 
 
-## login
+## Login
 
 Sandstorm can handle login for your app.
 It proxies all requests and inserts special headers
@@ -246,7 +246,7 @@ end
 ```
 
 
-## boot time
+## Boot Time
 
 Rails apps are not typically optimized for startup time.
 However, fast startup is very important
@@ -287,7 +287,7 @@ app, you can still edit the code in-place in the `var/sandstorm/apps/<pkdId>`
 directory where it was installed.
 
 
-## miscellany
+## Miscellany
 
 ### Referer header
 
@@ -318,7 +318,7 @@ end
 ```
 
 
-### javascript runtime
+### Javascript Runtime
 
 The execjs gem wants a javascript runtime to exist on startup.
 If you precompile your assets,
@@ -328,7 +328,7 @@ In that case, you can get away with adding an empty `usr/bin/node` file
 to your app, just to appease execjs.
 
 
-### migrations
+### Migrations
 
 Logically, we want to do `rake db:migrate` every time we start up the app,
 but that might be really expensive.
