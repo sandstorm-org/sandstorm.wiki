@@ -53,7 +53,7 @@ A great example of an app working immediately is EtherCalc. When you enter a new
 
 Although we want users of every app to start using the app immediately, some apps are not as familiar as a spreadsheet. For those, the app should provide a clear visual hint as to how to start using it. For example, with the gitweb port, we adjusted the home screen so it tells you exactly how to start pushing to the repository it created. ([Try it on the demo](https://demo.sandstorm.io/appdemo/6va4cjamc21j0znf5h5rrgnv0rpyvh1vaxurkrgknefvj0x63ash).)
 
-A note about service dependencies: many web applications rely on a  separate database, for example. The Sandstorm approach is that each app package is responsible for making sure the app works, which could mean emedding these dependencies. This way, users of an app do not have to think about the complexity of  "provisioning a database" or similar issues, and a compromise of one instance of an app does not lead to other apps' data stores being compromised.
+A note about service dependencies: many web applications rely on a  separate database, for example. The Sandstorm approach is that each app package is responsible for making sure the app works, which could mean embedding these dependencies. This way, users of an app do not have to think about the complexity of  "provisioning a database" or similar issues, and a compromise of one instance of an app does not lead to other apps' data stores being compromised.
 
 ## Is granular
 
