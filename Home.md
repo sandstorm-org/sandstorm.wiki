@@ -7,6 +7,7 @@ Docs on the Sandstorm Wiki:
 # Technical reference documentation
 
 * [Porting Guide](Porting-Guide): Learn how to port an app to Sandstorm in 5 minutes.
+* [User authentication](User-Authentication): Learn about the HTTP Headers that allow your app to detect which user is currently logged-in.
 * [Web Publishing Guide](Publishing-to-the-user's-domain): Learn how to write an app that publishes a public web site to a user's domain name.
 * [E-mail guide](Using-Email-From-Your-Sandstorm-App): Learn how to write an app that sends and receives e-mail.
 * [E-mail configuration guide](Configuring-your-server-for-email): Learn how to configure your Sandstorm instance to support e-mail.
