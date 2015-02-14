@@ -8,11 +8,11 @@ Many apps on Sandstorm expect to receive HTTP requests. To support those apps, S
 
 Developers should know that when their app is running, they are receiving HTTP requests from `sandstorm-http-bridge` rather than directly from the user. This results in a few interesting properties:
 
-* Sandstorm knows which user is making the request, so it can add headers indicating the username ("authentication").
+* Sandstorm knows *which user* is making the request, so it can add headers indicating the username ("authentication").
 
-* Sandstorm knows if the user owns this grain, so it can add headers indicating what permissions the user has ("authorization").
+* Sandstorm knows *which permissions the user has* -- for example, it knows if the user owns this grain -- so it can add headers indicating what permissions the user has ("authorization").
 
-* When your app receives HTTP requests, `sandstorm-http-bridge` has normalized them, so your app doesn't have to handle whatever dialect of non-compliant HTTP the user is speaking.
+* When your app receives HTTP requests, `sandstorm-http-bridge` has normalized them, so your app doesn't have to handle whatever dialect of non-compliant HTTP the user's browser is speaking.
 
 ### Headers that an app receives
 
