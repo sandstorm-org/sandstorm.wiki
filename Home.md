@@ -17,4 +17,4 @@ Docs on the Sandstorm Wiki:
 # Common problems and solutions
 
 * [Frequently Asked Questions for self-hosters](Self-hosting-FAQ): Learn about common solutions, explanations, and questions from people who run Sandstorm on their own servers.
-* [Using the Sandstorm Shell](Using-the-Sandstorm-Shell]): Learn about the various interface elements of the Sandstorm shell and understand what they mean.
+* [Using the Sandstorm top bar](Using-the-Sandstorm-Top-Bar]): Learn about the various interface elements of the black Sandstorm bar that lives above every app and understand what they mean.
