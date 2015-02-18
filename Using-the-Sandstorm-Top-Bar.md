@@ -23,3 +23,5 @@ For a grain where you are the owner, you will also see:
 * Show Debug Log: Click this to see stdout and stderr from the app. (FIXME: Really both stdout *and* stderr? Not syslog also? Should check.)
 
 * Download Backup: Click this to receive a ZIP file containing the data that supports this grain -- specifically, the full contents of `/var`. Note that there is no "wrapper directory" (discussed [here](https://github.com/sandstorm-io/sandstorm/issues/240)). Note also that if you attempt to restore this data, but you have upgraded the app, things might not work properly.
+
+* Restart App: Click here to stop and start the app process. You should never need to click this. Probably it should move into a "Developer" menu.
