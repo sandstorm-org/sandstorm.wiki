@@ -18,7 +18,7 @@ Developers should know that when their app is running, they are receiving HTTP r
 
 Per the [current implementation](https://github.com/sandstorm-io/sandstorm/blob/411b344f3acb151693036f3c061b153a2fd91d68/src/sandstorm/sandstorm-http-bridge.c%2B%2B) of `sandstorm-http-bridge`, an app receives the following headers related to user identity and permissions:
 
-* `X-Sandstorm-Username`: This is set to the user's full name, if available. For example: `John Smith`
+* `X-Sandstorm-Username`: This is set to the user's full name, in [percent-encoded](http://en.wikipedia.org/wiki/Percent-encoding) UTF-8. For example, the username `"Kurt Friedrich Gödel"` will appear as `"Kurt%20Friedrich%20G%C3%B6del"`.
 
 * `X-Sandstorm-User-Id`: This is set to the user's current user ID, which is the first 128 bits of a SHA-256. For example: `be21e57e93ac5526`
 
