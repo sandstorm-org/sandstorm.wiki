@@ -336,8 +336,17 @@ If you precompile your assets,
 there's a good chance that you don't actually
 need a javascript runtime in your packaged app.
 In that case, you can get away with adding an empty `usr/bin/node` file
-to your app, just to appease execjs.
+to your app, just to appease execjs. (Note that the file has to be marked
+executable.)
 
+For example, in your source directory, do:
+
+    touch empty-file
+    chmod +x empty-file
+
+Then add this to your `searchPath` in `sandstorm-pkgdef.capnp`:
+
+    (sourcePath = "empty-file", packagePath = "usr/bin/node"),
 
 ### Migrations
 
