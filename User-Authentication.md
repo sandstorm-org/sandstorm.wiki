@@ -20,7 +20,7 @@ Per the [current implementation](https://github.com/sandstorm-io/sandstorm/blob/
 
 * `X-Sandstorm-Username`: This is set to the user's full name, in [percent-encoded](http://en.wikipedia.org/wiki/Percent-encoding) UTF-8. For example, the username `"Kurt Friedrich Gödel"` will appear as `"Kurt%20Friedrich%20G%C3%B6del"`.
 
-* `X-Sandstorm-User-Id`: This is set to the user's current user ID, which is the first 128 bits of a SHA-256. For example: `be21e57e93ac5526`
+* `X-Sandstorm-User-Id`: This is set to the user's current user ID, which is the first 128 bits of a SHA-256. For example: `0ba26e59c64ec75dedbc11679f267a40`
 
 * `X-Sandstorm-Permissions`: When the admin requests the page, this contains all permissions defined in the package's `sandstorm-pkgdef.capnp`. For everyone else, it is empty.
 
