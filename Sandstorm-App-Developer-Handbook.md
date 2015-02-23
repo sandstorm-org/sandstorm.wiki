@@ -8,7 +8,6 @@ A great Sandstorm app:
 * Does _not_ implement user accounts or access control
 * Is isolated
 * Is maintained in Sandstorm by the community that develops it
-* Is open source software.
 
 This document explains the basic concepts of the Sandstorm platform by example and introduces the goals of the platform. The purpose is to enable you, a person interested in making a web application run on Sandstorm, understand the platform and provide the best experience possible. Before reading this document, we encourage you try Sandstorm, perhaps by visiting https://demo.sandstorm.io/.
 
@@ -106,14 +105,6 @@ In the future, when an app wishes to connect to another app or to an external re
 Over the course of 2014, volunteers and Sandstorm staff ported a number of existing open source web applications to Sandstorm to test out the platform, show that it can run a variety of software, and identify changes we need to make to support a wide range of apps.
 
 In the long run, we believe that the person/people maintaining the software itself should maintain the Sandstorm port, too. (We sometimes refer to the software's authors as the "upstream" author of the Sandstorm port.) If you want to port something to Sandstorm, but aren't part of the the main project's community yet, it's OK to go ahead! Do it, and then tell both the upstream community and the Sandstorm community about your work. You should join up with the broader community so that the whole community around the project is interested in the Sandstorm port being successful. We're very happy to help connect you with the upstream authors.
-
-## Is open source software
-
-A great Sandstorm app enables the user to use it and empowers them to modify it to suit their own needs. To that end, a great Sandstorm app is open source software.
-
-We acknowledge that not all app developers want to choose an open source license for their code, and the Sandstorm app list does list non-open-source apps. Many Sandstorm users appreciate the ability to modify, share, and understand the software they rely on, so we encourage app developers to go the open source route. In the future, we'll build a more self-service marketplace for app developers to list their software, and this will also enable apps to require a purchase price.
-
-To help users optionally support the authors of open source software available for free, the app store will also offer a "pay what you want" option.
 
 # Platform features that enable publishing
 
