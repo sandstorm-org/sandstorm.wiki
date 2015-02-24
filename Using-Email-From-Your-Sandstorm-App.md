@@ -34,18 +34,25 @@ In this case, receipt of e-mails is already handled for you. Upon your grain rec
 
 ### Sending
 
-Sending e-mails is a bit more tricky. For now, you have to use the Cap'n Proto `HackSessionContext` interface that is re-exported by sandstorm-http-bridge. sandstorm-http-bridge creates a socket at `/tmp/sandstorm-api`, and exports the `HackSessionContext` under the name "HackSessionContext". For example, using pycapnp, you can get the `HackSessionContext` as follows:
+Sending e-mails is a bit more tricky. For now, you have to use the Cap'n Proto `HackSessionContext` interface that is re-exported by sandstorm-http-bridge. sandstorm-http-bridge creates a socket at `/tmp/sandstorm-api` and exports a bootstrap [SandstormHttpBridge](../blob/master/src/sandstorm/sandstorm-http-bridge.capnp) capability on it. You will need to call `getSessionContext()` with the ID that sandstorm-http-bridge places in the `X-Sandstorm-Session-Id` header. The result will be a `SessionContext` that can be cast to a `HackSessionContext`. For example, using pycapnp, you can get the `HackSessionContext` as follows:
 
 ```python
 import socket
+import sys
 import capnp
+import sandstorm_http_bridge_capnp
 import hack_session_capnp
+
+# Assume that we were passed the session ID as a commandline argument.
+session_id = sys.argv[1]
 
 s = socket.socket(socket.AF_UNIX, socket.SOCK_STREAM)
 s.connect("/tmp/sandstorm-api")
 
 client = capnp.TwoPartyClient(s)
-email_cap = client.ez_restore('HackSessionContext').cast_as(hack_session_capnp.HackSessionContext)
+bridge = client.ez_restore().cast_as(sandstorm_http_bridge_capnp.SandstormHttpBridge)
+session_context = bridge.get_session_context({"id" : session_id}).wait().context
+email_cap = session_context.cast_as(hack_session_capnp.HackSessionContext)
 ```
 
 Now that you have a HackSessionContext, just follow the directions below under [Sending with HackSessionContext](#sending-with-hacksessioncontext).

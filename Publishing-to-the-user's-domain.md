@@ -22,10 +22,10 @@ The app should store the published content under `/var/www`. Each directory shou
 
 ### 2. Obtain a `HackSessionContext` capability.
 
-[`HackSessionContext`](https://github.com/kentonv/sandstorm/blob/master/src/sandstorm/hack-session.capnp) is a [Cap'n Proto](https://capnproto.org) interface. You must obtain an instance of this capability. The way to do this depends on whether your app uses `sandstorm-http-bridge` (check your `sandstorm-pkgdef.capnp` to find out).
+[`HackSessionContext`](https://github.com/sandstorm-io/sandstorm/blob/master/src/sandstorm/hack-session.capnp) is a [Cap'n Proto](https://capnproto.org) interface. You must obtain an instance of this capability. The way to do this depends on whether your app uses `sandstorm-http-bridge` (check your `sandstorm-pkgdef.capnp` to find out).
 
-* If you are using `sandstorm-http-bridge`, you must open a Cap'n Proto connection to `unix:/tmp/sandstorm-api` and import the capability named `HackSessionContext`.
 * If you are using the raw Cap'n Proto API without the HTTP Bridge, then the `SessionContext` capability you receive as a parameter to the `UiView.newSession()` method can be cast to `HackSessionContext`.
+* If you are using `sandstorm-http-bridge`, you must open a Cap'n Proto connection to `unix:/tmp/sandstorm-api`, which will give you a [SandstormHttpBridge](../blob/master/src/sandstorm/sandstorm-http-bridge.capnp) capability. Call `getSessionContext()` on that capability, using the ID that sandstorm-http-bridge places in the `X-Sandstorm-Session-Id` header, and cast the result to a `HackSessionContext`.
 
 Note that `HackSessionContext` is a temporary API. As described above, we intend to replace this with a better API later.
 
