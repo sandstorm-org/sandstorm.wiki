@@ -34,7 +34,7 @@ In this case, receipt of e-mails is already handled for you. Upon your grain rec
 
 ### Sending
 
-Sending e-mails is a bit more tricky. For now, you have to use the Cap'n Proto `HackSessionContext` interface that is re-exported by sandstorm-http-bridge. sandstorm-http-bridge creates a socket at `/tmp/sandstorm-api` and exports a bootstrap [SandstormHttpBridge](../blob/master/src/sandstorm/sandstorm-http-bridge.capnp) capability on it. You will need to call `getSessionContext()` with the ID that sandstorm-http-bridge places in the `X-Sandstorm-Session-Id` header. The result will be a `SessionContext` that can be cast to a `HackSessionContext`. For example, using pycapnp, you can get the `HackSessionContext` as follows:
+Sending e-mails is a bit more tricky. For now, you have to use the Cap'n Proto [`HackSessionContext`](../blob/master/src/sandstorm/hack-session.capnp) interface that is re-exported by sandstorm-http-bridge. sandstorm-http-bridge creates a socket at `/tmp/sandstorm-api` and exports a bootstrap [`SandstormHttpBridge`](../blob/master/src/sandstorm/sandstorm-http-bridge.capnp) capability on it. You will need to call `getSessionContext()` with the ID that sandstorm-http-bridge places in the `X-Sandstorm-Session-Id` header. The result will be a `SessionContext` that can be cast to a `HackSessionContext`. For example, using pycapnp, you can get the `HackSessionContext` as follows:
 
 ```python
 import socket
