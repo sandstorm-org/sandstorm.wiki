@@ -172,7 +172,7 @@ Sandstorm is currently in alpha, and we are continuously developing it, so some 
 
 To dig into the design of Sandstorm, read through the [Cap'n Proto protocols that govern how it communicates](https://github.com/sandstorm-io/sandstorm/search?l=cap%27n-proto).
 
-As a developer or app packager, we hope Sandstorm lets you build and share great web-based software. There is lots of great software out there already, and if you port it to Sandstorm, you'll make it easier and safer for others to use.
+As a developer or app packager, we hope Sandstorm lets you build and share great web-based software. There is lots of great software out there already, and if you port it to Sandstorm, you'll make it easier and safer for others to use. See the [Porting Guide](https://github.com/sandstorm-io/sandstorm/wiki/Porting-Guide) for details.
 
 Some existing apps are not a 100% perfect fit for Sandstorm, but a port could make a huge difference in helping people use it conveniently and safely. For example, it is OK to disable some features if the app still would be valuable to Sandstorm users. It's also OK to create a "monolithic" port if you believe it would be useful.
 
