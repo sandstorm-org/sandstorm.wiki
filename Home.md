@@ -18,3 +18,7 @@ Docs on the Sandstorm Wiki:
 
 * [Frequently Asked Questions for self-hosters](Self-hosting-FAQ): Learn about common solutions, explanations, and questions from people who run Sandstorm on their own servers.
 * [Using the Sandstorm top bar](Using-the-Sandstorm-Top-Bar): Learn about the various interface elements of the black Sandstorm bar that lives above every app and understand what they mean.
+
+# Community outreach
+
+* [Speaker Kit - Intro to Sandstorm Lightning Talk]
