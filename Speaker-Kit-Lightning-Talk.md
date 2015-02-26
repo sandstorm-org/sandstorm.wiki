@@ -26,6 +26,8 @@ You can also use this talk as the first talk in a Sandstorm user group.
 
 * Make the most of the demo. Rehearse this too, so that you know what you're going to show off, and go slow enough that people get the gist of it. Plan to demo an app that _you_ think is cool. Plan to demo _two apps_ if you want. Plan to demo **your app** if you have one!
 
+* Remember that people care about how _you_ use Sandstorm in addition to what Sandstorm is. Otherwise, they'd just read the Sandstorm website. Given that, see if you can mention apps that you use, and if you have Sandstorm installed on your server, then say so!
+
 * Skim through _slides 12 and beyond_ so that you can use those slides to answer people's questions.
 
 * Adjust the first slide so that it has _your_ name on it!
