@@ -30,7 +30,7 @@ You can also use this talk as the first talk in a Sandstorm user group.
 
 * Skim through _slides 12 and beyond_ so that you can use those slides to answer people's questions.
 
-* Adjust the first slide so that it has _your_ name on it!
+* Make a copy of the presentation, and change the _first slide_ and _last slide_ to show your name!
 
 * Email community@sandstorm.io so we can send you stickers to give out, at the event!
 
