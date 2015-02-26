@@ -21,4 +21,4 @@ Docs on the Sandstorm Wiki:
 
 # Community outreach
 
-* [Speaker Kit - Intro to Sandstorm Lightning Talk]
+* [Speaker Kit - Lightning Talk](Speaker-Kit-Lightning-Talk)
