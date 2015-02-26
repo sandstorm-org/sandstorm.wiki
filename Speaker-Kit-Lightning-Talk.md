@@ -4,7 +4,7 @@
 
 * [Here is an Intro to Sandstorm slide deck](https://example.com). **Slides 1-11** are a shrunk-down version of a talk that Kenton Varda gave once, with other slides you can use as-needed to answer questions.
 
-* It is based on this [full talk](https://sandstorm.io/slides) by Kenton. I don't actually know where or when that talk was given, or if there is a video available. One day, I will revise this paragraph.
+* It is based on this [full talk](https://sandstorm.io/slides) by Kenton. Kenton gave the talk at a Sourcegraph Meetup in San Francisco, and you can read [a blog post](https://sourcegraph.com/blog/sandstorm-by-kenton-varda-talk) about the event and see [a video of him delivering it](https://www.youtube.com/watch?v=P060SFEDnj4).
 
 ## Why give a talk about Sandstorm?
 
@@ -31,6 +31,8 @@ You can also use this talk as the first talk in a Sandstorm user group.
 * Skim through _slides 12 and beyond_ so that you can use those slides to answer people's questions.
 
 * Adjust the first slide so that it has _your_ name on it!
+
+* Email community@sandstorm.io so we can send you stickers to give out, at the event!
 
 ## At the presentation
 
