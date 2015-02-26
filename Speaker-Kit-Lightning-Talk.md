@@ -14,9 +14,13 @@
 
 ## Where should I give my talk?
 
-This intro presentation is great for Linux users groups or other open source-oriented meetups. It's also a good fit for hackerspaces that have lightning talk slots.
+This intro presentation is great for Linux users groups or other open source-oriented meetups. It's also a good fit for hackerspaces that have lightning talk slots. If there's a meetup group about self-hosting, that would be perfect!
 
-You can also use this talk as the first talk in a Sandstorm user group.
+If you're active in a language-specific meetup, like a Python meetup, attendees would love to hear about apps written in that language.
+
+Your own company might be interested in hearing about Sandstorm, since it would make it easier for them to maintain web apps for internal use.
+
+You can also use this talk as the first talk in a Sandstorm user group!
 
 ## Preparation Tips
 
