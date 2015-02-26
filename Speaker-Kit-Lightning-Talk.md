@@ -2,7 +2,7 @@
 
 ## Talk Resources
 
-* [Here is an Intro to Sandstorm slide deck](https://docs.google.com/presentation/d/111cbbiLW0EQ5ZRW0CJkdnBcBbCgPpjiTQULNja-9FLM/edit). **Slides 1-11** are a shrunk-down version of a talk that Kenton Varda gave once, with other slides you can use as-needed to answer questions.
+* [Here is an Intro to Sandstorm slide deck](https://docs.google.com/presentation/d/111cbbiLW0EQ5ZRW0CJkdnBcBbCgPpjiTQULNja-9FLM/edit). It should take about 5 minutes to go through *slides 1-11**, a shrunk-down version of a talk that Kenton Varda gave once. The later slides are bonus material that you can use as-needed to answer questions.
 
 * It is based on this [full talk](https://sandstorm.io/slides) by Kenton. Kenton gave the talk at a Sourcegraph Meetup in San Francisco, and you can read [a blog post](https://sourcegraph.com/blog/sandstorm-by-kenton-varda-talk) about the event and see [a video of him delivering it](https://www.youtube.com/watch?v=P060SFEDnj4).
 
