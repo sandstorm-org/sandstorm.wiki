@@ -54,4 +54,4 @@ If you give a talk, send an email to community@sandstorm.io. Getting in touch ca
 
 ## Credits
 
-This page is inspired by the [Intro to Meteor speaker kit](https://meteor.hackpad.com/Intro-to-Meteor-speaker-kit-uaPe3zDDH8z) page by Alice Yu, Cesar Chen, Miroslav Hibler, and others.
+This page is inspired by the [Intro to Meteor speaker kit](https://meteor.hackpad.com/Intro-to-Meteor-speaker-kit-uaPe3zDDH8z) page by Alice Yu, Cesar Chen, Miroslav Hibler, Robert Dickert, and others.
