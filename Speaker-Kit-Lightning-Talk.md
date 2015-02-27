@@ -42,6 +42,8 @@ You can also use this talk as the first talk in a Sandstorm user group!
 
 ## At the presentation
 
+* Get someone to take a photo! Then share the photo with us.
+
 * Make _sure_ that the Internet connectivity works well. If not, then you'll need to skip the demo. It's best to know this in advance.
 
 * Something unexpected could happen during the demo. That can be OK!
