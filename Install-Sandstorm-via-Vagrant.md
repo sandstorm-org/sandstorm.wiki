@@ -29,7 +29,7 @@ Vagrant works with a bunch of different virtualization systems. VirtualBox is fr
 While that's getting set up, make sure you grab the Sandstorm source files, and cd into the Sandstorm directory.
 
 ```
-git clone git@github.com:sandstorm-io/sandstorm.git
+git clone https://github.com/sandstorm-io/sandstorm.git
 cd sandstorm
 vagrant up
 ```
