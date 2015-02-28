@@ -13,7 +13,7 @@ Docs on the Sandstorm Wiki:
 * [E-mail configuration guide](Configuring-your-server-for-email): Learn how to configure your Sandstorm instance to support e-mail.
 * [Exporting HTTP APIs](Exporting-HTTP-APIs): Learn how to write an app that exports an HTTP-based API to the world, e.g. to allow integration with a mobile client app, server-to-server requests, and more.
 * [Demo mode](Demo-mode): Learn about Sandstorm platform's "demo" mode, its features, and security considerations.
-* [Porting an app from Windows - Work in progress](Porting-an-app-from-Windows-Work-in-progress): This very much **in progress** page!
+* [Porting an app from Windows - Work in progress](Porting-an-app-from-Windows-Work-in-progress): This very much an **in progress** page!
 
 # Common problems and solutions
 
