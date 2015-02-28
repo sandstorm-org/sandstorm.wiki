@@ -26,13 +26,15 @@ Vagrant works with a bunch of different virtualization systems. VirtualBox is fr
 1. Install [Vagrant](https://www.vagrantup.com/downloads.html), or `brew install vagrant`
 2. Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) or `brew cask install virtualbox`
 
-While that's getting set up, make sure you grab the Sandstorm source files:
+While that's getting set up, make sure you grab the Sandstorm source files, and cd into the Sandstorm directory.
 
-```git clone git@github.com:sandstorm-io/sandstorm.git```
+```
+git clone git@github.com:sandstorm-io/sandstorm.git
+cd sandstorm
+vagrant up
+```
 
-When you've got Virtualbox and Vagrant installed, cd into the sandstorm directory (where you checked out the source) and run:
-    
-```vagrant up```
+If you get a `vagrant: Command not found` error, then make sure you've properly installed VirtualBox and Vagrant.
 
 This will go and fetch a simple version of Ubuntu, and get it set up for Sandstorm. When it's ready, you can run vagrant ssh to access your box, and start up your sandstorm server.
 
