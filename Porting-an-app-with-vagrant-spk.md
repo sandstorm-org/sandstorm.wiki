@@ -8,11 +8,11 @@ This page describes documentation for a tool that does not yet exist. If you wan
 
 `vagrant-spk` emphasizes:
 
-* ***Clear process***: This documentation should serve as a clear guide for how to port an app. The purpose of each step should be clear, and it should be easy to debug problems.
-* ***Cross-platform tooling***: Porting an app to Sandstorm with `vagrant-spk` should work properly on Windows, Mac, and Linux.
-* ***Useful defaults, with deviation possible***: If the tooling can choose a default that is likely to work for people, it does so; it also documents how to make a different choice if you have to.
-* ***Re-usability***: The work that you do to port an app should be usable by other people, and it should be useful to you when you need to upgrade the app to its latest version.
-* ***Humility***: `vagrant-spk` is a convenience tool, but nothing in it a _core_ part of Sandstorm. Therefore, if other people come up with a better tool for creating SPKs, it will be possible for that future tool to take over the ecosystem.
+* **Clear process**: This documentation should serve as a clear guide for how to port an app. The purpose of each step should be clear, and it should be easy to debug problems.
+* **Support for many platforms**: Porting an app to Sandstorm with `vagrant-spk` should work properly on Windows, Mac, and Linux.
+* **Useful defaults, with deviation possible**: If the tooling can choose a default that is likely to work for people, it does so; it also documents how to make a different choice if you have to.
+* **Re-usability**: The work that you do to port an app should be usable by other people, and it should be useful to you when you need to upgrade the app to its latest version.
+* **Humility**: `vagrant-spk` is a convenience tool, but nothing in it a _core_ part of Sandstorm. Therefore, if other people come up with a better tool for creating SPKs, it will be possible for that future tool to take over the ecosystem.
 
 To package an app for Sandstorm with `vagrant-spk`, you will need to follow these steps:
 
