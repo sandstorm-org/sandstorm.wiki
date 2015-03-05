@@ -52,3 +52,33 @@ command not found: vagrant
 then you will need to install Vagrant. (Note that installing Vagrant also installs VirtualBox; this fact should be transparent to you, and you hopefully will never need to know this, but now you know, just in case.)
 
 To do that, visit the [Vagrant website](https://www.vagrantup.com/), click "Download", and install it. Once you can run `vagrant --version` in a terminal or command prompt, continue with these instructions.
+
+# Install vagrant-spk
+
+# Create packaging template files, with vagrant-spk init
+
+vagrant-spk init, to create template files that will be used by the packaging.
+
+# Get your app ready for the Sandstorm sandbox
+
+Get your app ready for the Sandstorm sandbox. This will mean ensuring the app runs properly at all.
+
+# Verify the app runs within Sandstorm & create a files list, with vagrant-spk dev
+
+Run vagrant-spk dev to verify if the app runs within Sandstorm. If not, loop back to "Get your app ready".
+
+# Create the SPK file, with vagrant-spk pack
+
+Run vagrant-spk pack to create an SPK file, containing your app and all its dependencies.
+
+# Distribute the SPK file!
+
+Distribute your SPK file to yourself (on your own Sandstorm instance) and (optionally) add it to the Sandstorm App List.
+
+# Add these files to version control
+
+Optional, but recommended: Push the files created by vagrant-spk into version control.
+
+# Back up your key
+
+Always a good idea.
