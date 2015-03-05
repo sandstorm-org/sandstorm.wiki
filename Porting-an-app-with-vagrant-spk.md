@@ -8,10 +8,10 @@ This page describes documentation for a tool that does not yet exist. If you wan
 
 `vagrant-spk` emphasizes:
 
-* **Clear process**: This documentation should serve as a clear guide for how to port an app. The purpose of each step should be clear, and it should be easy to debug problems.
-* **Support for many platforms**: Porting an app to Sandstorm with `vagrant-spk` should work properly on Windows, Mac, and Linux.
+* **Clear process**: This documentation should serve as a clear guide for how to package an app for Sandstorm. The purpose of each step should be clear, and it should be easy to debug problems.
+* **Support for many platforms**: Packaging an app for Sandstorm with `vagrant-spk` should work properly on Windows, Mac, and Linux.
 * **Useful defaults, with deviation possible**: If the tooling can choose a default that is likely to work for people, it does so; it also documents how to make a different choice if you have to.
-* **Re-usability**: The work that you do to port an app should be usable by other people, and it should be useful to you when you need to upgrade the app to its latest version.
+* **Re-usability**: The work that you do to package the app should be usable by other people, and it should be useful to you when you need to upgrade the app to its latest version.
 * **Humility**: `vagrant-spk` is a convenience tool, but nothing in it a _core_ part of Sandstorm. Therefore, if other people come up with a better tool for creating SPKs, it will be possible for that future tool to take over the ecosystem.
 
 To package an app for Sandstorm with `vagrant-spk`, you will need to follow these steps:
@@ -26,3 +26,5 @@ To package an app for Sandstorm with `vagrant-spk`, you will need to follow thes
 * Optional, but recommended: Push the files created by `vagrant-spk` into version control.
 
 Right now, `vagrant-spk` is built with PHP/MySQL apps in mind. We hope to enhance it over time to work for a wider variety of apps.
+
+The rest of this document shows how to package a sample PHP/MySQL app for Sandstorm, using `vagrant-spk`.
