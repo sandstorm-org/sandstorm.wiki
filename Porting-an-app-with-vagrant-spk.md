@@ -28,3 +28,27 @@ To package an app for Sandstorm with `vagrant-spk`, you will need to follow thes
 Right now, `vagrant-spk` is built with PHP/MySQL apps in mind. We hope to enhance it over time to work for a wider variety of apps.
 
 The rest of this document shows how to package a sample PHP/MySQL app for Sandstorm, using `vagrant-spk`.
+
+# Install Vagrant
+
+To use `vagrant-spk`, you need to have Vagrant available on your system. To find out if you have Vagrant, open a terminal or command prompt, and type:
+
+```
+vagrant --version
+```
+
+into the prompt, and press enter. If you see a version number, like:
+
+```
+Vagrant 1.6.5
+```
+
+then you are good to go! If you see a message like:
+
+```
+command not found: vagrant
+```
+
+then you will need to install Vagrant. (Note that installing Vagrant also installs VirtualBox; this fact should be transparent to you, and you hopefully will never need to know this, but now you know, just in case.)
+
+To do that, visit the [Vagrant website](https://www.vagrantup.com/), click "Download", and install it. Once you can run `vagrant --version` in a terminal or command prompt, continue with these instructions.
