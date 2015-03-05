@@ -2,3 +2,27 @@
 
 This page describes documentation for a tool that does not yet exist. If you want a real porting guide, please read through the [Porting guide](Porting-Guide).
 
+# About vagrant-spk
+
+`vagrant-spk` is a tool that makes it easy to take a PHP/MySQL-based web application that runs on Linux and make a Sandstorm package from it. It is called `vagrant-spk` because it relies on Vagrant, a tool that makes it (supposedly) easy to create virtual Linux systems.
+
+`vagrant-spk` emphasizes:
+
+* ***Clear process***: This documentation should serve as a clear guide for how to port an app. The purpose of each step should be clear, and it should be easy to debug problems.
+* ***Cross-platform tooling***: Porting an app to Sandstorm with `vagrant-spk` should work properly on Windows, Mac, and Linux.
+* ***Useful defaults, with deviation possible***: If the tooling can choose a default that is likely to work for people, it does so; it also documents how to make a different choice if you have to.
+* ***Re-usability***: The work that you do to port an app should be usable by other people, and it should be useful to you when you need to upgrade the app to its latest version.
+* ***Humility***: `vagrant-spk` is a convenience tool, but nothing in it a _core_ part of Sandstorm. Therefore, if other people come up with a better tool for creating SPKs, it will be possible for that future tool to take over the ecosystem.
+
+To package an app for Sandstorm with `vagrant-spk`, you will need to follow these steps:
+
+* Install `vagrant-spk`, so that it is on your $PATH.
+* Install Vagrant on your system.
+* `vagrant-spk init`, to create template files that will be used by the packaging.
+* Get your app ready for the Sandstorm sandbox. This will mean ensuring the app runs properly at all.
+* Run `vagrant-spk dev` to verify if the app runs within Sandstorm. If not, loop back to "Get your app ready".
+* Run `vagrant-spk pack` to create an SPK file, containing your app and all its dependencies.
+* Distribute your SPK file to yourself (on your own Sandstorm instance) and (optionally) add it to the Sandstorm App List.
+* Optional, but recommended: Push the files created by `vagrant-spk` into version control.
+
+Right now, `vagrant-spk` is built with PHP/MySQL apps in mind. We hope to enhance it over time to work for a wider variety of apps.
