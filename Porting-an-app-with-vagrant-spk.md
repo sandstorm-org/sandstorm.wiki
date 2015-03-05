@@ -55,6 +55,19 @@ To do that, visit the [Vagrant website](https://www.vagrantup.com/), click "Down
 
 # Install vagrant-spk
 
+Uh, so this will be a shell script, I was thinking.
+
+How are Windows people going to execute a shell script?
+
+Then again, should we grow up and make it a Python script (and probably limit its dependencies to the Python standard library)? If so, then we can use e.g. py2exe and make it a single EXE file that you place somewhere that's always on the %PATH%.
+
+We could write it in Go. Hmm. Or we could write it in C++. Or we could write it in JavaScript and for Windows convenience, use JSDB: http://jsdb.org/
+
+Turns out NSIS offers a way to modify %PATH%, if we need to go down that road:
+
+* http://nsis.sourceforge.net/Path_Manipulation
+* https://stackoverflow.com/questions/11272066/nsis-how-to-set-an-environment-variable-in-system-variable
+
 # Create packaging template files, with vagrant-spk init
 
 vagrant-spk init, to create template files that will be used by the packaging.
