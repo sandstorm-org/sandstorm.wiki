@@ -4,7 +4,7 @@ This page describes documentation for a tool that does not yet exist. If you wan
 
 # About vagrant-spk
 
-`vagrant-spk` is a tool that makes it easy to take a PHP/MySQL-based web application that runs on Linux and make a Sandstorm package from it. It is called `vagrant-spk` because it relies on Vagrant, a tool that makes it (supposedly) easy to create virtual Linux systems.
+`vagrant-spk` is a tool that makes it easy to take a PHP/MySQL-based web application that runs on Linux and make a Sandstorm package from it. It is called `vagrant-spk` because it relies on Vagrant, a tool that makes it (supposedly) easy to create disposable virtual Linux systems.
 
 `vagrant-spk` emphasizes:
 
