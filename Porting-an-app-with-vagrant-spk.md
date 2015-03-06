@@ -70,9 +70,50 @@ Turns out NSIS offers a way to modify %PATH%, if we need to go down that road:
 
 # Create packaging template files, with vagrant-spk init
 
+In this step, you'll create a package skeleton. In the next step, you'll customize these files.
 
+First, make sure you are in the directory of the app you want to port. That usually means that when you list the directory, you should see an `index.php` file. For example:
 
-vagrant-spk init, to create template files that will be used by the packaging.
+```
+$ ls index.*
+index.php
+$
+```
+
+Or, on Windows:
+
+```
+> dir index.*
+index.php
+>
+```
+
+If you see the following instead:
+
+```
+$ ls index.*
+ls: cannot access index.*: No such file or directory
+```
+
+You probably need to use `cd` to switch into the directory containing the app you want to port.
+
+Now, run:
+
+```
+$ vagrant-spk init
+```
+
+It will create the following files, which you will customize over the course of this guide.
+
+* `.sandstorm/Vagrantfile` - This file contains information on how to start the virtual machine that `vagrant-spk` uses.
+* `.sandstorm/sandstorm-pkgdef.capnp` - This file contains information about the package, such as its name.
+* `.sandstorm/sandstorm-files.list` - This is a list of all the files from the operating system that will become part of the SPK.
+
+If you have a `.gitignore` file, it will add this line to it:
+
+```
+.sandstorm/tmp/
+```
 
 # Get your app ready for the Sandstorm sandbox
 
