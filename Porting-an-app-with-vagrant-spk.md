@@ -113,7 +113,7 @@ $ vagrant-spk init
 It will create the following files, which you will customize over the course of this guide.
 
 * `.sandstorm/Vagrantfile` - This file contains information defining a virtual machine.
-* `.sanstorm/provision.sh` - This file contains commands to run when creating the virtual machine. You'll customize it below if needed.
+* `.sandstorm/provision.sh` - This file contains commands to run when creating the virtual machine. You'll customize it below if needed.
 * `.sandstorm/sandstorm-pkgdef.capnp` - This file contains information about the package, such as its name.
 * `.sandstorm/sandstorm-files.list` - This is a list of all the files from the operating system that will become part of the SPK.
 
