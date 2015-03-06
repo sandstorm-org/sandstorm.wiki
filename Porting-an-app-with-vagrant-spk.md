@@ -122,6 +122,7 @@ If you have a `.gitignore` file, it will add these lines to it:
 ```
 .sandstorm/on-instance-start-initial-var/
 .sandstorm/tmp/
+.sandstorm/build-result/
 ```
 
 Feel free to add all these changes into git, if you like, and commit.
@@ -249,6 +250,14 @@ Finally, you can pack all the files of your app and the operating system compone
 ```
 $ vagrant-spk pack
 ```
+
+This creates a file called:
+
+```
+.sandstorm/build-result/package.spk
+```
+
+You can add this to your own Sandstorm server, or upload it to your web hosting and ask us to add it to the Sandstorm App List.
 
 # Distribute the SPK file!
 
