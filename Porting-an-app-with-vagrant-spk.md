@@ -72,6 +72,12 @@ Turns out NSIS offers a way to modify %PATH%, if we need to go down that road:
 
 In this step, you'll create a package skeleton. In the next step, you'll customize these files.
 
+If you wish, you can attempt to port a sample PHP app by running, on your own computer:
+
+```
+$ git clone https://github.com/paulproteus/php-app-to-package-for-sandstorm.git
+```
+
 First, make sure you are in the directory of the app you want to port. That usually means that when you list the directory, you should see an `index.php` file. For example:
 
 ```
@@ -105,7 +111,8 @@ $ vagrant-spk init
 
 It will create the following files, which you will customize over the course of this guide.
 
-* `.sandstorm/Vagrantfile` - This file contains information on how to start the virtual machine that `vagrant-spk` uses.
+* `.sandstorm/Vagrantfile` - This file contains information defining a virtual machine.
+* `.sanstorm/provision.sh` - This file contains commands to run when creating the virtual machine. You'll customize it below if needed.
 * `.sandstorm/sandstorm-pkgdef.capnp` - This file contains information about the package, such as its name.
 * `.sandstorm/sandstorm-files.list` - This is a list of all the files from the operating system that will become part of the SPK.
 
@@ -117,7 +124,61 @@ If you have a `.gitignore` file, it will add this line to it:
 
 Feel free to add all these changes into git, if you like, and commit.
 
+# Start a virtual machine containing your app
+
+Now that `vagrant-spk` has created `.sandstorm/Vagrantfile`, you can use that to get the app working.
+
+(Note: We create the Vagrantfile in `.sandstorm` to avoid conflicting with any Vagrantfile that the software's other authors are already using.)
+
+# Test out vagrant ssh, and learn more about what just happened
+
+For a quick overview of Vagrant, and how we configure it:
+
+* The purpose of Vagrant is to let you turn on (and off) a full Linux system, in which the app runs. The `.sandstorm/Vagrantfile` that we created uses Debian, nginx, and php5-fpm to run the app code (which is mounted at `/opt/app/`).
+* The purpose of `vagrant-spk` is to let you make sure the app runs properly, and then allow you to extract just the files needed to run the app and share those as an SPK file.
+* Vagrant uses port forwarding so you can visit the app on http://localhost:8000/ and see nginx running. This only works while the Linux virtual machine is running; run `vagrant status` to find out if it is running.
+
+Given all that, let's run the following commands; they should have the output shown here.
+
+```
+$ cd .sandstorm
+$ vagrant status
+Current machine states:
+
+default                   not created (virtualbox)
+```
+
+Given that the machine is `not created`, let's create it now:
+
+```
+$ vagrant up
+```
+
+After you press enter, this will take a while. Eventually, it will indicate that it succeeded.
+
+Your web app should now be available on http://localhost:8000/. Visit that URL and test it!
+
+
+
+It uses file sharing so that any changes you make to the code tree are automatically reflected within the virtual machine. This is convenient 
+
+You can use `vagrant ssh` to log in to the virtual machine
+
+# Get the app working
+
+If you are lucky, the app will work great. If you are using the sample `php-app-to-package-for-sandstorm`, it should show you a message like, "Welcome to Sandstorm!" followed by some configuration information.
+
+It is possible your app needs extra packages installed to function. The basic workflow for adding dependencies is:
+
+* Edit `.sandstorm/provision.sh` to run the commands you need. (For example, since this is a Debian-based machine, you might use `sudo apt-get install` to install packages.)
+* Use `vagrant ssh` to log into the virtual machine, then run `/opt/app/.sandstorm/provision.sh` to run that script.
+* If you want to test that the script works properly start to finish, you can `vagrant destroy` to remove the virtual machine, and `vagrant up` again, which will run your custom `provision.sh`.
+
+For now, we will assume that you have added dependencies as needed, and that visiting http://localhost:8000/ shows you a working app.
+
 # Get your app ready for the Sandstorm sandbox
+
+The Vagrantfile configures nginx and PHP within Vagrant to run 
 
 Get your app ready for the Sandstorm sandbox. This will mean ensuring the app runs properly at all.
 
