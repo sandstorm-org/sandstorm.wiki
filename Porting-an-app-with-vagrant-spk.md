@@ -115,6 +115,8 @@ If you have a `.gitignore` file, it will add this line to it:
 .sandstorm/tmp/
 ```
 
+Feel free to add all these changes into git, if you like, and commit.
+
 # Get your app ready for the Sandstorm sandbox
 
 Get your app ready for the Sandstorm sandbox. This will mean ensuring the app runs properly at all.
