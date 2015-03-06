@@ -76,6 +76,7 @@ If you wish, you can attempt to port a sample PHP app by running, on your own co
 
 ```
 $ git clone https://github.com/paulproteus/php-app-to-package-for-sandstorm.git
+$ cd php-app-to-package-for-sandstorm
 ```
 
 First, make sure you are in the directory of the app you want to port. That usually means that when you list the directory, you should see an `index.php` file. For example:
