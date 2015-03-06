@@ -125,21 +125,19 @@ If you have a `.gitignore` file, it will add this line to it:
 
 Feel free to add all these changes into git, if you like, and commit.
 
-# Start a virtual machine containing your app
+# Start a virtual machine to run your app
 
-Now that `vagrant-spk` has created `.sandstorm/Vagrantfile`, you can use that to get the app working.
-
-(Note: We create the Vagrantfile in `.sandstorm` to avoid conflicting with any Vagrantfile that the software's other authors are already using.)
-
-# Test out vagrant ssh, and learn more about what just happened
+In this step, we make sure that the app works within the virtual machine, with the help of Vagrant.
 
 For a quick overview of Vagrant, and how we configure it:
 
 * The purpose of Vagrant is to let you turn on (and off) a full Linux system, in which the app runs. The `.sandstorm/Vagrantfile` that we created uses Debian, nginx, and php5-fpm to run the app code (which is mounted at `/opt/app/`).
 * The purpose of `vagrant-spk` is to let you make sure the app runs properly, and then allow you to extract just the files needed to run the app and share those as an SPK file.
+* Vagrant uses file sharing so that any changes you make to the code tree are automatically reflected within the virtual machine.
 * Vagrant uses port forwarding so you can visit the app on http://localhost:8000/ and see nginx running. This only works while the Linux virtual machine is running; run `vagrant status` to find out if it is running.
+* `vagrant-spk` places the Vagrantfile in `.sandstorm/Vagrantfile` to avoid conflicts with any existing Vagrantfile.
 
-Given all that, let's run the following commands; they should have the output shown here.
+Run the following commands; they should have the output similar to what is shown here.
 
 ```
 $ cd .sandstorm
@@ -159,15 +157,9 @@ After you press enter, this will take a while. Eventually, it will indicate that
 
 Your web app should now be available on http://localhost:8000/. Visit that URL and test it!
 
+## Handling code dependencies
 
-
-It uses file sharing so that any changes you make to the code tree are automatically reflected within the virtual machine. This is convenient 
-
-You can use `vagrant ssh` to log in to the virtual machine
-
-# Get the app working
-
-If you are lucky, the app will work great. If you are using the sample `php-app-to-package-for-sandstorm`, it should show you a message like, "Welcome to Sandstorm!" followed by some configuration information.
+If you are lucky, the app already loads properly. If you are using the sample `php-app-to-package-for-sandstorm`, it should show you a message like, "Welcome to Sandstorm!" followed by some configuration information.
 
 It is possible your app needs extra packages installed to function. The basic workflow for adding dependencies is:
 
@@ -176,6 +168,12 @@ It is possible your app needs extra packages installed to function. The basic wo
 * If you want to test that the script works properly start to finish, you can `vagrant destroy` to remove the virtual machine, and `vagrant up` again, which will run your custom `provision.sh`.
 
 For now, we will assume that you have added dependencies as needed, and that visiting http://localhost:8000/ shows you a working app.
+
+## Click around to do setup tasks
+
+Some PHP/MySQL apps require manual interaction with their web interface to set up a config file and sample data. Now is a good time to do those tasks.
+
+Note that in Sandstorm, all apps must support having multiple _instances_. Uh like I don't know how to word this paragraph, but like basically keep that in mind. (-:
 
 # Get your app ready for the Sandstorm sandbox
 
