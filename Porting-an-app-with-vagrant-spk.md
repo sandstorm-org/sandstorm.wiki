@@ -72,14 +72,14 @@ Turns out NSIS offers a way to modify %PATH%, if we need to go down that road:
 
 In this step, you'll create a package skeleton. In the next step, you'll customize these files.
 
-If you wish, you can attempt to port a sample PHP app by running, on your own computer:
+If you wish, you can attempt to package a sample PHP app by running, on your own computer:
 
 ```
 $ git clone https://github.com/paulproteus/php-app-to-package-for-sandstorm.git
 $ cd php-app-to-package-for-sandstorm
 ```
 
-First, make sure you are in the directory of the app you want to port. That usually means that when you list the directory, you should see an `index.php` file. For example:
+First, make sure you are in the directory of the app you want to package. That usually means that when you list the directory, you should see an `index.php` file. For example:
 
 ```
 $ ls index.*
@@ -102,7 +102,7 @@ $ ls index.*
 ls: cannot access index.*: No such file or directory
 ```
 
-You probably need to use `cd` to switch into the directory containing the app you want to port.
+You probably need to use `cd` to switch into the directory containing the app you want to package.
 
 Now, run:
 
@@ -117,15 +117,18 @@ It will create the following files, which you will customize over the course of 
 * `.sandstorm/sandstorm-pkgdef.capnp` - This file contains information about the package, such as its name.
 * `.sandstorm/sandstorm-files.list` - This is a list of all the files from the operating system that will become part of the SPK.
 
-If you have a `.gitignore` file, it will add this line to it:
+If you have a `.gitignore` file, it will add these lines to it:
 
 ```
+.sandstorm/on-instance-start-initial-var/
 .sandstorm/tmp/
 ```
 
 Feel free to add all these changes into git, if you like, and commit.
 
 # Start a virtual machine to run your app
+
+## Overview
 
 In this step, we make sure that the app works within the virtual machine, with the help of Vagrant.
 
@@ -136,6 +139,8 @@ For a quick overview of Vagrant, and how we configure it:
 * Vagrant uses file sharing so that any changes you make to the code tree are automatically reflected within the virtual machine.
 * Vagrant uses port forwarding so you can visit the app on http://localhost:8000/ and see nginx running. This only works while the Linux virtual machine is running; run `vagrant status` to find out if it is running.
 * `vagrant-spk` places the Vagrantfile in `.sandstorm/Vagrantfile` to avoid conflicts with any existing Vagrantfile.
+
+## Steps
 
 Run the following commands; they should have the output similar to what is shown here.
 
@@ -173,21 +178,77 @@ For now, we will assume that you have added dependencies as needed, and that vis
 
 Some PHP/MySQL apps require manual interaction with their web interface to set up a config file and sample data. Now is a good time to do those tasks.
 
-Note that in Sandstorm, all apps must support having multiple _instances_. Uh like I don't know how to word this paragraph, but like basically keep that in mind. (-:
-
 # Get your app ready for the Sandstorm sandbox
 
-The Vagrantfile configures nginx and PHP within Vagrant to run 
+## Overview
 
-Get your app ready for the Sandstorm sandbox. This will mean ensuring the app runs properly at all.
+When a user of an app starts an instance in Sandstorm, Sandstorm does the following:
 
-# Verify the app runs within Sandstorm & create a files list, with vagrant-spk dev
+* Unpack the contents of the SPK into a new directory.
+* Start a fresh container with the SPK content mapped in _read-only_.
+* Create an empty directory at `/var` specific to this one instance.
+* _Prepare the instance_ by running all the scripts, if any, in the `.sandstorm/on-instance-create.d/` directory. By default, this also includes copying the contents of `.sandstorm/on-instance-start-initial-var/` into `/var`.
+* _Run the app_ by running all the scripts in the `.sandstorm/on-instance-start.d/` directory.
+* _Provide HTTP headers_ indicating user identity and access level to the app. (See the separate doc on [User Authentication](User-Authentication) on the topic.)
 
-Run vagrant-spk dev to verify if the app runs within Sandstorm. If not, loop back to "Get your app ready".
+(If you are curious, some of this infrastructure is built-in to Sandstorm, and some is provided by `vagrant-spk`; see also `.sandstorm/sandstorm-pkgdev.capnp` to learn more about the boundary.)
+
+Therefore, you will need to create a snapshot of `/var` that is loaded into each app instance. The steps below indicate how to do that.
+
+## Steps
+
+To improve clarity, let's temporarily stop the nginx and mysql services. (The easiest way to get them back is to run `vagrant reload`, which reboots the Linux virtual machine and starts all services that would normally auto-start.)
+
+To do that, run the following from the `.sandstorm` directory:
+
+```
+$ vagrant ssh
+$ sudo service nginx stop
+$ sudo service mysql stop
+```
+
+To verify that nginx has truly stopped, visit http://localhost:8000/ in your browser now. You will notice that your browser shows you an error page, whereas earlier it showed the app you were packaging.
+
+If your app needs data in `/var` to run properly -- for example, if it needs a MySQL or sqlite database that you have already created -- you can copy that into the `.sandstorm/on-instance-start-initial-var/` directory with the following commands:
+
+```
+$ rsync -av /var/. /opt/app/.sandstorm/on-instace-start-initial-var/
+```
+
+That should be all you need to do within while logged into the virtual machine. So you can run this command to go back to leave the `vagrant ssh` session.
+
+```
+$ exit
+```
+
+Make sure you are in the `.sandstorm/` directory, then run:
+
+```
+$ vagrant-spk dev
+```
+
+This will do the following:
+
+* Start Sandstorm within the Vagrant box, and
+* Make your app available to it.
+
+So now if you visit http://local.sandstorm.io:6080/ , you should see the ability to start an instance of your app.
+
+Does it work properly? Great! Try a second instance!
+
+At this point, you might notice that the button to start an instance of your app is labeled "New Sample App". You probably want to change the name from "New Sample App" to something better by editing `.sandstorm/sandstorm-pkgdev.capnp`.
+
+Note that it's _essential_ that you try out the app during this phase. Sandstorm emphasizes small SPK files, and we achieve this by tracing the app when `spk dev` is running, storing a list of files the app truly access. You can feel comfortable knowing that none of your personal files are available within the Vagrant virtual machine, so none of your personal files will be embedded in the SPK file.
+
+Now, quit `vagrant-spk dev` by typing `Ctrl-C` on your keyboard. The tooling will generate a `.sandstorm/sandstorm-files.list` that you can inspect.
 
 # Create the SPK file, with vagrant-spk pack
 
-Run vagrant-spk pack to create an SPK file, containing your app and all its dependencies.
+Finally, you can pack all the files of your app and the operating system components that it used by running this command:
+
+```
+$ vagrant-spk pack
+```
 
 # Distribute the SPK file!
 
