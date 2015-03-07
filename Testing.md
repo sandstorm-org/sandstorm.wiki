@@ -1,6 +1,6 @@
 # Table of contents
 
-Anyone who uses Sandstorm can test out new Sandstorm apps and features! Consider it our open beta program. Join the email list: [sandstorm-testing](https://groups.google.com/forum/#!forum/sandstorm-testing).
+Anyone who uses Sandstorm can test out new Sandstorm apps and features! Consider it our open beta program. Join the email list: [sandstorm-dev](https://groups.google.com/forum/#!forum/sandstorm-dev).
 
 The feedback that you provide will help make Sandstorm and the apps better, easier to install, and more lightweight. There is room for technical feedback, usability feedback, performance feedback, and platform consistency feedback, just to name a few. Therefore truly anyone who has used any app on Sandstorm can be helpful in making other apps better, even if you have no programming background or formal technology education.
 
@@ -14,7 +14,7 @@ This page has three sections:
 
 The most straightforward ways to find apps that need testing is to look in the [Sandstorm App List](https://sandstorm.io/apps/). Install an app, and try it. You can do so on the demo server or your own.
 
-(soon to be true:) If you're interested in testing alpha-level apps which may have bugs, but which may also have exciting functionality that you can't get anywhere else, **join the [sandstorm-testing]() email list**. If you're an **app author** or **app packager** looking for people to test your new package, please email a link to _sandstorm-testing_!
+(soon to be true:) If you're interested in testing alpha-level apps which may have bugs, but which may also have exciting functionality that you can't get anywhere else, **join the [sandstorm-dev](https://groups.google.com/forum/#!forum/sandstorm-dev) email list**. If you're an **app author** or **app packager** looking for people to test your new package, please send a link to _sandstorm-dev_ for feedback!
 
 # What to look for, when testing a Sandstorm app
 
@@ -83,4 +83,4 @@ then the author might remark that snapping your fingers three times dismisses it
 
 ## Stay casual
 
-The `sandstorm-testing` email list is a pretty casual place. It's OK to use shorthand etc. so long as it's clear what you mean.
+The `sandstorm-dev` email list is a pretty casual place. It's OK to use shorthand etc. so long as it's clear what you mean.
