@@ -14,7 +14,7 @@ This page has three sections:
 
 The most straightforward ways to find apps that need testing is to look in the [Sandstorm App List](https://sandstorm.io/apps/). Install an app, and try it. You can do so on the demo server or your own.
 
-(soon to be true:) If you're interested in testing alpha-level apps which may have bugs, but which may also have exciting functionality that you can't get anywhere else, **join the [sandstorm-dev](https://groups.google.com/forum/#!forum/sandstorm-dev) email list**. If you're an **app author** or **app packager** looking for people to test your new package, please send a link to _sandstorm-dev_ for feedback!
+If you're interested in testing alpha-level apps which may have bugs, but which may also have exciting functionality that you can't get anywhere else, **join the [sandstorm-dev](https://groups.google.com/forum/#!forum/sandstorm-dev) email list**. If you're an **app author** or **app packager** looking for people to test your new package, please send a link to _sandstorm-dev_ for feedback!
 
 # What to look for, when testing a Sandstorm app
 
