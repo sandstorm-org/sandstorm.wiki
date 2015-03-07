@@ -22,7 +22,7 @@ Make sure the app is as Sandstorm-y as possible. See the [Sandstorm App Develope
 
 * Integrates with Sandstorm login.
 
-* Defines an instance in a way where sharing instances is a sensible thing to do
+* Has a sensible granularity for each instance, so that sharing instances is a sensible thing to do
 
 * Avoids implementing internal access control, relying on Sandstorm for that.
 
@@ -32,19 +32,21 @@ Check for features in the interface which don't make sense under Sandstorm, like
 
 Check for HTML security issues that will eventually be disallowed:
 
-* The app should not embed third-party resources. Note that if it does need to embed some, this suggests that Sandstorm should grow support for that third-party resource. One example of this is Gravatar.
+* The app should not embed third-party resources. Note that if it does need to embed some, this suggests that Sandstorm should grow support for that third-party resource. One example of this might be Gravatar.
 
+Check for excessive resource use:
 
+* If you are a self-hoster, install it on your machine, click around, and run `top` in the background. Does the app seem like it's using more CPU than it should?
 
-```
-- Check for features exposed in the UI which don't make sense under Sandstorm, e.g. login buttons.
-- Check that app doesn't embed external resources (eventually this will be disallowed).
-- Check that app doesn't use excessive disk space.
-- Check that the app makes appropriate use of Sandstorm features (e.g. web publishing) where appropriate.
-- Download a backup, look at the contents, see if there's anything there that doesn't belong in user data. Keep in mind that storing non-instance-specific data in /var is bad because:
-  * It will not be upgraded when the user upgrades the app.
-  * The data is duplicated for every instance, wasting space.
-  * On managed hosting, this data is charged against the user's quota.
-- (probably more things)
+* Create some data using the app. Does it seem that the instance is using a surprisingly high amount of disk space?
 
-```
+Check if the app be made more Sandstorm-y by relying on platform features:
+
+* Consider if the app could take advantage of [web publishing](Publishing-to-the-user's-domain).
+
+Download a backup and look through the contents to see if it is storing only data that should be there. 
+
+* The backup should only contain user data. This is important for the following reasons:
+
+   * When the app is upgraded, it only gets the content of `/var` -- inversely, if the app stores its own code in `/var` then an upgrade will have half new code, half old code.
+   * The data is duplicated for every instance, wasting space. On managed hosting, this means the data is charged against the user of the app once per instance!
