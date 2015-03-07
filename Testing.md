@@ -50,3 +50,21 @@ Download a backup and look through the contents to see if it is storing only dat
 
    * When the app is upgraded, it only gets the content of `/var` -- inversely, if the app stores its own code in `/var` then an upgrade will have half new code, half old code.
    * The data is duplicated for every instance, wasting space. On managed hosting, this means the data is charged against the user of the app once per instance!
+
+# How to deliver feedback
+
+Here are some important social tips to maximize the chance that people fix the issues you find.
+
+## Express gratitude
+
+When people make a Sandstorm package, it took them time. If you show that you respect the time it took, then they will be more likely to make the changes you ask for.
+
+Good example:
+
+> The packaging for this app is a good start, and the app itself is really pretty! Thanks for building it and taking the time to prepare a package for Sandstorm. I'm sure when the app is done, lots of people will be excited to use it.
+
+## Provide a suggestion for how to improve something
+
+Good example:
+
+> I see that the app has a "Log In" button, even though when I use it, I am already logged in (because you took the time to support X-Sandstorm-Username). Is there a chance you can remove the "Log In" button? I think it would confuse people if it stayed in.
