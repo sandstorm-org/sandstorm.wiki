@@ -68,3 +68,19 @@ Good example:
 Good example:
 
 > I see that the app has a "Log In" button, even though when I use it, I am already logged in (because you took the time to support X-Sandstorm-Username). Is there a chance you can remove the "Log In" button? I think it would confuse people if it stayed in.
+
+## State the limits of your perspective -- start sentences with "I"
+
+I find that people are more receptive to my feedback if I start the sentence with "I"! This way, they can identify which parts of my request are based on my unique aesthetic preferences and which parts are probably something they might experience. For example:
+
+> When I click "Save", the app opens a modal, and I can't find a way to dismiss the modal, so I couldn't figure out how to keep using the app. I reloaded the browser tab instead.
+
+In the above example, there _might_ have been a way to dismiss the modal. If you had written this (bad example):
+
+> The modal that comes up after clicking "Save" has now way to dismiss it.
+
+then the author might remark that snapping your fingers three times dismisses it, which would presumably lead you to say that you had no way to guess that. In this case, the point is not the existence of a feature but the fact that you were unable to find it, so state your experience and the point becomes clear.
+
+## Stay casual
+
+The `sandstorm-testing` email list is a pretty casual place. It's OK to use shorthand etc. so long as it's clear what you mean.
