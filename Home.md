@@ -23,4 +23,4 @@ Docs on the Sandstorm Wiki:
 # Getting involved - ways to improve Sandstorm
 
 * [Speaker Kit - Lightning Talk](Speaker-Kit-Lightning-Talk) - Give a lightning talk near you, and help others learn about Sandstorm!
-* [Testing a Sandstorm app](Testing-apps): Advice on how to test an app and give advice to make it even better.
+* [Testing a Sandstorm app or Sandstorm itself](Testing-apps): Advice on how to test an app and give advice to make it even better.
