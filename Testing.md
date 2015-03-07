@@ -1,6 +1,6 @@
 # Table of contents
 
-Anyone who uses Sandstorm can test out new Sandstorm apps and features! Consider it our open beta program.
+Anyone who uses Sandstorm can test out new Sandstorm apps and features! Consider it our open beta program. Join the email list: [sandstorm-testing](https://groups.google.com/forum/#!forum/sandstorm-testing).
 
 The feedback that you provide will help make Sandstorm and the apps better, easier to install, and more lightweight. There is room for technical feedback, usability feedback, performance feedback, and platform consistency feedback, just to name a few. Therefore truly anyone who has used any app on Sandstorm can be helpful in making other apps better, even if you have no programming background or formal technology education.
 
