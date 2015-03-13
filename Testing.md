@@ -57,7 +57,15 @@ Here are some important social tips to maximize the chance that people fix the i
 
 ## Find the best venue, usually a Sandstorm-specific issue tracker
 
-If you are testing an app, the _best_ place to give feedback is an issue tracker specific to the Sandstorm package of that app. An example of such an issue tracker is the [tracker for the MediaWiki package](https://github.com/jparyani/mediawiki-sandstorm/issues) that belongs to Jason Paryani, the maintainer of the MediaWiki package in Sandstorm.
+If you are testing an app, the _best_ place to give feedback is an issue tracker specific to the Sandstorm package of that app. An example of such an issue tracker is the [tracker for the MediaWiki package](https://github.com/jparyani/mediawiki-sandstorm/issues) that belongs to Jason Paryani, the maintainer of the MediaWiki package in Sandstorm. You can typically find these issue trackers by:
+
+* Going to the [Sandstorm app list](http://sandstorm.io/apps/), and
+
+* Finding the app you are looking for, and
+
+* Clicking on the **Code: On GitHub** link, and
+
+* Clicking on **Issues** on the right. If you don't see an **Issues** link, try to find an icon that looks like **!**
 
 If you cannot find such an issue tracker, it might be OK to send the author a personal email, but note that those are easily lost.
 
