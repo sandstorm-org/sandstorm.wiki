@@ -55,6 +55,12 @@ Download a backup and look through the contents to see if it is storing only dat
 
 Here are some important social tips to maximize the chance that people fix the issues you find.
 
+## Find the best venue, usually a Sandstorm-specific issue tracker
+
+If you are testing an app, the _best_ place to give feedback is an issue tracker specific to the Sandstorm package of that app. An example of such an issue tracker is the [tracker for the MediaWiki package](https://github.com/jparyani/mediawiki-sandstorm/issues) that belongs to Jason Paryani, the maintainer of the MediaWiki package in Sandstorm.
+
+If you cannot find such an issue tracker, it might be OK to send the author a personal email, but note that those are easily lost.
+
 ## Express gratitude
 
 When people make a Sandstorm package, it took them time. If you show that you respect the time it took, then they will be more likely to make the changes you ask for.
