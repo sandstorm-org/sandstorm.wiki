@@ -185,8 +185,8 @@ config.serve_static_assets = true # serve the precompiled assets
 config.assets.compile = false     # don't try to compile assets on the fly
 
 config.assets.configure do |env|
+  # override the default location of tmp/cache/assets
   env.cache = ActiveSupport::Cache::FileStore.new("read-only-cache/assets")
-  # the default is tmp/cache/assets
 end
 ```
 
