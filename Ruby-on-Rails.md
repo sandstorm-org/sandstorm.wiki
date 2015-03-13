@@ -293,7 +293,7 @@ Perhaps we Sandstorm developers should develop our own tools
 that statically does what Bundler.setup and Bundler.require do dynamically.
 
 Finally, you should realize that you don't need to do all your
-development in dev mode. If you `spk pack` and install your
+development through `spk dev`. If you `spk pack` and install your
 app, you can still edit the code in-place in the `var/sandstorm/apps/<pkdId>`
 directory where it was installed.
 
