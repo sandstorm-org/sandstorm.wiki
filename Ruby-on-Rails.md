@@ -302,7 +302,7 @@ directory where it was installed.
 
 ### Referer header
 
-Sandstorm does not forward the Referer header,
+Sandstorm does not forward the `Referer` header,
 so things like `redirect_to :back` will fail.
 
 ### Accept header
