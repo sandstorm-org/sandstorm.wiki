@@ -4,9 +4,11 @@
 
 * [Here is an Intro to Sandstorm slide deck](https://docs.google.com/presentation/d/1LQBt6TYdGAE4h_qZQzyYtyyQBPNilOTPdg2VQsPcrbo/edit). It should take about 5 minutes to go through *slides 1-11*, a shrunk-down version of a talk that Kenton Varda gave once. The later slides are bonus material that you can use as-needed to answer questions.
 
+* It is based on this [full talk](https://sandstorm.io/slides) by Kenton. Kenton gave the talk at a Sourcegraph Meetup in San Francisco, and you can read [a blog post](https://sourcegraph.com/blog/sandstorm-by-kenton-varda-talk) about the event and see [a video of him delivering it](https://www.youtube.com/watch?v=P060SFEDnj4).
+
 * You are _very encouraged_ to modify the talk and the slides to fit you or your audience, if you'd like.
 
-* It is based on this [full talk](https://sandstorm.io/slides) by Kenton. Kenton gave the talk at a Sourcegraph Meetup in San Francisco, and you can read [a blog post](https://sourcegraph.com/blog/sandstorm-by-kenton-varda-talk) about the event and see [a video of him delivering it](https://www.youtube.com/watch?v=P060SFEDnj4).
+  * For example, here's a [Traditional Chinese](https://docs.google.com/presentation/d/1-ZVGV6qlQ2cug7Rl_qkSduiFkNLdCbSCuqIcLhd3sA4) translation.
 
 ## Why give a talk about Sandstorm?
 
