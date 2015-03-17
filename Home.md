@@ -24,3 +24,4 @@ Docs on the Sandstorm Wiki:
 
 * [Speaker Kit - Lightning Talk](Speaker-Kit-Lightning-Talk) - Give a lightning talk near you, and help others learn about Sandstorm!
 * [Testing a Sandstorm app or Sandstorm itself](Testing): Advice on how to test an app and give advice to make it even better.
+* [Spring 2015 Sandstorm Usability Research](Spring-2015-Sandstorm-Usability-Research): The goal of the Spring 2015 Sandstorm Usability Research effort is to take apps in the Sandstorm app list and make sure they truly serve people's needs.
