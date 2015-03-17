@@ -19,7 +19,7 @@ To help make sure there are Sandstorm apps that people will enjoy using:
         * Zoe will do this for 3 apps.
     * Find 3-5 (or so) representative users to do those representative tasks, either recording their screen or watching without screen recording (in which case it's essential to take notes).
     * Identify important issues that arose during testing, and file an issue and/or write an email about those, hopefully with a suggestion on what change would fix the issue. No long formal write-up required.
-        * Emails should presumably go to [sandstorm-dev](https://groups.google.com/forum/#!forum/sandstorm-dev); issues should presumably go to the issue tracker specific to the Sandstorm package for an app (see [How to deliver feedback](https://github.com/sandstorm-io/sandstorm/wiki/Testing#how-to-deliver-feedback)) (for instance https://github.com/kentonv/etherpad-lite/issues would be where you file the issue for Etherpad.
+        * Emails should presumably go to [sandstorm-dev](https://groups.google.com/forum/#!forum/sandstorm-dev); issues should presumably go to the issue tracker specific to the Sandstorm package for an app (see [How to deliver feedback](https://github.com/sandstorm-io/sandstorm/wiki/Testing#how-to-deliver-feedback); for instance https://github.com/kentonv/etherpad-lite/issues would be where you file the issue for Etherpad.
 * Help ensure the app improves:
     * If other Sandstorm community members have questions about an issue you filed, or an email you sent, try to answer the question.
 * Test if the changes actually improved app quality:
