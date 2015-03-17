@@ -6,6 +6,8 @@ To achieve that, we'll work as a group to do the following things.
 
 To join the team, send an email to asheesh@sandstorm.io and/or write your name down next to a task on this page.
 
+Timeframe: March 15 through May 1 2015.
+
 ## Strategy
 
 All involved should have fun, and learn about the Sandstorm platform at the same time. If you're not having fun, stop, and also send Asheesh an email in case he can improve the process for next time.
