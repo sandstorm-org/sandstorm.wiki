@@ -38,3 +38,9 @@ On May 1 2015, Asheesh will begin to write a report of how it went, so that's th
 * #openitp on freenode -- gusgus there cares about usability in privacy/security-oriented open source software.
 * Jan Borchardt - available on #opensourcedesign, see also http://www.yoroy.com/pieces/jan-borchardt-%E2%80%93-building-open-source-design-community
 * https://demo.sandstorm.io -- anyone in the world can use this Sandstorm instance for testing.
+
+## Representative tasks docs, by app
+
+Add a link here to your list of representative tasks.
+
+* Etherpad: FIXME Zoe should replace this with a link
