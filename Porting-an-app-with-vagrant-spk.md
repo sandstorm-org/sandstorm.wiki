@@ -276,3 +276,4 @@ Always a good idea.
 * Document how to handle the MySQL content specifically, and what MySQL username/password the app should use. The general plan is:
    * Pre-install MySQL, and have a hard-coded username & password that apps should use, and
    * Tell people to rsync the MySQL data into the var snapshot directory, so that there is a clear moment where they do that snapshotting (and therefore they know how to modify it).
+* `vagrant-spk init` can't generate the `.sandstorm/sandstorm-pkgdef.capnp` without basically reimplementing `spk init`, which it can't run until we've brought up the VM.  Split into two steps - one to setup Vagrant/the vm with a reasonable sandstorm development environment, and one to take spk-specific actions?
