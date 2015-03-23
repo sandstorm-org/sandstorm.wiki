@@ -1,6 +1,6 @@
 # Warning: vaporware
 
-This page describes documentation for a tool that does not yet exist. If you want a real porting guide, please read through the [Porting guide](Porting-Guide).
+This page describes documentation for a tool that does not yet fully exist. If you want a real porting guide, please read through the [Porting guide](Porting-Guide). You can find a partial implementation at [zarvox/vagrant-spk](https://github.com/zarvox/vagrant-spk).
 
 # About vagrant-spk
 
