@@ -44,3 +44,4 @@ On May 1 2015, Asheesh will begin to write a report of how it went, so that's th
 Add a link here to your list of representative tasks.
 
 * Etherpad: https://alpha.sandstorm.io/grain/Mz4t33pLFbcvwBGo9DzvW3
+* Blogging Platform: https://alpha.sandstorm.io/grain/miQZ4tQza7JdiNEEJ2JkcZ
