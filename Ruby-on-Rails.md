@@ -307,8 +307,8 @@ so things like `redirect_to :back` will fail.
 
 ### Accept header
 
-Sandstorm does not forward the `X-Requested-With` header,
-which confuses Rails in some cases. You may find it useful
+The `X-Requested-With` header is not on Sandstorm's whitelist of headers to
+forward. This can confuse Rails in some cases. You may find it useful
 to add this monkey patch as `config/initializers/sandstorm_accept_header.rb`:
 
 ```ruby
