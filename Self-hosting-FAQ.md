@@ -21,6 +21,10 @@ then you need to change the `BIND_IP` value to `0.0.0.0`.
 
 (To be pedantic, this the unspecified IPv4 address. For IPv6 compatibility, you may want  `::` instead. I haven't tested this yet.)
 
+## What are the minimum hardware requirements?
+
+You'll need an **amd64** (aka x86_64) computer with about 1GB of RAM and 5 GB of disk space. You can probably get away with less, but I wouldn't advise it.
+
 ## Why do I have to log in through Google or Github? Doesn't that defeat the point of the IndieWeb?
 
 In short, because we actually think this is the most secure option we can provide right now, though we want to do better eventually.
