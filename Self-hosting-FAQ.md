@@ -25,6 +25,8 @@ then you need to change the `BIND_IP` value to `0.0.0.0`.
 
 You'll need an **amd64** (aka x86_64) computer with about 1GB of RAM and 5 GB of disk space. You can probably get away with less, but I wouldn't advise it.
 
+Using a virtual machine from Amazon EC2, Google Compute Engine, Linode, Digital Ocean, etc., is fine; just make sure you have a recent Linux kernel. Ubuntu 14.04 is an easy and good choice of base operating system.
+
 ## Why do I have to log in through Google or Github? Doesn't that defeat the point of the IndieWeb?
 
 In short, because we actually think this is the most secure option we can provide right now, though we want to do better eventually.
