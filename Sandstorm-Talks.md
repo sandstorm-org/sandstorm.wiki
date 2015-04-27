@@ -1,0 +1,19 @@
+# About this page
+
+This page archives information about (mostly) _past_ talks that were about, or mentioned, Sandstorm.
+
+## Feb 2015
+* Brussels, Belgium. Sun February 1. Deb Nicholson & Chris Webber at FOSDEM. [Can Distros Make The Link? Let's Package the Customizable, Free Software Web of the Future!](https://fosdem.org/2015/schedule/event/can_distros_make_the_link%3F_lets_package_the_customizable,_free_software_web_of_the_future!_)
+    * Video: http://ftp.osuosl.org/pub/fosdem//2015/devroom-distributions/can_distros_make_the_link%3f_lets_package_the_customizable,_free_software_web_of_the_future!_.mp4
+    * See the Sandstorm demo starting at 24:57.
+
+## Mar 2015
+
+## Apr 2015
+
+* Chicago, IL, USA. Sat April 25. Jake Weisz at [Chicago GNU/Linux Users Group)(https://chicagolug.org/tag/jake-weisz.html). Estimated attendees: 10.
+    * Video available upon request from Jake.
+
+## May 2015
+
+## Jun 2015
