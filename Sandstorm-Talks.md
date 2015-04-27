@@ -12,7 +12,7 @@ This page archives information about (mostly) _past_ talks that were about, or m
 
 ## Apr 2015
 
-* Chicago, IL, USA. Sat April 25. Jake Weisz at [Chicago GNU/Linux Users Group)(https://chicagolug.org/tag/jake-weisz.html). Estimated attendees: 10.
+* Chicago, IL, USA. Sat April 25. Jake Weisz at [Chicago GNU/Linux Users Group](https://chicagolug.org/tag/jake-weisz.html). Estimated attendees: 10.
     * Video available upon request from Jake.
 
 ## May 2015
