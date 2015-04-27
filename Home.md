@@ -14,6 +14,7 @@ Docs on the Sandstorm Wiki:
 * [Exporting HTTP APIs](Exporting-HTTP-APIs): Learn how to write an app that exports an HTTP-based API to the world, e.g. to allow integration with a mobile client app, server-to-server requests, and more.
 * [Demo mode](Demo-mode): Learn about Sandstorm platform's "demo" mode, its features, and security considerations.
 * [Porting an app with vagrant-spk](Porting-an-app-with-vagrant-spk) This very much an **in progress** page!
+* [Sandcats dynamic DNS](Sandcats-dynamic-DNS): A user's guide to the _Sandcats.io_ DNS service.
 
 # Common problems and solutions
 
