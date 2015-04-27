@@ -6,6 +6,7 @@ This page archives information about (mostly) _past_ talks that were about, or m
 * Brussels, Belgium. Sun February 1. Deb Nicholson & Chris Webber at FOSDEM. [Can Distros Make The Link? Let's Package the Customizable, Free Software Web of the Future!](https://fosdem.org/2015/schedule/event/can_distros_make_the_link%3F_lets_package_the_customizable,_free_software_web_of_the_future!_)
     * Video: http://ftp.osuosl.org/pub/fosdem//2015/devroom-distributions/can_distros_make_the_link%3f_lets_package_the_customizable,_free_software_web_of_the_future!_.mp4
     * See the Sandstorm demo starting at 24:57.
+    * Estimated attendees: 100.
 
 ## Mar 2015
 
