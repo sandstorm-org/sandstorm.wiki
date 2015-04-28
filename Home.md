@@ -27,3 +27,4 @@ Docs on the Sandstorm Wiki:
 * [Testing a Sandstorm app or Sandstorm itself](Testing): Advice on how to test an app and give advice to make it even better.
 * [Spring 2015 Sandstorm Usability Research](Spring-2015-Sandstorm-Usability-Research): The goal of the Spring 2015 Sandstorm Usability Research effort is to take apps in the Sandstorm app list and make sure they truly serve people's needs.
 * [Sandstorm Talks](Sandstorm-Talks) that people have already given
+* [Code of Conduct](Code-of-Conduct), currently just for the Sandstorm SF Bay Meetup group.
