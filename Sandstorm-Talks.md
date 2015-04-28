@@ -2,6 +2,12 @@
 
 This page archives information about (mostly) _past_ talks that were about, or mentioned, Sandstorm.
 
+## Sep 2014
+* St. Louis, MO, USA. Friday 19 September. David Renshaw at StrangeLoop. [Cap'n Proto and Rust: Type Systems for Sharing](https://thestrangeloop.com/sessions/capn-proto-and-rust-type-systems-for-sharing)
+    * [Video](https://www.youtube.com/watch?v=A65w-qoyTYg)
+    * [Slides](https://github.com/strangeloop/StrangeLoop2014/blob/master/slides/sessions/Renshaw-CapnProtoAndRust.pdf)
+    * Estimated attendees: 200
+
 ## Feb 2015
 * Brussels, Belgium. Sun February 1. Deb Nicholson & Chris Webber at FOSDEM. [Can Distros Make The Link? Let's Package the Customizable, Free Software Web of the Future!](https://fosdem.org/2015/schedule/event/can_distros_make_the_link%3F_lets_package_the_customizable,_free_software_web_of_the_future!_)
     * Video: http://ftp.osuosl.org/pub/fosdem//2015/devroom-distributions/can_distros_make_the_link%3f_lets_package_the_customizable,_free_software_web_of_the_future!_.mp4
