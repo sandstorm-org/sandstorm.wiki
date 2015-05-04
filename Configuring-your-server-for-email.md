@@ -71,4 +71,4 @@ All you need to do is set `MAIL_URL` in sandstorm.conf (by default at `/opt/sand
 
     MAIL_URL=smtp://USERNAME:PASSWORD@SMTP_HOST:SMTP_PORT
 
-If `USERNAME` is in the form of an email address, like "user@example.com", then the "@" will need to be escaped as "%40".
+If `USERNAME` is in the form of an email address, like "user@example.com", then the "@" will need to be URL-encoded as "%40".
