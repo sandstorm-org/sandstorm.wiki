@@ -70,3 +70,5 @@ nginx requires that you provide an authentication handler for all SMTP proxies. 
 All you need to do is set `MAIL_URL` in sandstorm.conf (by default at `/opt/sandstorm/sandstorm.conf`) to a working SMTP server that will accept e-mails with the SMTP envelope's bounce address set to your grain's local address. If running at home, you can usually use your ISP's SMTP server. Otherwise, [Sendgrid](https://sendgrid.com/), [Mailgun](http://www.mailgun.com/), and [Mandrill](http://mandrill.com/) also provide such services, some with free tiers. Set the `MAIL_URL` like so:
 
     MAIL_URL=smtp://USERNAME:PASSWORD@SMTP_HOST:SMTP_PORT
+
+If `USERNAME` is in the form of an email address, like "user@example.com", then the "@" will need to be escaped as "%40".
