@@ -6,7 +6,7 @@ The purpose is to help people who run their own server have a working hostname s
 
 # Features
 
-Sandcats is **integrated into the Sandstorm installer** so you can do an install.
+Sandcats is **integrated into the Sandstorm installer** so that when you install Sandstorm, you get working DNS, including wildcard DNS.
 
 The Sandcats backend is **free, open source software** under the Apache License 2.0; you can [view and participate in the project](https://github.com/sandstorm-io/sandcats).
 
