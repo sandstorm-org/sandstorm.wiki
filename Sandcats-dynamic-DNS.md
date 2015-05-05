@@ -2,7 +2,7 @@
 
 Sandcats.io is a free-of-cost dynamic DNS service run by the Sandstorm development team.
 
-The purpose is to help people who run their own server have a working hostname so they can run a server without having to think hard about DNS. People who use Sandcats get a free domain name like _username.sandcats.io_.
+The purpose is to help people who run their own server have a working hostname so they can run a server without having to think hard about DNS. People who use Sandcats get a free domain name like _username.sandcats.io_ that points at the Sandstorm install that they control.
 
 Sandcats is a totally optional part of running your own Sandstorm instance.
 
