@@ -14,9 +14,15 @@ The Sandcats backend is **free, open source software** under the Apache License 
 
 Sandcats integrates **60-second** latency for dynamic DNS configuration via a custom UDP protocol to detect IP address changes. To achieve this low latency, when Sandcats integration is enabled, your Sandstorm server sends a UDP ping message to the central Sandcats service every 60 seconds.
 
-Sandcats uses **HTTPS client certificates** for authentication, which Sandstorm (and the install script) manage for users. You can find these certificates under `/opt/sandstorm/var/sandcats` by default.
+Sandcats uses **HTTPS client certificates** for authentication, which Sandstorm (and the install script) manage for users. You can find these certificates under `/opt/sandstorm/var/sandcats` by default. Please save these somewhere safe so you can hold onto your domain.
 
-You can **recover a domain** by using the Sandstorm installer and typing `help` at the Sandstorm prompts.
+# Recovery
+
+When you are installing Sandstorm on a new server, you can **recover a domain** automatically by using the Sandstorm installer and typing `help` at the Sandcats prompts.
+
+To manually recover a domain. Put your three `id_rsa` certificate files into the same directory on the new server (usually `/opt/sandstorm/var/sandcats`). Ensure you have your `BASE_URL` and `WILDCARD_HOST` set properly in your `sandstorm.conf`. Add `SANDCATS_BASE_DOMAIN=sandcats.io` to your `sandstorm.conf`. Now restart Sandstorm `sandstorm stop ; sandstorm start`, and wait at least 60 seconds.
+
+Check that DNS is working with `nslookup <myname>.sandcats.io` from another machine. This will help eliminate DNS as an issue when trying to access your server.
 
 # Contact us for help
 
