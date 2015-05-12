@@ -16,7 +16,7 @@ Sandcats integrates **60-second** latency for dynamic DNS configuration via a cu
 
 Sandcats uses **HTTPS client certificates** for authentication, which Sandstorm (and the install script) manage for users. You can find these certificates under `/opt/sandstorm/var/sandcats` by default. Please save these somewhere safe so you can hold onto your domain.
 
-# Recovering your domain (if you still have your keys)
+# Recovering your domain
 
 When you are installing Sandstorm on a new server, you can **recover a domain** automatically by using the Sandstorm installer and typing `help` at the Sandcats prompts.
 
