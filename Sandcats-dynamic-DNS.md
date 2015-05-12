@@ -18,8 +18,6 @@ Sandcats uses **HTTPS client certificates** for authentication, which Sandstorm 
 
 # Recovering your domain
 
-**Email-based recovery (still in beta):** When you are installing Sandstorm on a new server, you can **recover a domain** automatically by using the Sandstorm installer and typing `help` at the Sandcats prompts.
-
 **File-based recovery:** To manually recover a domain:
 
 * Find your three three `id_rsa` certificate files (usually `/opt/sandstorm/var/sandcats`) and keep them safe somewhere.
@@ -29,6 +27,11 @@ Sandcats uses **HTTPS client certificates** for authentication, which Sandstorm 
 * Edit `sandstorm.conf` to contain this line: `SANDCATS_BASE_DOMAIN=sandcats.io`
 * Now restart Sandstorm `sandstorm stop ; sandstorm start`, and wait at least 60 seconds.
 * Your DNS hostname should have auto-updated. Check that DNS is working with `nslookup <myname>.sandcats.io` from another machine. This will help eliminate DNS as an issue when trying to access your server.
+
+**Email-based recovery (still in beta):**
+
+If you have lost your three `id_rsa` files: When you are installing Sandstorm on a new server, you can **recover a domain** automatically by using the Sandstorm installer and typing `help` at the Sandcats prompts. Note that this is still in beta and probably doesn't work yet.
+
 
 # Contact us for help
 
