@@ -27,6 +27,11 @@ This page archives information about (mostly) _past_ talks that were about, or m
 
 ## Apr 2015
 
+* San Francisco, CA, USA. Fri April 24. Jack Singleton at [ThoughtWorks](http://www.thoughtworks.com)
+    * Estimated attendees: 10
+    * Showed off https://demo.sandstorm.com
+    * Gave overview of the [HackerSlides](https://github.com/jacksingleton/hacker-slides) codebase
+
 * Chicago, IL, USA. Sat April 25. Jake Weisz at [Chicago GNU/Linux Users Group](https://chicagolug.org/tag/jake-weisz.html). Estimated attendees: 10.
     * Video available upon request from Jake.
 
