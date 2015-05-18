@@ -2,6 +2,45 @@
 
 One way to use Sandstorm is to run the software on your own server.
 
+## How do I log in, if there's a problem with logging in via the web?
+
+If logging into your Sandstorm server over the web isn't working, you can reset your Sandstorm's login providers. Resetting login providers will retain all existing accounts, including account metadata such as who is an admin.
+
+These instructions assume you've installed Sandstorm as root, which is the default recommendation. If not, remove the `sudo` from the instructions below.
+
+* Use e.g. `ssh` to log into the server running Sandstorm.
+* Run this command to deconfigure all existing OAuth-based login providers.
+
+```
+sudo sandstorm reset-oauth
+```
+
+On success, it will print:
+
+```
+reset OAuth configuration
+```
+
+* Run this command to generate a token you can use to log in as an admin, for emergency administration.
+
+```
+sudo sandstorm admin-token
+```
+
+This will print a message such as:
+
+```
+Generated new admin token.
+
+Please proceed to http://sandstorm.example.com/admin/19bc20df04838fdc03101d898be075cc02de66f2 in order to access the admin settings page and configure your login system. This token will expire in 15 min, and if you take too long, you will have to regenerate a new token with `sandstorm admin-token`.
+```
+
+* Visit the link it printed out, which gives you emergency access to the server's admin panel.
+
+* From there, configure the login providers of your choosing.
+
+* Now, log in as yourself. If you log in as the first user that ever signed into this Sandstorm instance, then you will be an admin.
+
 ## Why can't I access Sandstorm from the Internet, even though the server is running?
 
 If your `sandstorm.conf` looks like this:
