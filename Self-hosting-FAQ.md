@@ -96,4 +96,13 @@ even when the app management interface seems to work fine:
 
 ![Skinny Sandstorm admin interface, showing your app instance](http://rose.makesad.us/~paulproteus/tmp/works-fine.png)
 
-The issue here is that Sandstorm runs each app on a unique, temporary subdomain, so you need to have wildcard DNS set up properly. See also [this issue in our repository](https://github.com/sandstorm-io/sandstorm/issues/114).
+This probably relates to Sandstorm's need for wildcard DNS. Sandstorm runs each app _session_ on a unique, temporary subdomain. Here's what to check:
+
+* **Make sure the `WILDCARD_HOST` has valid syntax.** In the Sandstorm config file (typically `/opt/sandstorm/sandstorm.conf`, look for the `WILDCARD_HOST` config item. Note that this should not have a protocol as part of it. A valid line might be:
+
+```
+WILDCARD_HOST=*.yourname.sandcats.io:6080
+```
+
+* **Make sure wildcard DNS works for your chosen domain**. See also [this issue in our repository](https://github.com/sandstorm-io/sandstorm/issues/114). If setting up wildcard DNS is a hassle for you, consider using our free [Sandcats dynamic DNS](Sandcats-dynamic-DNS) service for your `WILDCARD_HOST`.
+
