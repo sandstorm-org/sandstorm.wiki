@@ -60,6 +60,20 @@ then you need to change the `BIND_IP` value to `0.0.0.0`.
 
 (To be pedantic, this the unspecified IPv4 address. For IPv6 compatibility, you may want  `::` instead. I haven't tested this yet.)
 
+## What ports does Sandstorm need open?
+
+If you have a strict firewall around the server running Sandstorm, or you are at home and have to enable "port forwarding" on a home wifi gateway, here is a list of the ports Sandstorm needs. This applies on cloud providers like Amazon EC2, where the defaults allow no inbound traffic.
+
+_Default configuration_
+
+* **TCP port 6080**
+
+_Optionally_
+
+* **TCP port 443**
+* **TCP port 80**
+
+
 ## What are the minimum hardware requirements?
 
 You'll need an **amd64** (aka x86_64) computer with about 1GB of RAM and 5 GB of disk space. You can probably get away with less, but I wouldn't advise it.
