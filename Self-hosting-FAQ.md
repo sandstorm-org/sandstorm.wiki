@@ -11,29 +11,24 @@ These instructions assume you've installed Sandstorm as root, which is the defau
 * Use e.g. `ssh` to log into the server running Sandstorm.
 * Run this command to deconfigure all existing OAuth-based login providers.
 
-```
-sudo sandstorm reset-oauth
-```
+        sudo sandstorm reset-oauth
 
-On success, it will print:
+  On success, it will print:
 
-```
-reset OAuth configuration
-```
+      reset OAuth configuration
 
 * Run this command to generate a token you can use to log in as an admin, for emergency administration.
 
-```
-sudo sandstorm admin-token
-```
+        sudo sandstorm admin-token
 
-This will print a message such as:
+  This will print a message such as:
 
-```
-Generated new admin token.
+      Generated new admin token.
 
-Please proceed to http://sandstorm.example.com/admin/19bc20df04838fdc03101d898be075cc02de66f2 in order to access the admin settings page and configure your login system. This token will expire in 15 min, and if you take too long, you will have to regenerate a new token with `sandstorm admin-token`.
-```
+      Please proceed to http://sandstorm.example.com/admin/19bc20df04838fdc03101d898be075cc02de66f2
+      in order to access the admin settings page and configure your login system. This token will
+      expire in 15 min, and if you take too long, you will have to regenerate a new token with
+      `sandstorm admin-token`.
 
 * Visit the link it printed out, which gives you emergency access to the server's admin panel.
 
@@ -119,4 +114,3 @@ WILDCARD_HOST=*.yourname.sandcats.io:6080
 ```
 
 * **Make sure wildcard DNS works for your chosen domain**. See also [this issue in our repository](https://github.com/sandstorm-io/sandstorm/issues/114). If setting up wildcard DNS is a hassle for you, consider using our free [Sandcats dynamic DNS](Sandcats-dynamic-DNS) service for your `WILDCARD_HOST`.
-
