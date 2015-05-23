@@ -14,7 +14,7 @@ You can see an example here: https://sandstorm.io/vote (this redirects to a URL 
 
 * Size (for example, "12.9 MB"): This is the total amount of storage consumed by this particular grain. Some apps are more lightweight than others, and this allows you to get a sense of which grains are consuming a lot of resources.
 
-* Get Webkey link: Click this to create an API token that you can provide to mobile apps, command line automation, or other non-browser interaction methods for this grain. Any user can do this, even a guest.
+* Get Webkey link: Click this to create an API token that you can provide to mobile apps, command line automation, or other non-browser interaction methods for this grain. Any logged in user can do this.
 
 For a grain where you are the owner, you will also see:
 
