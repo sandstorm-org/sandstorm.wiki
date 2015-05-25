@@ -93,7 +93,7 @@ The Powerbox is an excellent example of the intersection between Sandstorm's pro
 
 * **Usability:** The user does not need to understand concepts like IP addresses, hostnames, access credentials, etc. in order to connect two apps. The choice is presented in a way that non-technical users can grasp.
 * **Security:** The platform can automatically infer the proper security settings from the user's choice: obviously, the user wants the requesting app to have permission to access the target they chose, and no others.
-* **Freedom:** An app can never request permission to a _specific_ other app, but can only ask for something implemetning the desired _API_. The user can always substitute any compatible app. This helps to prevent vendor lock-in, where all apps from a vendor integrate only with each other and fail to give the user any ability to swap out one app for a third party app.
+* **Freedom:** An app can never request permission to a _specific_ other app, but can only ask for something implementing the desired _API_. The user can always substitute any compatible app. This helps to prevent vendor lock-in, where all apps from a vendor integrate only with each other and fail to give the user any ability to swap out one app for a third party app.
 
 _Note: As of this writing (May 2015), the powerbox is still in the process of being implemented. This is why we have not yet implemented full confinement, as mentioned above: without the powerbox, it would be too limiting._
 
@@ -117,7 +117,7 @@ An app's only communication to the outside world is done through a single Cap'n 
 
 #### Client Sandboxing
 
-On the client side, Sandstorm isolates apps by requiring every app to run on a separate, randomly-generated hostname. Because of this, Sandstorm requries a [wildcard host](Why-Sandstorm-needs-a-wildcard-host).
+On the client side, Sandstorm isolates apps by requiring every app to run on a separate, randomly-generated hostname. Because of this, Sandstorm requires a [wildcard host](Why-Sandstorm-needs-a-wildcard-host).
 
 Sandstorm not only hosts each grain at a separate origin, but actually creates a new origin for every _session_. That is, every time a user opens a document, it is hosted at a new one-off cryptographically-random hostname which expires shortly after the document is closed.
 
@@ -139,7 +139,7 @@ Etherpad has, over the last several months, disclosed several vulnerabilities fa
 * Information leaks allowing someone with access to one document on the server to discover and read other documents.
 * Various other minor information leaks of user and system information.
 
-None of these problems have affected Etherpad on Sandstorm, because Sandstorm runs every Etherpad document in a separate container, and because Sandstorm implements auhentication, sharing, and access control.
+None of these problems have affected Etherpad on Sandstorm, because Sandstorm runs every Etherpad document in a separate container, and because Sandstorm implements authentication, sharing, and access control.
 
 #### Wordpress
 
