@@ -1,6 +1,6 @@
 **Sandstorm is a Security product.**
 
-We like to say that Sandstorm's priorities are Usability, Security, and Freedom. In pubilc, we tend to talk more about usability and freedom, because those are the priorities users are most excited about. However, within the team, we are just as passionate -- if not more so -- about security.
+We like to say that Sandstorm's priorities are Usability, Security, and Freedom. In public, we tend to talk more about usability and freedom, because those are the priorities users are most excited about. However, within the team, we are just as passionate -- if not more so -- about security.
 
 Ultimately, our goal is that, to the maximum extent possible, users need not worry about security, because using the system intuitively will result in the desired security properties "by default". Moreover, we aim to allow network administrators to be able to say: "As long as it's on Sandstorm, you can run whatever apps you want, because we trust Sandstorm to keep things secure."
 
@@ -14,9 +14,9 @@ Sandstorm's most important security goal is to ensure that security bugs in appl
 
 * A buggy app should not allow an attacker to compromise the rest of the system or network.
 * A buggy app should not be able to grant attackers access even to itself.
-* A buggy app should not be able to private data to the internet.
+* A buggy app should not be able to expose private data to the internet.
 
-Obviously, Sandstorm cannot defend against every possible app bug, especially when apps need access to sensitive resouces in order to function. However, security is about risk management, and there is much that Sandstorm can and does do to greatly reduce the user's or the network admin's overall risk.
+Obviously, Sandstorm cannot defend against every possible app bug, especially when apps need access to sensitive resources in order to function. However, security is about risk management, and there is much that Sandstorm can and does do to greatly reduce the user's or the network admin's overall risk.
 
 #### Defense against malicious apps
 
@@ -24,7 +24,7 @@ Sandstorm does not just aim to defend against buggy apps, but also actively mali
 
 Again, obviously, Sandstorm cannot prevent an app from misusing permissions that a user has explicitly granted to it. But, making an app explicitly request such permissions makes it much easier for users to understand what is happening and defend themselves.
 
-#### Defense agaist surveillance and profiling
+#### Defense against surveillance and profiling
 
 In the world of Software-as-a-Service, it is common practice for web apps to collect information about individual users, commonly for the purpose of building advertising profiles. We at Sandstorm feel that any such collection is only ethical with the user's full knowledge and consent. Unfortunately, in practice, profiling usually happens behind the user's back.
 
@@ -50,11 +50,11 @@ It's important to note that Sandstorm can only truly enforce a binary has access
 
 #### True Confinement
 
-A Sandstorm app, by default, is totally isolated from the network. It cannot conect to anyone; it can only receive proxied HTTP requests from the user. Thus, by default, an app cannot "phone home" to its developers' servers, and cannot build an advertising profile on you, unless you give it permission to do so.
+A Sandstorm app, by default, is totally isolated from the network. It cannot connect to anyone; it can only receive proxied HTTP requests from the user. Thus, by default, an app cannot "phone home" to its developers' servers, and cannot build an advertising profile on you, unless you give it permission to do so.
 
-It's worth noting that it may be possible for a malicious app to leak small amounts of information through "covert channels". For example, if the developer is able to run another app on the same server where the user's instance of teh app is running (perhaps because both are running in a shared hosting environment), then the two app instances may be able to communicate by varying their CPU usage and observing the timing changes caused by those variations. Sandstorm ultimately cannot prevent these kinds of attacks. However, since covert channels are very obviously malicious, any developer caught using one would risk serious PR and possibly legal consequences, which should hopefully deter any large company from doing such a thing. Moreover, covert channels are usually very limited in bandwidth. Sandstorm ensures that it is not possible to bootstrap a normal communications channel by leaking plain bits -- in technical terms, _capabilities_ in Sandstorm are never just bits, and therefore you cannot leak _capabilities_ via covert channels.
+It's worth noting that it may be possible for a malicious app to leak small amounts of information through "covert channels". For example, if the developer is able to run another app on the same server where the user's instance of the app is running (perhaps because both are running in a shared hosting environment), then the two app instances may be able to communicate by varying their CPU usage and observing the timing changes caused by those variations. Sandstorm ultimately cannot prevent these kinds of attacks. However, since covert channels are very obviously malicious, any developer caught using one would risk serious PR and possibly legal consequences, which should hopefully deter any large company from doing such a thing. Moreover, covert channels are usually very limited in bandwidth. Sandstorm ensures that it is not possible to bootstrap a normal communications channel by leaking plain bits -- in technical terms, _capabilities_ in Sandstorm are never just bits, and therefore you cannot leak _capabilities_ via covert channels.
 
-_**Alpha Notice:** As of this writing (May 2015), Sandstorm is in alpha. Key features allowing a user to easily grant an application access to external resources are still in development. In order to make Sandstorm more useful to alpha testers and early adopters, we have temporarily opened some intentional holes in our confinement model. For exmaple, we have allowed outgoing HTTP to arbitrary servers in order to permit the TinyTiny RSS app to fetch RSS feeds, and we have allowed incoming and outgoing SMTP (with certain restrictions) to allow email clients to work. These holes will be closed as soon as the Powerbox UI and drivers make them obsolete, but in the meantime Sandstorm does not yet implement true confinement._
+_**Alpha Notice:** As of this writing (May 2015), Sandstorm is in alpha. Key features allowing a user to easily grant an application access to external resources are still in development. In order to make Sandstorm more useful to alpha testers and early adopters, we have temporarily opened some intentional holes in our confinement model. For example, we have allowed outgoing HTTP to arbitrary servers in order to permit the TinyTiny RSS app to fetch RSS feeds, and we have allowed incoming and outgoing SMTP (with certain restrictions) to allow email clients to work. These holes will be closed as soon as the Powerbox UI and drivers make them obsolete, but in the meantime Sandstorm does not yet implement true confinement._
 
 #### Capability-based Usable Security
 
