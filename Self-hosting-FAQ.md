@@ -36,6 +36,9 @@ These instructions assume you've installed Sandstorm as root, which is the defau
 
 * Now, log in as yourself. If you log in as the first user that ever signed into this Sandstorm instance, then you will be an admin.
 
+## Why does Sandstorm require a wildcard host?
+
+See [Why Sandstorm needs a wildcard host](Why-Sandstorm-needs-a-wildcard-host).
 ## Why can't I access Sandstorm from the Internet, even though the server is running?
 
 If your `sandstorm.conf` looks like this:
