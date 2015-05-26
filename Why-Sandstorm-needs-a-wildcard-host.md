@@ -6,7 +6,7 @@ Setting up wildcard DNS and especially SSL can be difficult and costly, which co
 
 Sandstorm is designed to implement strong sandboxing of apps, such that users need not worry about the risk that a malicious -- or simply buggy -- app might interfere with other apps or the rest of the network. Our goal is for the network admins to be able to say: "As long as it's on Sandstorm, you can run whatever apps you want, because we trust Sandstorm to keep things secure."
 
-Using a wildcard host is just one part of Sandstorm's security model.
+Using a wildcard host is just one part of [Sandstorm's security model](https://github.com/sandstorm-io/sandstorm/wiki/Security-Practices-Overview).
 
 ### How does Sandstorm use its wildcard?
 
