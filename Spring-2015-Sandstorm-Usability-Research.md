@@ -45,4 +45,3 @@ Add a link here to your list of representative tasks.
 
 * Etherpad: https://alpha.sandstorm.io/grain/Mz4t33pLFbcvwBGo9DzvW3
 * Blogging Platform: https://alpha.sandstorm.io/grain/miQZ4tQza7JdiNEEJ2JkcZ
-* Mega-in-progress Email: https://alpha.sandstorm.io/grain/xFb6LjBgx2aQ9eRrFRCzC2
