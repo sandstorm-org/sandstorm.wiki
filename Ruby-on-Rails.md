@@ -15,7 +15,7 @@ for doing your own app port.
 
 This guide assumes that you are familiar with the basics
 of porting Sandstorm apps, as outlined
-in the [[Porting Guide]].
+in the [[Packaging Guide]].
 
 Some of the information here might also be useful for
 porting non-Rails Ruby apps.

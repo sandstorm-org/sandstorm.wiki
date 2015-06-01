@@ -2,7 +2,7 @@
 
 This page is a stub. Eventually it will contain a tutorial on how to use Python in a Sandstorm app. (Want to contribute? Edit this page!)
 
-For general information about porting apps in any language, see [[Porting-Guide]].
+For general information about porting apps in any language, see [[Packaging-Guide]].
 
 ## Gotchas
 
