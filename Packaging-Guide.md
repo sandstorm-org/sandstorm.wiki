@@ -1,6 +1,6 @@
 # Sandstorm Packaging Guide
 
-This tutorial will show you how to package an app to [Sandstorm](https://sandstorm.io) in five minutes.
+This tutorial will show you how to package an app for [Sandstorm](https://sandstorm.io) in five minutes.
 
 A Sandstorm application package includes the entire userspace needed to run your app, including all binaries, libraries, modules, etc. Normally, figuring out exactly what to put in a package could be tedious. Sandstorm makes it easy by employing a trick: it watches your server running on your development machine and pulls in all the files the server uses.
 
