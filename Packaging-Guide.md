@@ -34,11 +34,13 @@ For some frameworks, we have special tools and/or guides to help you package app
 
 Even if your framework is listed above, you should still read everything on this page as well in order to better understand Sandstorm.
 
-## Generic steps
+## Generic steps, if your main OS is Linux
+
+**Note**: These steps assume your app is running on the same machine as Sandstorm. If you are running Sandstorm via Vagrant, follow the packaging guide on the [[Install Sandstorm via Vagrant]] page.
 
 ### Write an app
 
-You can write your app on absolutely any tech stack that runs on Linux. Just write a web app the way you normally would. Make sure it stores all data under `/var`, because the rest of the filesystem will be read-only when running in Sandstorm.
+You can write your app on absolutely any tech stack that runs on Linux. Write a web app the way you normally would. Make sure it stores all data under `/var`, because the rest of the filesystem will be read-only when running in Sandstorm.
 
 For the sake of this tutorial, we'll use this simple [Node.js](http://nodejs.org) app, which will call `main.js`:
 
