@@ -59,8 +59,10 @@ To do that, visit the [Vagrant website](https://www.vagrantup.com/), click "Down
 
 For now:
 
+```bash
   git clone https://github.com/sandstorm-io/vagrant-spk
-  export PATH="$PWD/vagrant-spk:$PATH"
+  export PATH="$(pwd)/vagrant-spk:$PATH"
+```
 
 Future thoughts:
 
