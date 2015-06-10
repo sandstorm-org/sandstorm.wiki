@@ -44,11 +44,37 @@ cd sandstorm
 vagrant up
 ```
 
+You're looking for this message:
+
 If you get a `vagrant: Command not found` error, then make sure you've properly installed VirtualBox and Vagrant.
 
-This will go and fetch a simple version of Ubuntu, and get it set up for Sandstorm. When it's ready, you can run vagrant ssh to access your box, and start up your sandstorm server.
+This will go and fetch a simple version of Ubuntu, and get it set up for Sandstorm. When you get your shell prompt back, Sandstorm should now be running.
+
+## How to use Sandstorm ##
+
+You should now be able to visit http://localhost:6080/ and see the Sandstorm interface. Sandstorm is now running properly on your computer, which means you can install apps, create documents with them, develop apps, and more.
+
+Here is how to sign in as an admin, using the pre-made developer accounts:
+
+* Visit http://localhost:6080/ in a web browser.
+* Click the **Sign in** button in the top.
+* Click **Sign in with a Dev Account**.
+* Click **Log in as Alice (admin)**.
+
+You should be able to enjoy the Sandstorm interface now. (If you're a developer, you might use the other accounts, such as Bob and Carol, to test how an app responds to different users visiting it.)
 
 ## What's Next ##
+
+What's next depends on what you're trying to do.
+
+### If your goal is to try Sandstorm as a user, not a developer ###
+
+### If your goal is to develop an app for Sandstorm ###
+
+
+
+
+You''ll need to know the fol
 
 If you're working on Sandstorm itself, you're in pretty good shape. Vagrant will mount the `sandstorm/` directory to `/vagrant/` and sync changes between the two.
 
