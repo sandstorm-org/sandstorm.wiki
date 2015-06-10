@@ -1,10 +1,10 @@
 # Warning: vaporware
 
-This page describes documentation for a tool that does not yet fully exist. If you want a real packaging guide, please read through the [Packaging guide](Packaging-Guide). You can find a partial implementation at [zarvox/vagrant-spk](https://github.com/zarvox/vagrant-spk).
+This page describes documentation for a tool that does not yet fully exist. If you want a real packaging guide, please read through the [Packaging guide](Packaging-Guide). You can find a partial implementation at [sandstorm-io/vagrant-spk](https://github.com/sandstorm-io/vagrant-spk).
 
 # About vagrant-spk
 
-`vagrant-spk` is a tool that makes it easy to take a PHP/MySQL-based web application that runs on Linux and make a Sandstorm package from it. It is called `vagrant-spk` because it relies on Vagrant, a tool that makes it (supposedly) easy to create disposable virtual Linux systems.
+`vagrant-spk` is a tool that makes it easy to take a web application that runs on Linux and make a Sandstorm package from it. It is called `vagrant-spk` because it relies on Vagrant, a tool that makes it (supposedly) easy to create disposable virtual Linux systems.
 
 `vagrant-spk` emphasizes:
 
@@ -27,7 +27,7 @@ To package an app for Sandstorm with `vagrant-spk`, you will need to follow thes
 * Distribute your SPK file to yourself (on your own Sandstorm instance) and (optionally) add it to the Sandstorm App List.
 * Optional, but recommended: Push the files created by `vagrant-spk` into version control.
 
-Right now, `vagrant-spk` is built with PHP/MySQL apps in mind. We hope to enhance it over time to work for a wider variety of apps.
+Right now, `vagrant-spk` is built primarily with PHP/MySQL apps in mind. We hope to enhance it over time to work for a wider variety of apps.
 
 The rest of this document shows how to package a sample PHP/MySQL app for Sandstorm, using `vagrant-spk`.
 
@@ -56,6 +56,13 @@ then you will need to install Vagrant. (Note that installing Vagrant also instal
 To do that, visit the [Vagrant website](https://www.vagrantup.com/), click "Download", and install it. Once you can run `vagrant --version` in a terminal or command prompt, continue with these instructions.
 
 # Install vagrant-spk
+
+For now:
+
+  git clone https://github.com/sandstorm-io/vagrant-spk
+  export PATH="$PWD/vagrant-spk:$PATH"
+
+Future thoughts:
 
 Uh, so this will be a shell script, I was thinking.
 
