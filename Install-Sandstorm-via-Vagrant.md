@@ -23,8 +23,10 @@ In addition to getting a pre-configured VM up and running, Vagrant gives you eas
 
 Vagrant works with a bunch of different virtualization systems. VirtualBox is free, and easy to set up on your machine. So your first two steps:
 
-1. Install [Vagrant](https://www.vagrantup.com/downloads.html), or `brew install vagrant`
-2. Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) or `brew cask install virtualbox`
+1. Install [Vagrant](https://www.vagrantup.com/downloads.html) via the instructions on the Vagrant website.
+2. Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) via the instructions on the Vagrant website.
+
+(Note: If you prefer to use Homebrew, you can try these instead: `brew install vagrant` and `brew cask install virtualbox`.)
 
 While that's getting set up, make sure you grab the Sandstorm source files, and cd into the Sandstorm directory.
 
