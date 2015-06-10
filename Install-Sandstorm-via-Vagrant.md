@@ -28,6 +28,14 @@ Vagrant works with a bunch of different virtualization systems. VirtualBox is fr
 
 (Note: If you prefer to use Homebrew, you can try these instead: `brew install vagrant` and `brew cask install virtualbox`.)
 
+Make sure your system has git:
+
+```
+git --version
+```
+
+This should output something like `git version x.y.z`. If so, great! Otherwise, you'll need to install git.
+
 While that's getting set up, make sure you grab the Sandstorm source files, and cd into the Sandstorm directory.
 
 ```
