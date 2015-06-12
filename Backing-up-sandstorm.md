@@ -4,7 +4,7 @@ Backing up sandstorm is simple. You can backup an individual grain by clicking t
 
 and taking a filesystem snapshot of /opt/sandstorm. If your filesystem doesn't support online snapshots you can make a quick backup by  running:
 
-    cd /opt/sandstorm; sudo find . | cpio -vpdum [the destination of your backup]
+    cp -a /opt/sandstorm [the destination of your backup]
 
 Alternatively one can make a backup using tar
 
