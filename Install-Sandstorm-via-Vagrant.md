@@ -74,7 +74,7 @@ What's next depends on what you're trying to do.
 
 
 
-You''ll need to know the fol
+You'll need to know the following:
 
 If you're working on Sandstorm itself, you're in pretty good shape. Vagrant will mount the `sandstorm/` directory to `/vagrant/` and sync changes between the two.
 
