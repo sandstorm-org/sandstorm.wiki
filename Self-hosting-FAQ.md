@@ -78,6 +78,16 @@ You'll need an **amd64** (aka x86_64) computer with about 1GB of RAM and 5 GB of
 
 Using a virtual machine from Amazon EC2, Google Compute Engine, Linode, Digital Ocean, etc., is fine; just make sure you have a recent Linux kernel. Ubuntu 14.04 is an easy and good choice of base operating system.
 
+## My virtual machine doesn't have that much RAM, can I run it anyway?
+
+It might help to set up swap space:
+
+    dd if=/dev/zero of=/swap.img bs=1M count=1024
+    mkswap /swap.img
+    swapon /swap.img
+
+    echo /swap.img swap swap defaults 0 0 >> /etc/fstab
+
 ## Why do I have to log in through Google or Github? Doesn't that defeat the point of the IndieWeb?
 
 In short, because we actually think this is the most secure option we can provide right now, though we want to do better eventually.
