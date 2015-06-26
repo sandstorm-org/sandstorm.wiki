@@ -78,9 +78,13 @@ You'll need an **amd64** (aka x86_64) computer with about 1GB of RAM and 5 GB of
 
 Using a virtual machine from Amazon EC2, Google Compute Engine, Linode, Digital Ocean, etc., is fine; just make sure you have a recent Linux kernel. Ubuntu 14.04 is an easy and good choice of base operating system.
 
-## My virtual machine doesn't have that much RAM, can I run it anyway?
+## Sometimes I randomly see a lot of errors across the board, while other times the same functions work fine. What's going on?
 
-It might help to set up swap space:
+Do you have enough RAM? Linux will start randomly killing processes when it's low on RAM. Each grain you have open (or had open in the last couple minutes) will probably consume 50MB-500MB of RAM, depending on the app. We therefore recommend using a server with at least 2GB. If you have less that that, see the next question.
+
+## My virtual machine doesn't have that much RAM, what can I do?
+
+It might help to set up swap space. The following commands will set up a file on-disk to use as swap:
 
     dd if=/dev/zero of=/swap.img bs=1M count=1024
     mkswap /swap.img
