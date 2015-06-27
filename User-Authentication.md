@@ -22,21 +22,7 @@ Per the [current implementation](https://github.com/sandstorm-io/sandstorm/blob/
 
 * `X-Sandstorm-User-Id`: This is set to the user's current user ID, which is the first 128 bits of a SHA-256. For example: `0ba26e59c64ec75dedbc11679f267a40`
 
-* `X-Sandstorm-Permissions`: When the admin requests the page, this contains all permissions defined in the package's `sandstorm-pkgdef.capnp`. For everyone else, it is empty.
-
-### More about X-Sandstorm-Permissions
-
-The purpose of this header is to let the app understand what permissions the user visiting the grain has.
-
-Right now, the way it works is that for the grain *owner*, this contains all permissions defined in the package's `sandstorm-pkgdef.capnp`. For example, the MediaWiki app needs to find out if this user is the one that created the grain, so its package definition includes:
-
-```
-bridgeConfig = (viewInfo = (permissions = [(name = "admin")]))
-```
-
-This way, the app can tell if the string `admin` appears in the inbound `X-Sandstorm-Permissions` header. If so, the user is an admin!
-
-**In the future**, this header will eventually contain a list of permissions that the grain's owner has granted to whoever is visiting the grain. Note that this "sharing" functionality is not yet built, so it does not do that yet.
+* `X-Sandstorm-Permissions`: This contains a list of the permissions held by the current user. Permissions are defined in the package's `sandstorm-pkgdef.capnp`. The grain's owner holds every permission and can use the "Share" button to authorize other users.
 
 ## Apps operating without sandstorm-http-bridge
 
