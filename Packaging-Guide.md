@@ -6,7 +6,7 @@ A Sandstorm application package includes the entire userspace needed to run your
 
 Let's walk through an example.
 
-(If you get stuck, see [[Packaging-Troubleshooting]].)
+(If you get stuck, see [[Packaging Troubleshooting]].)
 
 ## Prerequisites
 
