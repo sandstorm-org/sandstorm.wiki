@@ -6,6 +6,8 @@ For general information about porting apps in any language, see [[Packaging-Guid
 
 ## Gotchas
 
+### KeyError: 'getpwuid(): uid not found: 1000'
+
 Due to a [bug in Python](http://bugs.python.org/issue10496), an exception will be thrown at startup if Python can't determine the current uid's home directory. In general, the concept of a "home directory" does not make sense in Sandstorm.
 
 This can be worked around by defining the `HOME` environment variable in `sandstorm-pkgdef.capnp`. Look for the `environ` field and add `HOME` to it like so:
