@@ -12,3 +12,6 @@ const myCommand :Spk.Manifest.Command = (
   ]
 );
 ```
+
+## OSError: [Errno 30] Read-only file system: '/someapp/somedirectory'
+The app directory is read only, so create a symlink from someapp/somedirectory to /var/somedirectory
