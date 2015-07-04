@@ -1,6 +1,6 @@
 This tutorial will show you how to setup your personal sandstorm instance with support for e-mail.
 
-First, a quick rundown of how email works in sandstorm. Sandstorm is running an SMTP server on port 30025 that will accept email of the form `publicId`@`hostname`. `publicId` is randomly generated for every grain that handles e-mail, and `hostname` is extracted from the `BASE_URL` parameter in sandstorm.conf (which is initially created by the installer script). Outgoing e-mail is sent through an external SMTP server, controllable by the `MAIL_URL` parameter in `sandstorm.conf`. When sending e-mails, the only valid "From" addresses are the grain's generated `publicId`@`hostname` address, or the verified email from the user's account (e.g. the e-mail address obtained via Google or Github login). The interfaces for sending/receiving e-mails are available in [hack-session.capnp](../blob/master/src/sandstorm/hack-session.capnp).
+First, a quick rundown of how email works in sandstorm. Sandstorm is running an SMTP server on port 30025 that will accept email of the form `publicId`@`hostname`. `publicId` is randomly generated for every grain that handles e-mail, and `hostname` is extracted from the `BASE_URL` parameter in sandstorm.conf (which is initially created by the installer script). Outgoing e-mail is sent through an external SMTP server, controllable by the `SMTP Url` configuration under Admin Settings (the `MAIL_URL` parameter in `sandstorm.conf` has been deprecated). When sending e-mails, the only valid "From" addresses are the grain's generated `publicId`@`hostname` address, or the verified email from the user's account (e.g. the e-mail address obtained via Google or Github login). The interfaces for sending/receiving e-mails are available in [hack-session.capnp](../blob/master/src/sandstorm/hack-session.capnp).
 
 ## Prerequisites
 * A personal domain at which you are running your Sandstorm server.
@@ -67,8 +67,8 @@ nginx requires that you provide an authentication handler for all SMTP proxies. 
 
 ### Outgoing SMTP
 
-All you need to do is set `MAIL_URL` in sandstorm.conf (by default at `/opt/sandstorm/sandstorm.conf`) to a working SMTP server that will accept e-mails with the SMTP envelope's bounce address set to your grain's local address. If running at home, you can usually use your ISP's SMTP server. Otherwise, [Sendgrid](https://sendgrid.com/), [Mailgun](http://www.mailgun.com/), and [Mandrill](http://mandrill.com/) also provide such services, some with free tiers. Set the `MAIL_URL` like so:
+All you need to do is configure the `SMTP Url` field under Admin Settings to a working SMTP server that will accept e-mails with the SMTP envelope's bounce address set to your grain's local address. If running at home, you can usually use your ISP's SMTP server. Otherwise, [Sendgrid](https://sendgrid.com/), [Mailgun](http://www.mailgun.com/), and [Mandrill](http://mandrill.com/) also provide such services, some with free tiers. The SMTP Url looks like this:
 
-    MAIL_URL=smtp://USERNAME:PASSWORD@SMTP_HOST:SMTP_PORT
+    smtp://USERNAME:PASSWORD@SMTP_HOST:SMTP_PORT
 
 If `USERNAME` is in the form of an email address, like "user@example.com", then the "@" will need to be URL-encoded as "%40".
