@@ -32,6 +32,15 @@ Sandcats uses **HTTPS client certificates** for authentication, which Sandstorm 
 
 If you have lost your three `id_rsa` files: When you are installing Sandstorm on a new server, you can **recover a domain** automatically by using the Sandstorm installer and typing `help` at the Sandcats prompts. Note that this is still in beta and probably doesn't work yet.
 
+# Disabling the sandcats service
+
+If you want to run Sandstorm without the Sandstorm service, remove the
+
+```bash
+SANDCATS_BASE_DOMAIN=...
+```
+
+line from your `/opt/sandstorm/sandstorm.conf`. That will disable the functionality. Note that this does not delete any domains you registered. It does cause them to stop updating.
 
 # Contact us for help
 
