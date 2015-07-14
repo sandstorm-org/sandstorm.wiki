@@ -2,7 +2,6 @@
 
 * [[Backing up sandstorm]] 
 * [[Code of Conduct]] 
-* [[Configuring your server for email]] 
 * [[Demo mode]] 
 * [[Exporting HTTP APIs]] 
 * [[Get Involved]] 
