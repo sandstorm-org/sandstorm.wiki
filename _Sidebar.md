@@ -7,7 +7,6 @@
 * [[Home]] 
 * [[Install Sandstorm via Vagrant]] 
 * [[Packaging Troubleshooting]] 
-* [[Publishing to the user's domain]] 
 * [[Pull Request   Code Review Procedure]] 
 * [[Pure client apps]] 
 * [[Python]] 
