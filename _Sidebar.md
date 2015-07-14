@@ -1,6 +1,5 @@
 **Pages**
 
-* [[Backing up sandstorm]] 
 * [[Code of Conduct]] 
 * [[Exporting HTTP APIs]] 
 * [[Get Involved]] 
