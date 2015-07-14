@@ -23,6 +23,5 @@
 * [[Spring 2015 Sandstorm Usability Research]] 
 * [[Testing]] 
 * [[User Authentication]] 
-* [[Using Email From Your Sandstorm App]] 
 * [[Using the Sandstorm Top Bar]] 
 * [[Why Sandstorm needs a wildcard host]] 
