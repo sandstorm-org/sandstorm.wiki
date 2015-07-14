@@ -6,7 +6,6 @@
 * [[Get Involved]] 
 * [[Home]] 
 * [[Install Sandstorm via Vagrant]] 
-* [[Packaging Guide]] 
 * [[Packaging Troubleshooting]] 
 * [[Publishing to the user's domain]] 
 * [[Pull Request   Code Review Procedure]] 
