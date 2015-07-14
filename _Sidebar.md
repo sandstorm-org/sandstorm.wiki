@@ -8,7 +8,6 @@
 * [[Install Sandstorm via Vagrant]] 
 * [[Packaging Guide]] 
 * [[Packaging Troubleshooting]] 
-* [[Porting Guide]] 
 * [[Publishing to the user's domain]] 
 * [[Pull Request   Code Review Procedure]] 
 * [[Pure client apps]] 
