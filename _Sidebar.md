@@ -18,5 +18,4 @@
 * [[Speaker Kit Lightning Talk]] 
 * [[Spring 2015 Sandstorm Usability Research]] 
 * [[Testing]] 
-* [[User Authentication]] 
 * [[Using the Sandstorm Top Bar]] 
