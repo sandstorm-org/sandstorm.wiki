@@ -20,4 +20,3 @@
 * [[Testing]] 
 * [[User Authentication]] 
 * [[Using the Sandstorm Top Bar]] 
-* [[Why Sandstorm needs a wildcard host]] 
