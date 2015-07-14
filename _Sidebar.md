@@ -2,7 +2,6 @@
 
 * [[Backing up sandstorm]] 
 * [[Code of Conduct]] 
-* [[Demo mode]] 
 * [[Exporting HTTP APIs]] 
 * [[Get Involved]] 
 * [[Home]] 
