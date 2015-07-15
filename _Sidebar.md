@@ -9,7 +9,6 @@
 * [[Pull Request   Code Review Procedure]] 
 * [[Pure client apps]] 
 * [[Python]] 
-* [[Ruby on Rails]] 
 * [[Sandcats dynamic DNS]] 
 * [[Sandstorm App Developer Handbook]] 
 * [[Sandstorm Talks]] 
