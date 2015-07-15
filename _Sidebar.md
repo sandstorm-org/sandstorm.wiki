@@ -12,7 +12,6 @@
 * [[Sandstorm App Developer Handbook]] 
 * [[Sandstorm Talks]] 
 * [[Security Practices Overview]] 
-* [[Self hosting FAQ]] 
 * [[Speaker Kit Lightning Talk]] 
 * [[Spring 2015 Sandstorm Usability Research]] 
 * [[Testing]] 
