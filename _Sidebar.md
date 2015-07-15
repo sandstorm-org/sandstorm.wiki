@@ -5,7 +5,6 @@
 * [[Get Involved]] 
 * [[Home]] 
 * [[Install Sandstorm via Vagrant]] 
-* [[Packaging Troubleshooting]] 
 * [[Pull Request   Code Review Procedure]] 
 * [[Pure client apps]] 
 * [[Sandcats dynamic DNS]] 
