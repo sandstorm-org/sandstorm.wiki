@@ -9,7 +9,6 @@
 * [[Pure client apps]] 
 * [[Sandcats dynamic DNS]] 
 * [[Sandstorm Talks]] 
-* [[Security Practices Overview]] 
 * [[Speaker Kit Lightning Talk]] 
 * [[Spring 2015 Sandstorm Usability Research]] 
 * [[Testing]] 
