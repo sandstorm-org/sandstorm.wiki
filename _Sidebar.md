@@ -8,7 +8,6 @@
 * [[Packaging Troubleshooting]] 
 * [[Pull Request   Code Review Procedure]] 
 * [[Pure client apps]] 
-* [[Python]] 
 * [[Sandcats dynamic DNS]] 
 * [[Sandstorm App Developer Handbook]] 
 * [[Sandstorm Talks]] 
