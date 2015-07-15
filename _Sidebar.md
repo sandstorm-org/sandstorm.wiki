@@ -8,7 +8,6 @@
 * [[Pull Request   Code Review Procedure]] 
 * [[Pure client apps]] 
 * [[Sandcats dynamic DNS]] 
-* [[Sandstorm App Developer Handbook]] 
 * [[Sandstorm Talks]] 
 * [[Security Practices Overview]] 
 * [[Speaker Kit Lightning Talk]] 
