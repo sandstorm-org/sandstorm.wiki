@@ -5,7 +5,6 @@
 * [[Get Involved]] 
 * [[Home]] 
 * [[Pull Request   Code Review Procedure]] 
-* [[Pure client apps]] 
 * [[Sandcats dynamic DNS]] 
 * [[Sandstorm Talks]] 
 * [[Speaker Kit Lightning Talk]] 
