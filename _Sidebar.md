@@ -1,7 +1,6 @@
 **Pages**
 
 * [[Code of Conduct]] 
-* [[Exporting HTTP APIs]] 
 * [[Get Involved]] 
 * [[Home]] 
 * [[Pull Request   Code Review Procedure]] 
