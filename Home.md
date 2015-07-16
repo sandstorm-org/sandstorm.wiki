@@ -3,6 +3,7 @@ Welcome to the Sandstorm wiki!
 # Technical documentation
 
 * [docs.sandstorm.io](https://docs.sandstorm.io/) contains documentation on how to **use**, **develop apps** for, or **administer** Sandstorm.
+* To edit the docs, submit pull requests to the `docs` folder in the [main Sandstorm repo](https://github.com/sandstorm-io/sandstorm). Preview docs changes by running [mkdocs](http://www.mkdocs.org/) on your computer.
 
 # Community resources
 
