@@ -20,6 +20,7 @@ Strategy:
 
 * Sandstorm front-end implementation: Kenton
 * Sandstorm back-end implementation: Kenton
+* Sandstorm regression tests: Jason
 * Sandstorm web site: Kenton
 * Vagrantfile: Asheesh
 * Installer script: Asheesh
