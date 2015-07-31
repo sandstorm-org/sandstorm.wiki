@@ -24,6 +24,7 @@ Strategy:
 * Sandstorm web site: Kenton
 * Vagrantfile: Asheesh
 * Installer script: Asheesh
+* Sandcats: Asheesh
 * Documentation (docs.sandstorm.io) and related scripts: Asheesh
 * Apps ports: Each owned by the person listed as the port author in the app list.
 * vagrant-spk: Asheesh or Drew
