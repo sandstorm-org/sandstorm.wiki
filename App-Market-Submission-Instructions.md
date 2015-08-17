@@ -28,7 +28,7 @@ Documentation:
 
 Once you've built an SPK, submit it like so:
 
-    spk publish --webkey=https://alpha-api.sandstorm.io/#Rs-0TT13YrNSbv7Fiz5K9bBkLaJn3E5TB0PU1GSn1HE mypackage.spk
+    spk publish mypackage.spk --webkey=https://alpha-api.sandstorm.io/#Rs-0TT13YrNSbv7Fiz5K9bBkLaJn3E5TB0PU1GSn1HE
 
 (Note: The `--webkey` flag will no longer be needed starting with build 0.106, which hasn't been released yet. If you're building Sandstorm from master, you can already skip this flag.)
 
