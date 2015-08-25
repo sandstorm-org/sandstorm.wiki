@@ -24,6 +24,8 @@ Documentation:
 * [Open Source licenses](https://github.com/sandstorm-io/sandstorm/blob/master/src/sandstorm/package.capnp#L467)
 * [Categories/genres](https://github.com/sandstorm-io/sandstorm/blob/master/src/sandstorm/package.capnp#L542)
 
+**Update:** New submissions require `shortDescription` to be filled in, even though the Etherpad example did not include it. The `shortDescription` is displayed immediately under each app title in the tile view (front page).
+
 ### 3. Submit your app
 
 Once you've built an SPK, submit it like so:
