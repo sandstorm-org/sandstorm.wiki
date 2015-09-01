@@ -1,6 +1,6 @@
 ## About this page
 
-This page contains a partial list of security issues that have not affected Sandstorm. The purpose is to demonstrate that our [security practices](https://docs.sandstorm.io/en/latest/developing/security-practices/) provide some degree of useful hardening.
+This page contains a partial list of security issues that have not affected Sandstorm -- typically because of the hardening we do to apps, or because of the hardening we do against the attack surface of the Linux kernel. The purpose is to demonstrate that our [security practices](https://docs.sandstorm.io/en/latest/developing/security-practices/) provide some degree of useful protection in the face of real-world vulnerabilities.
 
 A few notes first:
 
