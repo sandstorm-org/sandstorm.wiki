@@ -4,8 +4,9 @@ This page contains a partial list of security issues that have not affected web 
 
 A few notes first:
 
-* Security is risk-management, not binary. Sandstorm hardening won't ever protect all user data from all bugs in all programs.
-* Sandstorm could be a new weak link in your security! We hope not -- we try to be careful when building Sandstorm features by programming defensively and using all the knowledge we have to avoid introducing security-critical bugs into Sandstorm, but we also know that our own opinion isn't enough. We intend to have an external team perform a security audit before we declare Sandstorm ready for 1.0.
+* Security is risk-management, not binary. No software, Sandstorm included, will ever protect all user data from all bugs in all programs. But, raising barriers to a successful attack means fewer successful attacks will occur, which is obviously valuable. Sandstorm aims to reduce the risk of attack by an order of magnitude or more.
+* Most real-world attacks do not involve novel new techniques or genius insights. Instead, attackers exploit the sad reality that most developers simply don't think carefully about their code. Developers often concern themselves primarily with making their code work in the common case; few developers ask themselves: "What is every possible path this code could take?" As a result, most apps are simply full of security bugs, and anyone looking for bugs in a particular app will find many in short order. Sandstorm therefore aims to (1) mitigate common app bugs, and (2) confine the damage caused by bugs it can't mitigate.
+* Of course, Sandstorm itself could be buggy, but Sandstorm is written by security nerds -- the kind of people who do ask themselves "What is every possible path this code could take?" Moreover, we plan to commission an outside security review before version 1.0. Hopefully, the chance of bugs in Sandstorm is much less than the chance of bugs in an average app.
 
 ## Linux
 
