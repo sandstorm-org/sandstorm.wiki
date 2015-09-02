@@ -1,4 +1,4 @@
-These are temporary instructions for submitting apps to [Sandstorm's new app market](https://apps.sandstorm.io). The app market is not officially launched yet, but you can follow these instructions now.
+These are temporary instructions for submitting apps to [Sandstorm's new app market](https://apps.sandstorm.io). 
 
 ### 1. Sign up for Keybase
 
