@@ -30,10 +30,10 @@ Documentation:
 
 Once you've built an SPK, submit it like so:
 
-    spk publish mypackage.spk --webkey=https://alpha-api.sandstorm.io#Rs-0TT13YrNSbv7Fiz5K9bBkLaJn3E5TB0PU1GSn1HE
+    spk publish mypackage.spk
 
-(Note: The `--webkey` flag will no longer be needed starting with build 0.106, which hasn't been released yet. If you're building Sandstorm from master, you can already skip this flag.)
+or, if you are using vagrant-spk:
 
-(Note: If you are developing your app with vagrant-spk, you can publish from inside your Vagrant box by doing `vagrant-spk ssh` and then adding `--keyring /host-dot-sandstorm/sandstorm-keyring` to the above `spk publish` invocation.)
+    vagrant-spk publish mypackage.spk
 
 It will then go into the queue for us to review. We'll check that everything looks right. If it does, we'll publish the app, otherwise we'll email you to let you know what needs fixing.
