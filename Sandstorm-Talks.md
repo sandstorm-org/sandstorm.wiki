@@ -32,9 +32,12 @@ This page archives information about (mostly) _past_ talks that were about, or m
     * Showed off https://demo.sandstorm.io
     * Gave overview of the [Hacker Slides](https://github.com/jacksingleton/hacker-slides) codebase
 
-* Chicago, IL, USA. Sat April 25. Jake Weisz at [Chicago GNU/Linux Users Group](https://chicagolug.org/tag/jake-weisz.html). Estimated attendees: 10.
+* Chicago, IL, USA. Sat April 25. Jake Weisz at [Chicago GNU/Linux Users Group](https://chicagolug.org/tag/jake-weisz.html).
     * Video available upon request from Jake.
+    * Estimated attendees: 10.
 
-## May 2015
+## Sep 2015
 
-## Jun 2015
+* Chicago, IL, USA. Wed September 3. Jake Weisz at [Open Source Open Mic](http://www.meetup.com/Chicago-Open-Source-Open-Mic/events/224632294/).
+    * Slide content [available](https://oasis.sandstorm.io/shared/s7KGUDNF4-1bnQPGA2xbYQZ2MYhQkl6EWR3v4FgJxEu)
+    * Estimated attendees: 50.
