@@ -36,6 +36,13 @@ This page archives information about (mostly) _past_ talks that were about, or m
     * Video available upon request from Jake.
     * Estimated attendees: 10.
 
+## July 2015
+
+* Denver, CO, USA. Fri July 10. Jeff Mendoza at [GopherCon](http://gophercon.com/)
+    * 5 min lightning talk
+    * [Video](https://youtu.be/MYJngTwH1Qg)
+    * Estimated attendees: 100
+
 ## Sep 2015
 
 * Chicago, IL, USA. Wed September 3. Jake Weisz at [Open Source Open Mic](http://www.meetup.com/Chicago-Open-Source-Open-Mic/events/224632294/).
