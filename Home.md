@@ -1,16 +1,22 @@
 Welcome to the Sandstorm wiki!
 
-# Technical documentation
+# How to use, administer, or develop apps for Sandstorm: See docs.sandstorm.io
 
 * [docs.sandstorm.io](https://docs.sandstorm.io/) contains documentation on how to **use**, **develop apps** for, or **administer** Sandstorm.
 * To edit the docs, submit pull requests to the `docs` folder in the [main Sandstorm repo](https://github.com/sandstorm-io/sandstorm). Preview docs changes by running [mkdocs](http://www.mkdocs.org/) on your computer.
 
-# Community resources
+# How to contribute to Sandstorm core
+
+* [[Pull Request - Code Review Procedure]] explains our approach to code ownership & review.
+
+# Resources on the Sandstorm community
 
 * [Speaker Kit - Lightning Talk](Speaker-Kit-Lightning-Talk) - Give a lightning talk near you, and help others learn about Sandstorm!
 * [Testing a Sandstorm app or Sandstorm itself](Testing): Advice on how to test an app and give advice to make it even better.
-* [[Pull Request - Code Review Procedure]] explains our approach to code ownership & review.
-* [Sandstorm Talks](Sandstorm-Talks) that people have already given.
 * [Code of Conduct](Code-of-Conduct), currently just for the Sandstorm SF Bay Meetup group.
-* [Spring 2015 Sandstorm Usability Research](Spring-2015-Sandstorm-Usability-Research): The goal of the Spring 2015 Sandstorm Usability Research effort is to take apps in the Sandstorm app list and make sure they truly serve people's needs.
+* [Sandstorm Talks](Sandstorm-Talks) that people have already given.
+
+# Other resources
+
 * [[Security non-issues]]: A partial list of security issues that have _not_ affected Sandstorm. (NOTE that this is not a statement that Sandstorm is infallible! Read more within the page.)
+* [Spring 2015 Sandstorm Usability Research](Spring-2015-Sandstorm-Usability-Research): The goal of the Spring 2015 Sandstorm Usability Research effort is to take apps in the Sandstorm app list and make sure they truly serve people's needs.
