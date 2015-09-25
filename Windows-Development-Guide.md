@@ -52,4 +52,4 @@ then
 
 You're done!
 
-To see your files visit: ~\\169.254.254.2\vagranthome~ and log in with username vagrant and password that you set
+To see your files visit: `\\169.254.254.2\vagranthome` and log in with username vagrant and password that you set
