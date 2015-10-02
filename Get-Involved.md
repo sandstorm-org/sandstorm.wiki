@@ -8,7 +8,7 @@
 
 **Package an open source app** that you enjoy running on your own server so that you can move one of the apps on your own server to Sandstorm. The [Packaging Guide](https://github.com/sandstorm-io/sandstorm/wiki/Packaging-Guide) will get you started, and there are lots of helpful folks on IRC.
 
-**If you've ported an app** you should put it on the [app store](https://sandstorm.io/apps/)! Eventually, the app store will be self-serve, but until then, submit a pull request like [this one](https://github.com/sandstorm-io/sandstorm-website/pull/8/files), or email [community@sandstorm.io](mailto:community@sandstorm.io) to be added.
+**If you've ported an app** you should put it on the [App Market](https://sandstorm.io/apps/)! Eventually, the App Market will be self-serve, but until then, submit a pull request like [this one](https://github.com/sandstorm-io/sandstorm-website/pull/8/files), or email [community@sandstorm.io](mailto:community@sandstorm.io) to be added.
 
 **Give a talk about your Sandstorm app** at a local meetup for your language, like a Python or Meteor or Rails group -- they&rsquo;d love to hear about it. We&rsquo;ll help you prepare for the talk and send out some goodies to give out if you like. [Get in touch](https://twitter.com/SandstormIO)!
 
