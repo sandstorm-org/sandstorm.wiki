@@ -15,6 +15,7 @@ Welcome to the Sandstorm wiki!
 * [Testing a Sandstorm app or Sandstorm itself](Testing): Advice on how to test an app and give advice to make it even better.
 * [Code of Conduct](Code-of-Conduct), currently just for the Sandstorm SF Bay Meetup group.
 * [Sandstorm Talks](Sandstorm-Talks) that people have already given.
+* [Meetup event checklist](Meetup-event-checklist] for making sure a Meetup event page has everything it needs.
 
 # Other resources
 
