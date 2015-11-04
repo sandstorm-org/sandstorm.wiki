@@ -48,3 +48,12 @@ This page archives information about (mostly) _past_ talks that were about, or m
 * Chicago, IL, USA. Wed September 3. Jake Weisz at [Open Source Open Mic](http://www.meetup.com/Chicago-Open-Source-Open-Mic/events/224632294/).
     * Slide content [available](https://oasis.sandstorm.io/shared/s7KGUDNF4-1bnQPGA2xbYQZ2MYhQkl6EWR3v4FgJxEu)
     * Estimated attendees: 50.
+
+## Nov 2015
+
+* Liverpool, UK. Sun November 1. [Jon Spriggs](https://jon.sprig.gs/blog) at [OggCamp](http://oggcamp.org)
+    * 30 minute talk
+    * Video to follow
+    * Estimated attendees: 50
+    * Notes: Off-the-cuff talk with very little preparation. Gave a brief overview of how Sandstorm works, how to install it and how adding applications works. Q&A.
+    * Feedback via [Joind.in](https://joind.in/talk/view/16096)
