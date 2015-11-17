@@ -12,6 +12,7 @@
 
 **Give a talk about your Sandstorm app** at a local meetup for your language, like a Python or Meteor or Rails group -- they&rsquo;d love to hear about it. We&rsquo;ll help you prepare for the talk and send out some goodies to give out if you like. [Get in touch](https://twitter.com/SandstormIO)!
 
-**If you want to give a talk about Sandstorm itself** submit a talk to a Linux Users Group or an open source conference! We&rsquo;ll be happy to help out with content, feedback, and sandcats to share with the audience. [Send us a Tweet](https://twitter.com/SandstormIO)!
+**If you want to give a talk about Sandstorm itself** submit a talk to a Linux Users Group or an open source conference! We&rsquo;ll be happy to help out with [content](https://github.com/sandstorm-io/sandstorm/wiki/Speaker-Kit-Lightning-Talk), feedback, and sandcats to share with the audience. [Send us a Tweet](https://twitter.com/SandstormIO)!
+  * Be sure to [add your your talk](https://github.com/sandstorm-io/sandstorm/wiki/Sandstorm-Talks) to this wiki for other speakers in the community to learn from.
 
 **To contribute bug reports, patches, design ideas, documentation, and pull requests** check out the [GitHub repository](http://github.com/sandstorm-io/sandstorm)!
