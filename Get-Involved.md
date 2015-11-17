@@ -10,6 +10,8 @@
 
 **If you've ported an app** you should put it on the [App Market](https://sandstorm.io/apps/)! Eventually, the App Market will be self-serve, but until then, submit a pull request like [this one](https://github.com/sandstorm-io/sandstorm-website/pull/8/files), or email [community@sandstorm.io](mailto:community@sandstorm.io) to be added.
 
+**Organize a Sandstorm meetup group** if you'd like to meet other Sandstorm app authors, users, or fans. Join [an existing meetup group](http://sandstorm.meetup.com/) or [captain your own](mailto:community@sandstorm.io).
+
 **Give a talk about your Sandstorm app** at a local meetup for your language, like a Python or Meteor or Rails group -- they&rsquo;d love to hear about it. We&rsquo;ll help you prepare for the talk and send out some goodies to give out if you like. [Get in touch](https://twitter.com/SandstormIO)!
 
 **If you want to give a talk about Sandstorm itself** submit a talk to a Linux Users Group or an open source conference! We&rsquo;ll be happy to help out with [content](https://github.com/sandstorm-io/sandstorm/wiki/Speaker-Kit-Lightning-Talk), feedback, and sandcats to share with the audience. [Send us a Tweet](https://twitter.com/SandstormIO)!
