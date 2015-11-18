@@ -53,7 +53,7 @@ This page archives information about (mostly) _past_ talks that were about, or m
 
 * Liverpool, UK. Sun November 1. [Jon Spriggs](https://jon.sprig.gs/blog) at [OggCamp](http://oggcamp.org)
     * 30 minute talk
-    * Video to follow
+    * [Video on Youtube](https://www.youtube.com/watch?v=crZt0qmJiTQ)
     * Estimated attendees: 50
     * Notes: Off-the-cuff talk with very little preparation. Gave a brief overview of how Sandstorm works, how to install it and how adding applications works. Q&A.
     * Feedback via [Joind.in](https://joind.in/talk/view/16096)
