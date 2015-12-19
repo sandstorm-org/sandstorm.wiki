@@ -57,3 +57,8 @@ This page archives information about (mostly) _past_ talks that were about, or m
     * Estimated attendees: 50
     * Notes: Off-the-cuff talk with very little preparation. Gave a brief overview of how Sandstorm works, how to install it and how adding applications works. Q&A.
     * Feedback via [Joind.in](https://joind.in/talk/view/16096)
+* Taipei, Taiwan. Mon November 30. Audrey Tang at [Workshop: Identity, Privacy and Freedom](http://ocftw.kktix.cc/events/ipf)
+    * 20 minutes talk
+    * Slides: [On Freedom Zero](http://www.slideshare.net/autang/on-freedom-zero)
+    * Estimated attendees: 100
+    * Notes: Prepared the talk with help from EFF's Seth Schoen, a co-panelist at the workshop.
