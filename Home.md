@@ -3,7 +3,7 @@ Welcome to the Sandstorm wiki!
 # How to use, administer, or develop apps for Sandstorm: See docs.sandstorm.io
 
 * [docs.sandstorm.io](https://docs.sandstorm.io/) contains documentation on how to **use**, **develop apps** for, or **administer** Sandstorm.
-* To edit the docs, submit pull requests to the `docs` folder in the [main Sandstorm repo](https://github.com/sandstorm-io/sandstorm). Preview docs changes by running [mkdocs](http://www.mkdocs.org/) on your computer.
+* To edit the docs, submit pull requests to the `docs` folder in the [main Sandstorm repo](https://github.com/sandstorm-io/sandstorm). Preview docs changes by running [mkdocs](http://www.mkdocs.org/) on your computer. Read the [docs on the docs](https://github.com/sandstorm-io/sandstorm/tree/master/docs) for more info.
 
 # How to contribute to Sandstorm core
 
