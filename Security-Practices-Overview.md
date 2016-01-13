@@ -1,1 +1,1 @@
-Moved to https://docs.sandstorm.io/en/latest/developing/security-practices/
+Moved to https://docs.sandstorm.io/en/latest/using/security-practices/
