@@ -69,6 +69,6 @@ This page archives information about (mostly) _past_ talks that were about, or m
 * Paris, France, Thu Jan 18. Audrey Tang at [Nuit des idées à Paris](http://www.institutfrancais.com/fr/actualites/nuit-des-idees-paris)
     * 20 minute talk followed by dialogue with Blaise Aguera y Arcas
     * Slides: [Le monde d’après-demain](http://www.slideshare.net/autang/le-monde-daprsdemain)
-    * [Video on YouTube](https://www.youtube.com/watch?v=3YrN3rv45TE&t=6h35m00s)
+    * [Video on YouTube](https://www.youtube.com/watch?v=3YrN3rv45TE&t=6h35m00s) — [Live Demo of Sandstorm](https://www.youtube.com/watch?v=3YrN3rv45TE&t=7h10m00s)
     * Estimated attendees: 7000
     * Notes: Sandstorm is introduced in slide 6, followed by a live demo of apps.sandstorm.io
