@@ -63,3 +63,11 @@ This page archives information about (mostly) _past_ talks that were about, or m
     * Slides: [On Freedom Zero](http://www.slideshare.net/autang/on-freedom-zero)
     * Estimated attendees: 100
     * Notes: Prepared the talk with help from EFF's Seth Schoen, a co-panelist at the workshop.
+
+## Jan 2016
+
+* Paris, France, Thu Jan 18. Audrey Tang at [Nuit des idées à Paris](http://www.institutfrancais.com/fr/actualites/nuit-des-idees-paris)
+    * 20 minute talk followed by dialogue with Blaise Aguera y Arcas
+    * Slides: [Le monde d’après-demain](http://www.slideshare.net/autang/le-monde-daprsdemain)
+    * Estimated attendees: 7000
+    * Notes: Sandstorm is introduced in slide 6, followed by a live demo of apps.sandstorm.io
