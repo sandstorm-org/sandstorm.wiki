@@ -70,5 +70,6 @@ This page archives information about (mostly) _past_ talks that were about, or m
     * 20 minute talk followed by dialogue with Blaise Aguera y Arcas
     * Slides: [Le monde d’après-demain](http://www.slideshare.net/autang/le-monde-daprsdemain)
     * [Video on YouTube](https://www.youtube.com/watch?v=3YrN3rv45TE&t=6h35m00s) — ([Live Demo of Sandstorm at 7h24m00s](https://www.youtube.com/watch?v=3YrN3rv45TE&t=7h10m00s))
+    * [Text Transcript on the paragraph about Sandstorm](http://sayit.archive.tw/the-day-after-tomorrow#s4018)
     * Estimated attendees: 7000
     * Notes: Sandstorm is introduced in slide 6, followed by a live demo of apps.sandstorm.io
