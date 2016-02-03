@@ -6,7 +6,7 @@
 
 * It is based on this [full talk](https://sandstorm.io/slides) by Kenton. Kenton gave the talk at a Sourcegraph Meetup in San Francisco, and you can read [a blog post](https://sourcegraph.com/blog/sandstorm-by-kenton-varda-talk) about the event and see [a video of him delivering it](https://www.youtube.com/watch?v=P060SFEDnj4).
 
-* Cool blank Sandstorm-themed slides can be found [here](https://docs.google.com/presentation/d/1niJzuaJlC6VmxIVWdi88EP7mvAl6VX3f0vpF70nIf-4/edit?usp=sharing).
+* Cool blank Sandstorm-themed slides can be found [here](https://oasis.sandstorm.io/shared/FS2h3qRC5kHRCvlvb1waK0KPg8sQiGbyhmX_7RPcQiL) or [here](https://docs.google.com/presentation/d/1niJzuaJlC6VmxIVWdi88EP7mvAl6VX3f0vpF70nIf-4/edit?usp=sharing).
 
 * You are _very encouraged_ to modify the talk and the slides to fit you or your audience, if you'd like.
 
