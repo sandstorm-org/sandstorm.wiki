@@ -73,3 +73,10 @@ This page archives information about (mostly) _past_ talks that were about, or m
     * [Text Transcript on the paragraph about Sandstorm](http://sayit.archive.tw/the-day-after-tomorrow#s4018)
     * Estimated attendees: 7000
     * Notes: Sandstorm is introduced in slide 6, followed by a live demo of apps.sandstorm.io
+
+## Feb 2016
+
+* Eau Claire, WI, USA. Tues, February 16th. [Daniel Kraft](http://frigginglorio.us/) at [Chippewa Valley Developer Group](http://www.meetup.com/cvdevgroup/events/228698403/)
+    * 2-3 Hour Demo with discussion
+    * Estimated attendees: 40
+    * Slides to come
