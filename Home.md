@@ -17,6 +17,7 @@ Welcome to the Sandstorm wiki!
 * [Code of Conduct](Code-of-Conduct), currently just for the Sandstorm SF Bay Meetup group.
 * [Sandstorm Talks](Sandstorm-Talks) that people have already given.
 * [Meetup event checklist](Meetup-event-checklist) for making sure a Meetup event page has everything it needs.
+* [Places to give a talk](Places-to-give-a-talk), a list of conferences and events where you can become more famous by talking about Sandstorm.
 
 # Other resources
 
