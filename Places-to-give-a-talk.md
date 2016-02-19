@@ -42,25 +42,25 @@ If you'll be at a conference, we want to give you stickers you can hand out to a
 ## July 13-16 - FISL (Puerto Alegre, Brazil)
 - URL: http://softwarelivre.org/fisl16/
 
-<!--
+## August 22-24 - LinuxCon North America (Toronto, Canada)
 
-August 22 - 24 -- LinuxCon North America in Toronto
-http://events.linuxfoundation.org/
-CFP open until April
+- URL: http://events.linuxfoundation.org/
+- CFP: [Open until April 26](http://events.linuxfoundation.org/events/linuxcon-north-america/program/cfp)
 
-October 4 - 6 -- LinuxCon Europe in Berlin
-http://events.linuxfoundation.org/events/linuxcon-europe
-CFP open until June
+## October 4-6 - LinuxCon Europe (Berlin, Germany)
 
-October 17 - 19, OSCON Europe in London
-http://www.oscon.com/open-source-eu-2016
-CFP not open, I can likely get some travel assistance again
+- URL: http://events.linuxfoundation.org/events/linuxcon-europe
+- CFP: [Open until June 16](http://events.linuxfoundation.org/events/linuxcon-europe/program/cfp)
 
-December 4-9 -- Large Installation Systems Administrator Conference in Boston
-https://www.usenix.org/conference/lisa16
-CFP is not open yet
+## October 17-19 - OSCON Europe (London, England)
 
--->
+- URL: http://www.oscon.com/open-source-eu-2016
+- CFP: Not open yet
+
+## December 4-9 - Large Installation Systems Administrator Conference (Boston, MA)
+
+- URL: https://www.usenix.org/conference/lisa16
+- CFP: Not open yet
 
 ### Where to find conferences to add to this list
 
