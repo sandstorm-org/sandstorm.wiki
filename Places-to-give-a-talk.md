@@ -8,6 +8,12 @@ If you're thinking of giving a talk, but have any difficulty at all paying for t
 
 If you'll be at a conference, we want to give you stickers you can hand out to attendees. Honestly we might want to give you enough to hand out to _every_ attendee. Email us at community@sandstorm.io.
 
+## March 1-6, Internet Freedom Festival, Valencia Spain
+
+- URL: https://internetfreedomfestival.org/
+- Call for talks still open? No.
+- Summary: The Internet Freedom Festival gathers the community keeping the Internet open and uncensored for a week of multidisciplinary collaboration. You could show up and perhaps answer people's questions about Sandstorm.
+
 ## April 22-24 -- Linuxfest Northwest in Bellingham (between Seattle and Vancouver, BC)
 
 - URL: http://linuxfestnorthwest.org/2016
