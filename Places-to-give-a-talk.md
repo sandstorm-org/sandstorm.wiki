@@ -8,37 +8,38 @@ If you're thinking of giving a talk, but have any difficulty at all paying for t
 
 If you'll be at a conference, we want to give you stickers you can hand out to attendees. Honestly we might want to give you enough to hand out to _every_ attendee. Email us at community@sandstorm.io.
 
-## March 1-6, Internet Freedom Festival, Valencia Spain
+## March 1-6 - Internet Freedom Festival (Valencia, Spain)
 
 - URL: https://internetfreedomfestival.org/
 - Call for talks still open? No.
 - Summary: The Internet Freedom Festival gathers the community keeping the Internet open and uncensored for a week of multidisciplinary collaboration. You could show up and perhaps answer people's questions about Sandstorm.
 
-## April 22-24 -- Linuxfest Northwest in Bellingham (between Seattle and Vancouver, BC)
+## April 22-24 - Linuxfest Northwest in Bellingham (between Seattle and Vancouver, BC)
 
 - URL: http://linuxfestnorthwest.org/2016
 - Call for talks still open? [Yes, until Friday, Feburary 12th 7pm PST](http://linuxfestnorthwest.org/2016/present)
 - Summary: LinuxFest Northwest is an annual OpenSource event held the last weekend in April, in Bellingham, WA USA. The Fest features presentations and Exhibits on various F/OSS topics, as well as Linux distributions and applications. LinuxFest Northwest has something for everyone from the novice to the professional.
 
-## OSCON, May 18-19, 2016: Austin, Texas
+## May 18-19, 2016 - O'Reilly OSCON Open Source Conference (Austin, Texas)
 
 - URL: http://conferences.oreilly.com/oscon/open-source-us/
 - Call for talks still open? No, but you can get a (usually free) expo hall pass, and make a [Birds of a Feather session](http://conferences.oreilly.com/oscon/open-source-us/public/schedule/stype/932) about server self-hosting, or Sandstorm!
 - Summary: The original (also the biggest, baddest & broadest) open source gathering.
 
-## May 28-June 5 -- PyCon in Portland
+## May 28-June 5 - PyCon (Portland, Oregon)
+
 - URL: https://us.pycon.org/2016/
 - Call for talks still open? No, but you can lead a Birds of a Feather session about sever self-hosting, or Sandstorm!
 - Summary: PyCon is the largest annual gathering for the community using and developing the open-source Python programming language.
 - Other Sandstorm-related notes: Drew Fisher and Asheesh Laroia will be in attendance.
 
-## July 2nd - 9th, DebConf in Capetown, South Africa
+## July 2-9 - DebConf 2016 (Capetown, South Africa)
 - URL: http://debconf16.debconf.org/
 - Call for talks still open? Not yet open, but will be soon.
 - Summary: The Debian Conference is the annual Debian developers meeting, an event filled with coding parties, discussions and workshops – all of them highly technical in nature.
 - Other Sandstorm-related notes: Asheesh Laroia is a Debian developer.
 
-## July 13-16 -- FISL in Brazil
+## July 13-16 - FISL (Puerto Alegre, Brazil)
 - URL: http://softwarelivre.org/fisl16/
 
 <!--
