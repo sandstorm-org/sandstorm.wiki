@@ -30,3 +30,7 @@ Strategy:
 * vagrant-spk: Asheesh or Drew
 
 For anything not listed, either assume Kenton or ask Kenton to document.
+
+## Stylechecking
+
+Sandstorm now has automated stylechecking. You can run the stylechecker locally with `make stylecheck`. Also, you can add a git pre-commit hook that will automatically do this check only on changed files with [this script](https://gist.github.com/jparyani/5a5faccb72db29e8c886).
