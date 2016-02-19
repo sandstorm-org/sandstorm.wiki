@@ -11,7 +11,7 @@ If you'll be at a conference, we want to give you stickers you can hand out to a
 ## March 1-6 - Internet Freedom Festival (Valencia, Spain)
 
 - URL: https://internetfreedomfestival.org/
-- Call for talks still open? No.
+- Call for talks still open? No, but I might be able to sweet-talk someone into letting you present at a booth or something.
 - Summary: The Internet Freedom Festival gathers the community keeping the Internet open and uncensored for a week of multidisciplinary collaboration. You could show up and perhaps answer people's questions about Sandstorm.
 
 ## April 22-24 - Linuxfest Northwest in Bellingham (between Seattle and Vancouver, BC)
