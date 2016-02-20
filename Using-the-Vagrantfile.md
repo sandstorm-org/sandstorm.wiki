@@ -10,6 +10,8 @@ At https://github.com/sandstorm-io/sandstorm , you can see we include a file cal
 
 This page explains how to do that.
 
+By contrast, if you want to develop a Sandstorm app, we **strongly suggest** the all-inclusive [vagrant-spk tool](https://docs.sandstorm.io/en/latest/vagrant-spk/packaging-tutorial/)!
+
 ## Pre-requisites
 
 To usefully use the `Vagrantfile`, you must:
