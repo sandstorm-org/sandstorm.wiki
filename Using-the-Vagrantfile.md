@@ -51,4 +51,4 @@ vagrant up
 vagrant ssh
 ```
 
-and at that point, read the documentation on [hacking on the shell](https://docs.sandstorm.io/en/latest/install/#hacking-on-the-shell), which covers most user interaction, namely the web app Javascript and the styling (CSS/SCSS). There are also docs on [modifying the the Sandstorm C++ code](https://docs.sandstorm.io/en/latest/install/#hacking-on-the-c) if you need them.
+and at that point, read the documentation on [hacking on the shell](https://docs.sandstorm.io/en/latest/install/#hacking-on-the-shell), which covers most user interaction, namely the web app Javascript and the styling (CSS/SCSS). There are also docs on [modifying the the Sandstorm C++ code](https://docs.sandstorm.io/en/latest/install/#hacking-on-the-c) if you need them; you'll need to [install some prerequisites](https://docs.sandstorm.io/en/latest/install/#prerequisites) in that case.
