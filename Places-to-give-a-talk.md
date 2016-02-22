@@ -8,6 +8,16 @@ If you're thinking of giving a talk, but have any difficulty at all paying for t
 
 If you'll be at a conference, we want to give you stickers you can hand out to attendees. Honestly we might want to give you enough to hand out to _every_ attendee. Email us at community@sandstorm.io.
 
+## Always a good idea: A Linux or programming meetup (Anywhere near you)
+
+As you can see on the [[Sandstorm Talks]] page, many people have given a talk about Sandstorm at a programming or Linux or sysadmin meetup near them.
+
+If you made an app written in Python, give a talk about it at a Python meetup.
+
+If there's a Linux user group near you, tell people there what you like & don't like about Sandstorm.
+
+Email me <community@sandstorm.io> if you need advice on this!
+
 ## March 1-6 - Internet Freedom Festival (Valencia, Spain)
 
 - URL: https://internetfreedomfestival.org/
@@ -19,6 +29,9 @@ If you'll be at a conference, we want to give you stickers you can hand out to a
 - URL: http://linuxfestnorthwest.org/2016
 - Call for talks still open? [Yes, until Friday, Feburary 12th 7pm PST](http://linuxfestnorthwest.org/2016/present)
 - Summary: LinuxFest Northwest is an annual OpenSource event held the last weekend in April, in Bellingham, WA USA. The Fest features presentations and Exhibits on various F/OSS topics, as well as Linux distributions and applications. LinuxFest Northwest has something for everyone from the novice to the professional.
+- Submitted proposals that mention Sandstorm:
+    - http://linuxfestnorthwest.org/2016/sessions/writing-open-source-webapps-without-fear
+    - http://linuxfestnorthwest.org/2016/sessions/state-userops-movement
 
 ## May 18-19, 2016 - O'Reilly OSCON Open Source Conference (Austin, Texas)
 
