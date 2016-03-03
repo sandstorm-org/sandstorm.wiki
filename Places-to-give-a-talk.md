@@ -27,10 +27,10 @@ Email me <community@sandstorm.io> if you need advice on this!
 ## April 22-24 - Linuxfest Northwest in Bellingham (between Seattle and Vancouver, BC)
 
 - URL: http://linuxfestnorthwest.org/2016
-- Call for talks still open? [Yes, until Friday, Feburary 12th 7pm PST](http://linuxfestnorthwest.org/2016/present)
+- Call for talks still open? [No, closed Friday, Feburary 12th 7pm PST](http://linuxfestnorthwest.org/2016/present)
 - Summary: LinuxFest Northwest is an annual OpenSource event held the last weekend in April, in Bellingham, WA USA. The Fest features presentations and Exhibits on various F/OSS topics, as well as Linux distributions and applications. LinuxFest Northwest has something for everyone from the novice to the professional.
 - Submitted proposals that mention Sandstorm:
-    - http://linuxfestnorthwest.org/2016/sessions/writing-open-source-webapps-without-fear
+    - http://linuxfestnorthwest.org/2016/sessions/writing-open-source-webapps-without-fear **Accepted!**
     - http://linuxfestnorthwest.org/2016/sessions/state-userops-movement
 
 ## May 18-19, 2016 - O'Reilly OSCON Open Source Conference (Austin, Texas)
