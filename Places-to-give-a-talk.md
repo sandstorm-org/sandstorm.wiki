@@ -24,6 +24,12 @@ Email me <community@sandstorm.io> if you need advice on this!
 - Call for talks still open? No, but I might be able to sweet-talk someone into letting you present at a booth or something.
 - Summary: The Internet Freedom Festival gathers the community keeping the Internet open and uncensored for a week of multidisciplinary collaboration. You could show up and perhaps answer people's questions about Sandstorm.
 
+<!-- NICAR
+
+https://ire.org/conferences/nicar2016/
+
+-->
+
 ## April 22-24 - Linuxfest Northwest in Bellingham (between Seattle and Vancouver, BC)
 
 - URL: http://linuxfestnorthwest.org/2016
