@@ -58,29 +58,29 @@ Email me <community@sandstorm.io> if you need advice on this!
 - Summary: PyCon is the largest annual gathering for the community using and developing the open-source Python programming language.
 - Other Sandstorm-related notes: Drew Fisher and Asheesh Laroia will be in attendance.
 
-<!--
-
 ## June 21-24 - Open Source Bridge (Portland, Oregon)
 
 - URL: http://opensourcebridge.org/blog/2015/10/videos-conference-dates-and-the-board/
-- Call for talks still open? Yes, in that they haven't closed yet. They haven't publicly 
-
--->
+- Call for talks still open? Yes (not open yet).
+- Summary: Open Source Bridge is an annual conference focused on building open source community and citizenship through four days of technical talks, hacking sessions, and collaboration opportunities. Participants include developers, hardware hackers, community organizers, and people involved in the business of open source.
 
 ## July 2-9 - DebConf 2016 (Capetown, South Africa)
 - URL: http://debconf16.debconf.org/
-- Call for talks still open? Not yet open, but will be soon.
+- Call for talks still open? Yes (not open yet).
 - Summary: The Debian Conference is the annual Debian developers meeting, an event filled with coding parties, discussions and workshops – all of them highly technical in nature.
 - Other Sandstorm-related notes: Asheesh Laroia is a Debian developer.
 
 ## July 13-16 - FISL (Puerto Alegre, Brazil)
-- URL: http://softwarelivre.org/fisl16/
 
-<!-- 
+- URL: http://softwarelivre.org/fisl16/
+- Summary: Latin America's biggest free software conference. Speaking Portuguese is very helpful.
+- Call for talks still open? Not sure.
+
 ## July 22-23 - Open Source & Feelings, 2016 (Seattle, WA)
 
 - URL: http://www.osfeels.com/
--->
+- Summary: Open Source & Feelings is about the intersection between software and the humanities, and how we engage with the communities we're a part of.
+- Call for talks still open? Yes (not open yet).
 
 ## August 22-24 - LinuxCon North America (Toronto, Canada)
 
