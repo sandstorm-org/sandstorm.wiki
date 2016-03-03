@@ -58,9 +58,12 @@ Email me <community@sandstorm.io> if you need advice on this!
 - Summary: PyCon is the largest annual gathering for the community using and developing the open-source Python programming language.
 - Other Sandstorm-related notes: Drew Fisher and Asheesh Laroia will be in attendance.
 
-<!-- ## June 21-24 - Open Source Bridge (Portland, Oregon)
+<!--
+
+## June 21-24 - Open Source Bridge (Portland, Oregon)
 
 - URL: http://opensourcebridge.org/blog/2015/10/videos-conference-dates-and-the-board/
+- Call for talks still open? Yes, in that they haven't closed yet. They haven't publicly 
 
 -->
 
@@ -72,6 +75,12 @@ Email me <community@sandstorm.io> if you need advice on this!
 
 ## July 13-16 - FISL (Puerto Alegre, Brazil)
 - URL: http://softwarelivre.org/fisl16/
+
+<!-- 
+## July 22-23 - Open Source & Feelings, 2016 (Seattle, WA)
+
+- URL: http://www.osfeels.com/
+-->
 
 ## August 22-24 - LinuxCon North America (Toronto, Canada)
 
