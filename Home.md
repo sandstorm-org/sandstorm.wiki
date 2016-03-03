@@ -19,6 +19,7 @@ Welcome to the Sandstorm wiki!
 * [Sandstorm Talks](Sandstorm-Talks) that people have already given.
 * [Meetup event checklist](Meetup-event-checklist) for making sure a Meetup event page has everything it needs.
 * [Places to give a talk](Places-to-give-a-talk), a list of conferences and events where you can become more famous by talking about Sandstorm.
+* [Reviewing Sandstorm apps for the app market](Reviewing-Sandstorm-apps-for-the-app-market) - notes on what to look at when doing an app review.
 
 # Other resources
 
