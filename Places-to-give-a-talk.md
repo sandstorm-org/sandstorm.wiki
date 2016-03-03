@@ -24,15 +24,17 @@ Email me <community@sandstorm.io> if you need advice on this!
 - Call for talks still open? No, but I might be able to sweet-talk someone into letting you present at a booth or something.
 - Summary: The Internet Freedom Festival gathers the community keeping the Internet open and uncensored for a week of multidisciplinary collaboration. You could show up and perhaps answer people's questions about Sandstorm.
 
-<!-- NICAR
+## March 10-13: Investigate Reporters conference NICAR (Denver, Colorado)
 
-https://ire.org/conferences/nicar2016/
+- URL: https://ire.org/conferences/nicar2016/
+- Call for talks still open? No, but if you already plan to go, I'd love to send you stickers. If you want to submit a talk next year, let's prepare now.
+- Summary: The Computer-Assisted Reporting Conference offers something for everyone, from beginners to those on the cutting edge of digital reporting.
 
--->
+## March 19-20: LibrePlanet (Cambridge, MA)
 
-<!-- Libreplanet
-
-https://libreplanet.org/2016/ -->
+- URL: https://libreplanet.org/2016/
+- Call for talks still open? No, but if you plan to go, I'd love to send you stickers. Usually there are lightning talk opportunities.
+- Summary: LibrePlanet is an annual conference hosted by the Free Software Foundation for people who care about their digital freedoms, bringing together software developers, policy experts, activists, and computer users to learn skills, share accomplishments, and address challenges facing the free software movement.
 
 ## April 22-24 - Linuxfest Northwest in Bellingham (between Seattle and Vancouver, BC)
 
