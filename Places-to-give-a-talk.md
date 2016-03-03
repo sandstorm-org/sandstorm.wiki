@@ -30,6 +30,10 @@ https://ire.org/conferences/nicar2016/
 
 -->
 
+<!-- Libreplanet
+
+https://libreplanet.org/2016/ -->
+
 ## April 22-24 - Linuxfest Northwest in Bellingham (between Seattle and Vancouver, BC)
 
 - URL: http://linuxfestnorthwest.org/2016
