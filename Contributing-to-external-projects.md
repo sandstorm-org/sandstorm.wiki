@@ -2,13 +2,13 @@
 
 If you work at Sandstorm, and you want to submit some substantial creative work to another open source project, here's a guide for what to do, and what to keep in mind.
 
-This guide isn't approved by Jade or Kenton yet. We should get their +1 and/or changes. So it's not official yet.
+This guide was reviewd by Kenton 2016-05-04.
 
 ## Summary
 
 When contributing code to other people's projects:
 
-- Use your judgment to make sure it's OK to share this code. It almost definitely is OK, but you should probably pause and think. (Question for Kenton: Is this adequate?)
+- Use your judgment to make sure it's OK to share this code. It almost definitely is OK, but you should probably pause and think.
 
 - State the fact that the work you're contributing is (C) by Sandstorm.io.
 
