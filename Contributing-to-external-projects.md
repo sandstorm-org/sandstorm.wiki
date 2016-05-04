@@ -2,7 +2,7 @@
 
 If you work at Sandstorm, and you want to submit some substantial creative work to another open source project, here's a guide for what to do, and what to keep in mind.
 
-This guide was reviewd by Kenton 2016-05-04.
+This guide was reviewed by Kenton 2016-05-04.
 
 ## Summary
 
