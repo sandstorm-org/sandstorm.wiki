@@ -2,7 +2,7 @@
 
 If you work at Sandstorm, and you want to submit some substantial creative work to another open source project, here's a guide for what to do, and what to keep in mind.
 
-This guide isn't approved by Jade or Kenton yet. We should get their +1 and/or changes. So it's not official[
+This guide isn't approved by Jade or Kenton yet. We should get their +1 and/or changes. So it's not official yet.
 
 ## Summary
 
