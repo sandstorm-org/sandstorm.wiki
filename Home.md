@@ -9,6 +9,7 @@ Welcome to the Sandstorm wiki!
 
 * [[Pull Request - Code Review Procedure]] explains our approach to code ownership & review.
 * [[Giving credit to other open source projects]] explains our approach to OSS license compliance for Sandstorm core.
+* [[English language style guide]] explains how we capitalize, etc., with the text that a Sandstorm user sees.
 * [[Using the Vagrantfile]] explains how to use Sandstorm in a virtual machine.
 
 # Resources on the Sandstorm community
