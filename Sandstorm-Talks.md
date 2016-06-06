@@ -80,3 +80,12 @@ This page archives information about (mostly) _past_ talks that were about, or m
     * 2-3 Hour Demo with discussion
     * Estimated attendees: 40
     * Slides to come
+
+## June 2016
+* Brussels, Belgium [Paul-Olivier Dehaye](https://github.com/pdehaye) at [Data Harvest/European Investigative Journalism Conference](http://sched.co/7Hkx)
+     * 1 Hour hands-on demo
+     * "Build a newsroom": imagine collaboration across media houses, what does the IT side look like? 
+     * Explored the apps that could be useful, Sandstorm's sharing model, etc
+     * Estimated attendees: 30
+     * Laptops open: 15
+     
