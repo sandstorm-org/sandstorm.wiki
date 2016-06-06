@@ -85,7 +85,7 @@ This page archives information about (mostly) _past_ talks that were about, or m
 * Brussels, Belgium [Paul-Olivier Dehaye](https://github.com/pdehaye) at [Data Harvest/European Investigative Journalism Conference](http://sched.co/7Hkx)
      * 1 Hour hands-on demo
      * "Build a newsroom": imagine collaboration across media houses, what does the IT side look like? 
-     * Explored the apps that could be useful, Sandstorm's sharing model, etc
+     * Started with one etherpad, then a second (to explain grains vs apps), then shared one of the grains with people in the room through a public link. Asked them to add their email to that page, so I could invite them later more easily when explaining the collaborative model to other grains. Added a Rocket Chat grain and started sharing that. Then Davros. All this took more or less 30 minutes, answering questions and assisting. Then, let them try out stuff and drive the thing. 
      * Estimated attendees: 30
      * Laptops open: 15
      
