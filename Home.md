@@ -29,3 +29,4 @@ Welcome to the Sandstorm wiki!
 * [[Contributing to external projects]]: A quick guide for what to do, copyright-wise, for Sandstorm people to contribute to external open source projects.
 * [[Responding to common questions]]: A quick guide for e.g. people who look at Sandstorm's Twitter account
 * [[Manual testing for Sandstorm apps]]: A list of things to try when testing specific Sandstorm apps
+* [[Sandstorm public services monitoring]]: Information for the Sandstorm team about our public services and how they are monitored.
