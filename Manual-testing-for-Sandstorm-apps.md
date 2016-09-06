@@ -7,4 +7,5 @@ Intended audience:
 
 ## Specific apps
 
+- [[Piwik manual test checklist]]
 - [[Rocket.Chat manual test checklist]]
