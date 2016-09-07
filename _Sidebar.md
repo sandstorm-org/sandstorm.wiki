@@ -1,4 +1,4 @@
-<!-- aaa keep at top --> **Pages**
+**Pages**
 * [[Code of Conduct]] 
 * [[English language style guide]]
 * [[Get Involved]] 
@@ -13,4 +13,4 @@
 * [[Spring 2015 Sandstorm Usability Research]] 
 * [[Testing]] 
 * [[Using the Vagrantfile]]
-<!-- zzz - Good thing to do this page: sort | uniq -->
+
