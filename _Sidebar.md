@@ -1,10 +1,16 @@
-**Pages**
-
+<!-- aaa keep at top --> **Pages**
 * [[Code of Conduct]] 
+* [[English language style guide]]
 * [[Get Involved]] 
+* [[Giving credit to other open source projects]]
 * [[Home]] 
+* [[How to approve apps for the app market]]
+* [[Meetup event checklist]]
+* [[Places to give a talk]]
 * [[Pull Request   Code Review Procedure]] 
 * [[Sandstorm Talks]] 
 * [[Speaker Kit Lightning Talk]] 
 * [[Spring 2015 Sandstorm Usability Research]] 
 * [[Testing]] 
+* [[Using the Vagrantfile]]
+<!-- zzz - Good thing to do this page: sort | uniq -->
