@@ -4,7 +4,7 @@
 * [[Get Involved]] 
 * [[Giving credit to other open source projects]]
 * [[Home]] 
-* [[How to approve apps for the app market]]
+* [[How to approve/review apps for the app market]]
 * [[Meetup event checklist]]
 * [[Places to give a talk]]
 * [[Pull Request   Code Review Procedure]] 
