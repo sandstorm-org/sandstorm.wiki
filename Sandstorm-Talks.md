@@ -88,4 +88,8 @@ This page archives information about (mostly) _past_ talks that were about, or m
      * Started with one etherpad, then a second (to explain grains vs apps), then shared one of the grains with people in the room through a public link. Asked them to add their email to that page, so I could invite them later more easily when explaining the collaborative model to other grains. Added a Rocket Chat grain and started sharing that. Then Davros. All this took more or less 30 minutes, answering questions and assisting. Then, let them try out stuff and drive the thing. 
      * Estimated attendees: 30
      * Laptops open: 15
-     
+
+## October 2017
+* Sichuan, China [Audrey Tang](https://github.com/audreyt) at [GNOME.Asia Summit 2017](https://2017.gnome.asia/)
+     * 5 minutes pre-recorded lighting talk: "Freedom Zero"
+     * [Video on YouTube](https://www.youtube.com/watch?v=d4JgYKjtGu4)
