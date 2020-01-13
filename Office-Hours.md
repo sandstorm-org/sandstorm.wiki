@@ -7,4 +7,6 @@ Occasional opportunities to talk about what's going on around sandstorm these da
  - [sandstorm office hours Tue Dec 31 10:30am (1630Z)](https://groups.google.com/forum/#!topic/sandstorm-dev/CyhZzZteXQc_) to sandstorm-dev
    - [shared notes](https://dckc-madmode.sandcats.io/shared/I-Kadiv_xg7GdIHVVvYVgidCEB4R6eFNZQnu-Z2IGDC)
 
+Note also [scheduling poll](https://ocdhost.sandcats.io:6080/shared/CNz2rHcFUmNjw0bLfOKJBBNZnsA-rVPoygxXRKP9T9W) started Jan 7.
+
 background: [Reviving Sandstorm](https://groups.google.com/forum/#!topic/sandstorm-dev/cVPH014H2iY) thread starting Nov 29 2019
