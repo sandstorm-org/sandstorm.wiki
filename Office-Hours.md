@@ -10,3 +10,5 @@ Occasional opportunities to talk about what's going on around sandstorm these da
 Note also [scheduling poll](https://ocdhost.sandcats.io:6080/shared/CNz2rHcFUmNjw0bLfOKJBBNZnsA-rVPoygxXRKP9T9W) started Jan 7.
 
 background: [Reviving Sandstorm](https://groups.google.com/forum/#!topic/sandstorm-dev/cVPH014H2iY) thread starting Nov 29 2019
+
+ref: [#sandstorm IRC logs](https://freenode.irclog.whitequark.org/sandstorm/), [sandstorm community](https://sandstorm.io/community)
