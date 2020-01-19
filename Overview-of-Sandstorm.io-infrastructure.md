@@ -1,0 +1,1 @@
+This is a rough outline / description of how the sandstorm.io website and associated assets are hosted / deployed. 
