@@ -1,5 +1,7 @@
 Occasional opportunities to talk about what's going on around sandstorm these days.
 
+- Jan 26
+  - [shared notes](https://constellation.sandcats.io/shared/CzWmjkzbHg1XCtbrdoa56grcdj6b5GqjV60va39vjtt)
 - Jan 19
   - [shared notes](https://constellation.sandcats.io/shared/bw3m8R-BJxJlHIlZdOl5AVElQanKf7UyfksCUWzDYrl) 
 - Jan 12
