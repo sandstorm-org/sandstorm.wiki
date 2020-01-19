@@ -1,6 +1,8 @@
 Occasional opportunities to talk about what's going on around sandstorm these days.
 
- - Jan 12
+- Jan 19
+  - [shared notes](https://constellation.sandcats.io/shared/bw3m8R-BJxJlHIlZdOl5AVElQanKf7UyfksCUWzDYrl) 
+- Jan 12
    - [shared notes](https://thelibrary.sandcats.io/shared/a_hEwyla7rpdbiWILx8dt2Fic0onwR0MiADA08YTHnT)
  - [Office Hours: Sun 5 January 2020 2pm (EST)](https://groups.google.com/forum/#!topic/sandstorm-dev/pC3jIqyCbo8) to sandstorm-dev
    - [shared notes](https://constellation.sandcats.io/shared/mJNhZoZM5s1XS0AVhApMGTy2W4wYqhzztCDJUReFZpE)
