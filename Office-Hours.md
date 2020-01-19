@@ -1,7 +1,20 @@
-Occasional opportunities to talk about what's going on around sandstorm these days.
+Currently our weekly office hour chats happen every Sunday at 2pm est, but we will likely move to an alternating Sunday/Weeknight cadence in the next few weeks.
 
-- Jan 26
-  - [shared notes](https://constellation.sandcats.io/shared/CzWmjkzbHg1XCtbrdoa56grcdj6b5GqjV60va39vjtt)
+## Next Meeting
+
+Our next meeting will be Sunday 26 January 2020, 2pm est 
+
+[Collaborative Agenda](https://constellation.sandcats.io/shared/CzWmjkzbHg1XCtbrdoa56grcdj6b5GqjV60va39vjtt)
+
+
+## Access information:
+Video link: https://meet.jit.si/sandstorm-officehours
+
+Dial-in: +1.512.402.2718
+PIN: 2507 5754 58#
+
+
+## Previous Meetings
 - Jan 19
   - [shared notes](https://constellation.sandcats.io/shared/bw3m8R-BJxJlHIlZdOl5AVElQanKf7UyfksCUWzDYrl) 
 - Jan 12
