@@ -1,1 +1,2 @@
 This is a rough outline / description of how the sandstorm.io website and associated assets are hosted / deployed. 
+ * docs.sandstorm.io is hosted out of a gitweb-pages grain on alpha.sandstorm.io , owend by paulproteus@
