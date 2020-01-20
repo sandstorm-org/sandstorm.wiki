@@ -6,6 +6,10 @@ Our next meeting will be Sunday 26 January 2020, 2pm est
 
 [Collaborative Agenda](https://constellation.sandcats.io/shared/CzWmjkzbHg1XCtbrdoa56grcdj6b5GqjV60va39vjtt)
 
+## Weekday schedule?
+
+Supposing we alternate between Sunday afternoon and a weekday evening, which weekday evening times work for you? 
+[weekday schedule poll](https://dckc-madmode.sandcats.io/shared/mO3168ZMSZX1RlSWlSo8CS6Q6PDObqCxCazHeLnZg4K)
 
 ## Access information:
 Video link: https://meet.jit.si/sandstorm-officehours
