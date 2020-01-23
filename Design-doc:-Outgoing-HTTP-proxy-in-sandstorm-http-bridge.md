@@ -10,9 +10,10 @@ sandstorm-http-bridge should expose an HTTP proxy back to the app which it can u
    * Invoke arbitrary Cap'n Proto APIs using JSON-over-HTTP. We will define a set of Cap'n Proto annotations which can be applied to a Cap'n Proto schema file to describe how the interface should look as a JSON-HTTP interface.
    * Make external unauthenticated HTTP requests, given the proper capabilities.
    * Perform simulated OAuth handshakes to external services like Google, Dropbox, etc. in order to then make external authenticated HTTP requests.
-###Simulated OAuth
 
-We will simulate OAuth handshakes for well-known services like Google, Github, Dropbox, etc., so that an app which interacts with these services need not change its server-side code. The client-side code will need to change to replace the OAuth request redirect with a powerbox request, which should be an easy substitution. The "request token" returned by the powerbox request (after \url{https://github.com/sandstorm-io/sandstorm/pull/1892} is applied) is equivalent to an "authorization code" as returned by an OAuth request.
+### Simulated OAuth
+
+We will simulate OAuth handshakes for well-known services like Google, Github, Dropbox, etc., so that an app which interacts with these services need not change its server-side code. The client-side code will need to change to replace the OAuth request redirect with a powerbox request, which should be an easy substitution. The "request token" returned by the powerbox request (after <https://github.com/sandstorm-io/sandstorm/pull/1892> is applied) is equivalent to an "authorization code" as returned by an OAuth request.
 
 On the server, the app will attempt to exchange the authorization code for an access token by contacting the service's OAuth endpoint. The HTTP proxy will intercept this request and instead call SessionContext.claimRequest(). The "access token" returned is actually a SturdyRef for a WebSession. In cases where a "refresh token" is requested, we'll use the same token -- Sandstorm does not have any equivalent of a refresh token but it doesn't really matter.
 
@@ -30,7 +31,8 @@ Regular outbound HTTP requests may be proxied through the bridge with the follow
    * If the request has an "Authorization: bearer" header: The token is assumed to be a SturdyRef. It is restored and treated as a WebSession capability. This capability is cached for a short time to be reused in future requests with the same token. This path is intended to be used in conjunction with simulated OAuth to obtain the token.
    * If no authorization header: http-bridge maintains a table mapping hostnames to SturdyRefs. The app must pre-initialize this table from powerbox requests; we can't perform a request automatically because we don't know what session to associate it with.
        * TODO: Unclear if maintaining this table is actually a benefit, or if it's easy enough to just tell the apps to send the Authorization header. This table would be ambient authority which is not great.
-###capnp-json bridge
+
+### capnp-json bridge
 
 If the authorization header specifies a SturdyRef for a non-WebSession capability, the capability's interface is automatically converted to a REST-like interface. (Note: For this to be automatic, we need to add dynamic introspection to the Cap'n Proto protocol, which should not be too hard.)
 
@@ -59,11 +61,12 @@ Note that certain capabilities are automatically mapped at special-cased hostnam
 
    * sandstorm: SandstormApi capability
    * http-bridge: SandstormHttpBridge capability
+
 ### MVP
 
 To support basic app-to-app powerbox with HTTP APIs, we need:
 
 
-   * http://http-bridge/session/<id> -- SessionContext corresponding to session ID. Pipeline-friendly.
+   * `http://http-bridge/session/<id>` -- SessionContext corresponding to session ID. Pipeline-friendly.
        * /claim -- claimRequest(), produces a SturdyRef / access token.
    * Treat all bearer tokens as ApiSession SturdyRefs.
