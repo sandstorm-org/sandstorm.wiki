@@ -19,6 +19,8 @@ PIN: 2507 5754 58#
 
 
 ## Previous Meetings
+- Jan 26
+  - [shared notes](https://constellation.sandcats.io/shared/H10_IHM3b1AzW9ZrTc60JMQmiHin0HI6nSDj3W4smJT)
 - Jan 19
   - [shared notes](https://constellation.sandcats.io/shared/bw3m8R-BJxJlHIlZdOl5AVElQanKf7UyfksCUWzDYrl) 
 - Jan 12
