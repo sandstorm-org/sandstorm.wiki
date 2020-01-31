@@ -2,9 +2,9 @@ Currently our weekly office hour chats happen every Sunday at 2pm est, but we wi
 
 ## Next Meeting
 
-Our next meeting will be Sunday 26 January 2020, 2pm est 
+Our next meeting will be Sunday 2 Feb 2020, 2pm est 
 
-[Collaborative Agenda](https://constellation.sandcats.io/shared/CzWmjkzbHg1XCtbrdoa56grcdj6b5GqjV60va39vjtt)
+[Collaborative Agenda](https://constellation.sandcats.io/shared/iMxgWxb9Lgu5yz73UgLQ3z5EGDQxxFcFEoZ1eTEcacw)
 
 ## Weekday schedule?
 
