@@ -1,25 +1,12 @@
-We are moving to an alternating Sunday/Weeknight cadence over the next few weeks.
+We hold regular Office Hour meetings on an alternating Sunday/Weeknight cadence. 
 
-Proposed/tentative dates are:
-
-February 
-* Tuesday 4th
-* Sunday 9th
-* Tuesday 18th
-* Sunday 23rd
-
-March 
-* Tuesday 3rd
-* Sunday 8th
-* Tuesday 17th
-* Sunday 22nd
-
+At the end of March we will evaluate how this schedule is working for us.
 
 ## Next Meeting
 
-Our next meeting will be Tuesday 4 Feb 2020, 9pm est, 8pm central.
+Our next meeting will be Sunday 9 February 2020, 2pm est, 1pm central.
 
-[Collaborative Agenda](https://constellation.sandcats.io/shared/Tu-k8DZsXj_9a_a_tSWTt9lQz11JG3p_V1WWjl8gCeA)
+Collaborative Agenda: https://constellation.sandcats.io/shared/xrVv988qgtEmcAPPTz5h_HgdJrQsfuGj9DL3q6ARC4O
 
 ## Access information:
 Video link: https://meet.jit.si/sandstorm-officehours
@@ -27,7 +14,23 @@ Video link: https://meet.jit.si/sandstorm-officehours
 Dial-in: +1.512.402.2718
 PIN: 2507 5754 58#
 
+## Upcoming meeting dates
+
+February 
+* Sunday 9th at 2pm est, 1pm central
+* Tuesday 18th at 9pm est, 8pm central
+* Sunday 23rd at 2pm est, 1pm central
+
+March 
+* Tuesday 3rd at 9pm est, 8pm central
+* Sunday 8th at 2pm est, 1pm central
+* Tuesday 17th at 9pm est, 8pm central
+* Sunday 22nd at 2pm est, 1pm central
+
+
 ## Previous Meetings
+- Feb 4
+  - [shared notes](https://constellation.sandcats.io/shared/Tu-k8DZsXj_9a_a_tSWTt9lQz11JG3p_V1WWjl8gCeA)
 - Feb 2
   - [shared notes](https://constellation.sandcats.io/shared/iMxgWxb9Lgu5yz73UgLQ3z5EGDQxxFcFEoZ1eTEcacw)
 - Jan 26
