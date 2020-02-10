@@ -7,7 +7,7 @@ List of pain-points encountered on the way to getting Sandstorm to self-host the
 * Chat service, preferably with a good migration from IRC (matrix / synapse?)
   * Where does RocketChat fall short? --@elimisteve
 
-### Wish List
+# Wish List
 
 ### Web Apps
 
