@@ -21,3 +21,6 @@ How can we add as many new web apps as possible to Sandstorm, thereby making it 
     - Juju charms?
     - Dockerfiles?
     - Kubernetes YAML config files?
+
+#### Market/app analytics
+ - Would be nice to easily see which apps use which software packages at which versions. E.g. what in the market runs apache? What on my server runs this particular vulnerable version of nginx?
