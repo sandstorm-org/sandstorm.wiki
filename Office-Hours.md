@@ -4,9 +4,9 @@ At the end of March we will evaluate how this schedule is working for us.
 
 ## Next Meeting
 
-Our next meeting will be Tuesday 18 February 2020, 9pm est, 8pm central.
+Our next meeting will be Sunday 23 February 2020, 2pm est, 1pm central.
 
-Collaborative Agenda: https://constellation.sandcats.io/shared/r2Dl1fmzceddVGAx-OH6swMczVVNROiDq0nVauMJCjx
+Collaborative Agenda: https://constellation.sandcats.io/shared/iH6ObowDEzVQY38KtzOf61_5Ezz5iSuGbFpJJvO-uUj
 
 ## Access information:
 Video link: https://meet.jit.si/sandstorm-officehours
@@ -17,7 +17,6 @@ PIN: 2507 5754 58#
 ## Upcoming meeting dates
 
 February 
-* Tuesday 18th at 9pm est, 8pm central
 * Sunday 23rd at 2pm est, 1pm central
 
 March 
@@ -28,6 +27,9 @@ March
 
 
 ## Previous Meetings
+
+- Feb 18
+  - [shared notes](https://constellation.sandcats.io/shared/r2Dl1fmzceddVGAx-OH6swMczVVNROiDq0nVauMJCjx)
 - Feb 9
   - [shared notes](https://constellation.sandcats.io/shared/xrVv988qgtEmcAPPTz5h_HgdJrQsfuGj9DL3q6ARC4O)
 - Feb 4
