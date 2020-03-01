@@ -4,7 +4,7 @@ At the end of March we will evaluate how this schedule is working for us.
 
 ## Next Meeting
 
-Our next meeting will be Tuesday March 2020, 9pm est, 8pm central.
+Our next meeting will be Tuesday 3 March 2020, 9pm est, 8pm central.
 
 Collaborative Agenda: https://thelibrary.sandcats.io/shared/0BeFzB5hYQezJcBTJzz_BnfLDyJE7I6NZ3MJyn8Nbwy
 
