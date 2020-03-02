@@ -1,5 +1,4 @@
-**Pages**
-* [[Home]]
+**[[Home]]**
 * [[Get Involved]]
 * [[Office Hours]]
 * [[Code of Conduct]]
