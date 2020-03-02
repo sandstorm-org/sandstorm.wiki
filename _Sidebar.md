@@ -1,16 +1,19 @@
 **Pages**
-* [[Code of Conduct]] 
-* [[English language style guide]]
-* [[Get Involved]] 
-* [[Giving credit to other open source projects]]
-* [[Home]] 
-* [[How to approve/review apps for the app market]]
-* [[Meetup event checklist]]
-* [[Places to give a talk]]
-* [[Pull Request   Code Review Procedure]] 
-* [[Sandstorm Talks]] 
-* [[Speaker Kit Lightning Talk]] 
-* [[Spring 2015 Sandstorm Usability Research]] 
+* [[Home]]
+* [[Get Involved]]
+* [[Office Hours]]
+* [[Code of Conduct]]
+
+**Code Contribution**
 * [[Testing]] 
+* [[Pull Request   Code Review Procedure]] 
 * [[Using the Vagrantfile]]
+* [[How to approve/review apps for the app market]]
+* [[Giving credit to other open source projects]]
+
+**Giving Talks**
+* [[Sandstorm Talks]] 
+* [[Places to give a talk]]
+* [[Speaker Kit Lightning Talk]] 
+
 
