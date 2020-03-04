@@ -24,7 +24,7 @@ Looking in `/etc/apache2/apache2.conf`, we see:
 
     DefaultRuntimeDir ${APACHE_RUN_DIR}
 
-[Looking this up](https://askubuntu.com/questions/927355/ubuntu-apache2-defaultruntimedir-must-be-a-valid-directory-absolute-or-relative) (and also confirmed if you browse `/etc/apache2/apache2.conf`), we need to source `/etc/apache2/envvars` to give us APACHE_RUN_DIR:
+[Looking this up](https://askubuntu.com/questions/927355/ubuntu-apache2-defaultruntimedir-must-be-a-valid-directory-absolute-or-relative) (and also confirmed if you browse `/etc/apache2/apache2.conf`), we need to source `/etc/apache2/envvars` to give us `APACHE_RUN_DIR`:
 
     source /etc/apache2/envvars
     /usr/sbin/apache2 -D FOREGROUND -D NO_DETACH
@@ -37,7 +37,7 @@ Looking in `/etc/apache2/envvars`, we see:
 
     if [ "${APACHE_CONFDIR##/etc/apache2-}" != "${APACHE_CONFDIR}" ] ; then
 
-The way APACHE_CONFDIR works was a bit confusing so I just set it to an empty string and echoed $APACHE_RUN_DIR to see how it would be set:
+The way `APACHE_CONFDIR` works was a bit confusing so I just set it to an empty string and echoed `$APACHE_RUN_DIR` to see how it would be set:
 
     export APACHE_CONFDIR=""
     source /etc/apache2/envvars
@@ -49,6 +49,6 @@ And I get:
     APACHE_RUN_DIR /var/run/apache2
     apache2: Syntax error on line 80 of /etc/apache2/apache2.conf: DefaultRuntimeDir must be a valid directory, absolute or relative to ServerRoot
 
-Looks sort of like I'm back where I started, but at least DefaultRuntimeDir is probably set given that APACHE_RUN_DIR is set. Maybe we need to set ServerRoot properly next.
+Looks sort of like I'm back where I started, but at least `DefaultRuntimeDir` is probably set given that `APACHE_RUN_DIR` is set. Maybe we need to set `ServerRoot` properly next.
 
 But that's as far as I got.
