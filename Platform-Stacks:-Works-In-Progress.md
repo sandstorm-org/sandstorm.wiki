@@ -20,11 +20,11 @@ This gives me the following error:
 
     apache2: Syntax error on line 80 of /etc/apache2/apache2.conf: DefaultRuntimeDir must be a valid directory, absolute or relative to ServerRoot
 
-Looking in /etc/apache2/apache2.conf, we see:
+Looking in `/etc/apache2/apache2.conf`, we see:
 
     DefaultRuntimeDir ${APACHE_RUN_DIR}
 
-[Looking this up](https://askubuntu.com/questions/927355/ubuntu-apache2-defaultruntimedir-must-be-a-valid-directory-absolute-or-relative) (and also confirmed if you browse /etc/apache2/apache2.conf), we need to source /etc/apache2/envvars to give us APACHE_RUN_DIR:
+[Looking this up](https://askubuntu.com/questions/927355/ubuntu-apache2-defaultruntimedir-must-be-a-valid-directory-absolute-or-relative) (and also confirmed if you browse `/etc/apache2/apache2.conf`), we need to source `/etc/apache2/envvars` to give us APACHE_RUN_DIR:
 
     source /etc/apache2/envvars
     /usr/sbin/apache2 -D FOREGROUND -D NO_DETACH
@@ -33,7 +33,7 @@ This gives us the following error:
 
     /etc/apache2/envvars: line 7: APACHE_CONFDIR: unbound variable
 
-Looking in /etc/apache2/envvars, we see:
+Looking in `/etc/apache2/envvars`, we see:
 
     if [ "${APACHE_CONFDIR##/etc/apache2-}" != "${APACHE_CONFDIR}" ] ; then
 
