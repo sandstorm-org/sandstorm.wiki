@@ -5,6 +5,7 @@ Welcome to the Sandstorm wiki!
 The Sandstorm community has been working on a revival, and our coordination is taking place in a few different places.
 
 * [Milestones](https://github.com/sandstorm-io/sandstorm/milestones) - a high level overview of our upcoming high level goals, each of which can contain multiple Github Issues.
+* [Wekan Board](https://alpha.sandstorm.io/shared/cJxClvW9w9Ch_zpHRLGEkNQYDXd2bTpHtp-L9GgYbar) with status and notes on certain tasks. (We may need better clarification how this relates to Github Issues)
 * [Office Hours](https://github.com/sandstorm-io/sandstorm/wiki/Office-Hours) - We virtually meet every week, and we take notes on our meetings.
 * (and possible more to be added soon...)
 
