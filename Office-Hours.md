@@ -1,7 +1,5 @@
 We hold regular Office Hour meetings on an alternating Sunday/Weeknight cadence. 
 
-At the end of March we will evaluate how this schedule is working for us.
-
 ## Next Meeting
 
 Our next meeting will be Tuesday 14 April 2020, 9pm est, 8pm central
@@ -14,13 +12,15 @@ Video link: https://meet.jit.si/sandstorm-officehours
 Dial-in: +1.512.402.2718
 PIN: 2507 5754 58#
 
-## Upcoming meeting dates
+## Upcoming Meeting Dates
 
 April
 
+* Tuesday April 14th, 9pm eastern/8pm central
+* Sunday April 19th, 2pm eastern/1pm central
+* Tuesday April 28th, 9pm eastern/8pm central
 
-
-## Meeting Notes
+## Previous Meeting Notes
 
 * [April 5, 2020](https://github.com/sandstorm-io/sandstorm/wiki/Office-hour-notes:-2020.04.05)
 * [March 31, 2020](https://github.com/sandstorm-io/sandstorm/wiki/Office-hour-notes:-2020.03.31)
