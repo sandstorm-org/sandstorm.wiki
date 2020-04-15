@@ -37,4 +37,4 @@ April
 * [January 19, 2020](https://github.com/sandstorm-io/sandstorm/wiki/Office-hour-notes:-2020.01.19)
 * [January 12, 2020](https://github.com/sandstorm-io/sandstorm/wiki/Office-hour-notes:-2020.01.12)
 * [January 5, 2020](https://github.com/sandstorm-io/sandstorm/wiki/Office-hour-notes:-2020.01.05)
-* [January 31, 2019](https://github.com/sandstorm-io/sandstorm/wiki/Office-hour-notes:-2019.12.31)
+* [December 31, 2019](https://github.com/sandstorm-io/sandstorm/wiki/Office-hour-notes:-2019.12.31)
