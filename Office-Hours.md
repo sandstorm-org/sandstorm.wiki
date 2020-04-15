@@ -16,12 +16,12 @@ PIN: 2507 5754 58#
 
 April
 
-* Tuesday April 14th, 9pm eastern/8pm central
 * Sunday April 19th, 2pm eastern/1pm central
 * Tuesday April 28th, 9pm eastern/8pm central
 
 ## Previous Meeting Notes
 
+* [April 14, 2020](https://github.com/sandstorm-io/sandstorm/wiki/Office-hour-notes:-2020.04.14)
 * [April 5, 2020](https://github.com/sandstorm-io/sandstorm/wiki/Office-hour-notes:-2020.04.05)
 * [March 31, 2020](https://github.com/sandstorm-io/sandstorm/wiki/Office-hour-notes:-2020.03.31)
 * [March 22, 2020](https://github.com/sandstorm-io/sandstorm/wiki/Office-hour-notes:-2020.03.22)
