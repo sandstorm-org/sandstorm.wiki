@@ -2,9 +2,9 @@ We hold regular Office Hour meetings on an alternating Sunday/Weeknight cadence.
 
 ## Next Meeting
 
-Our next meeting will be Tuesday 14 April 2020, 9pm est, 8pm central
+Our next meeting will be Sunday 19 April 2020, 2pm eastern, 1pm central
 
-Collaborative Agenda: https://thelibrary.sandcats.io/shared/aEdijum0F98J8psA7pAcVfi2QlDujwflBEqVkuFT27u
+Collaborative Agenda: https://thelibrary.sandcats.io/shared/TuQxXTBRfnwxxzih_T3hqKVWyzeyZAeYSb0r7uxG7Sy
 
 ## Access information:
 Video link: https://meet.jit.si/sandstorm-officehours
