@@ -2,9 +2,9 @@ We hold regular Office Hour meetings on an alternating Sunday/Weeknight cadence.
 
 ## Next Meeting
 
-Our next meeting will be Sunday 19 April 2020, 2pm eastern, 1pm central
+Our next meeting will be Tuesday April 28th, 9pm eastern/8pm central
 
-Collaborative Agenda: https://thelibrary.sandcats.io/shared/TuQxXTBRfnwxxzih_T3hqKVWyzeyZAeYSb0r7uxG7Sy
+Collaborative Agenda: https://thelibrary.sandcats.io/shared/UqNzJisxUqhpRfVO3g5SCjQtDdEtmY0OFble91yG_zA
 
 ## Access information:
 Video link: https://meet.jit.si/sandstorm-officehours
@@ -16,11 +16,11 @@ PIN: 2507 5754 58#
 
 April
 
-* Sunday April 19th, 2pm eastern/1pm central
 * Tuesday April 28th, 9pm eastern/8pm central
 
 ## Previous Meeting Notes
 
+* [April 19, 2020](https://github.com/sandstorm-io/sandstorm/wiki/Office-hour-notes:-2020.04.19)
 * [April 14, 2020](https://github.com/sandstorm-io/sandstorm/wiki/Office-hour-notes:-2020.04.14)
 * [April 5, 2020](https://github.com/sandstorm-io/sandstorm/wiki/Office-hour-notes:-2020.04.05)
 * [March 31, 2020](https://github.com/sandstorm-io/sandstorm/wiki/Office-hour-notes:-2020.03.31)
