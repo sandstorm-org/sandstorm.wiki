@@ -9,6 +9,9 @@ According to [db.js](https://github.com/sandstorm-io/sandstorm/blob/v0.262/shell
 // concert with Sandstorm through the postMessage API, which allows it to do things like prompt for
 // login.
 ```
+
+Note that there's still an iframe wrapping a session-specific `ui-*` subdomain. It's just that the iframe is full-screen, so the outer sandstorm UI is hidden from the screen.
+
 ## Creating a standalone grain
 1. From the sandstorm ui, request a webkey with the permissions you want exposed to the world.
 1. The webkey ends with an authentication token, after the `#`. Copy it to your clipboard.
