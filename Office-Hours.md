@@ -4,7 +4,7 @@ We hold regular Office Hour meetings on an alternating Sunday/Weeknight cadence.
 
 Our next meeting will be Tuesday May 26th, 9pm eastern/8pm central.
 
-Collaborative Agenda: https://thelibrary.sandcats.io/shared/WOtInaIAikgRzEst4E5G_9KYmhRkeYKa9xnVQktmXHM
+Collaborative Agenda: https://danielkrol.sandcats.io/shared/X1gGgmIE9fyOuZmZ7Rl3-jKrVOvbm7lOMViRMEbYGh2
 
 ## Access information:
 
