@@ -15,13 +15,15 @@ PIN: 2507 5754 58#
 
 ## Upcoming Meeting Dates
 
-May
+June
 
-* Tuesday May 26th, 9pm eastern/8pm central
-* Sunday May 31st, 2pm eastern/1pm central
+* Tuesday June 9th, 9pm eastern/8pm central
+* Sunday June 14th, 2pm eastern/1pm central
 
 ## Previous Meeting Notes
 
+* [May 17, 2020](https://github.com/sandstorm-io/sandstorm/wiki/Office-hour-notes:-2020.05.26)
+* [May 17, 2020](https://github.com/sandstorm-io/sandstorm/wiki/Office-hour-notes:-2020.05.31)
 * [May 17, 2020](https://github.com/sandstorm-io/sandstorm/wiki/Office-hour-notes:-2020.05.17)
 * [May 12, 2020](https://github.com/sandstorm-io/sandstorm/wiki/Office-hour-notes:-2020.05.12)
 * [May 3, 2020](https://github.com/sandstorm-io/sandstorm/wiki/Office-hour-notes:-2020.05.03)
