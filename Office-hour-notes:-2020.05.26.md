@@ -1,22 +1,41 @@
-# Sandstorm Office Hours
+Sandstorm Office Hours
+===
 
-## Attendees
+### Sunday 5 April 2020 at 2pm eastern, 1pm central
 
-* Daniel Krol
+Video link: https://meet.jit.si/sandstorm-officehours
+
+Dial-in: +1.512.402.2718 
+PIN: 2507 5754 58#
+
+[Previous meeting notes](https://github.com/sandstorm-io/sandstorm/wiki/Office-Hours).
+
+---
+
+# Attendees
+
+* Ian Denhardt
 * Adam Bliss
 
 ## Agenda
 
-* How to run a meeting without Ian
 * What is everyone working on?
 
 # Notes
 
-## What are we working on
-
-### Dan
-* Poked at developing Sandstorm admin a bit more. Getting a little closer to figuring it out. Meteor is still a bit strange to understand but I can appreciate it.
+## What are we working on?
 
 ### Adam
-* Still hacking on my userspace pty library (https://github.com/abliss/upty)
-    * A library that can give apps shell access to their grain if they want.
+
+- PTY LD_PRELOAD thing.
+    - Making progress, need to wire up line discipline stuff from gvisor
+
+### Ian
+
+- DND app progress
+- Calendar app progress
+- Filesystem LD_PRELOAD progress
+- TTRSS update
+
+
+## Next Meeting
