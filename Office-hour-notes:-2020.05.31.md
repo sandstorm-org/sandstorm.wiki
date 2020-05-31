@@ -18,5 +18,5 @@
 * Poked at developing Sandstorm admin a bit more. Getting a little closer to figuring it out. Meteor is still a bit strange to understand but I can appreciate it.
 
 ### Adam
-* Still hacking on my userspace pty library (https://github.com/abliss/upty)
-    * A library that can give apps shell access to their grain if they want.
+* Still hacking on my userspace pty library (https://github.com/abliss/upty). Now has line discipline; next is ioctls
+    * A library that can give apps terminal access to their grain if they want.
