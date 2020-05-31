@@ -1,7 +1,7 @@
 Sandstorm Office Hours
 ===
 
-### Sunday 5 April 2020 at 2pm eastern, 1pm central
+### Tuesday 26 May 2020 at 9pm eastern, 8pm central
 
 Video link: https://meet.jit.si/sandstorm-officehours
 
