@@ -1,4 +1,4 @@
-We hold regular Office Hour meetings on an alternating Sunday/Weeknight cadence.
+We hold regular Office Hour meetings on an alternating Sunday/Tuesday cadence.
 
 ## Next Meeting
 
