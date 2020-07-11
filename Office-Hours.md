@@ -2,9 +2,9 @@ We hold regular Office Hour meetings on an alternating Sunday/Weeknight cadence.
 
 ## Next Meeting
 
-Our next meeting will be Sunday June 28th, 2pm eastern/1pm central.
+Our next meeting will be Sunday July 12th, 2pm eastern/1pm central.
 
-Collaborative Agenda: https://thelibrary.sandcats.io/shared/SR0mYgg_jbz1hMy1ZeeTNL6hzKHW3NDuERnsJhMbDRT
+Collaborative Agenda: https://danielkrol.sandcats.io/shared/AMKv3rl_GbIWI3U01gKjx4WJW3lde4I-PltF6V86r2N
 
 ## Access information:
 
@@ -15,9 +15,11 @@ PIN: 2507 5754 58#
 
 ## Upcoming Meeting Dates
 
-June
+July
 
-* Sunday June 28th, 2pm eastern/1pm central
+* Sunday June 12th, 2pm eastern/1pm central
+* Tuesday July 21th, 9pm eastern/8pm central
+* Sunday June 26th, 2pm eastern/1pm central
 
 ## Previous Meeting Notes
 
