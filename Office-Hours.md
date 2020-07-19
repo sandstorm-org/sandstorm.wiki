@@ -17,9 +17,9 @@ PIN: 2507 5754 58#
 
 July
 
-* Sunday June 12th, 2pm eastern/1pm central
+* Sunday July 12th, 2pm eastern/1pm central
 * Tuesday July 21th, 9pm eastern/8pm central
-* Sunday June 26th, 2pm eastern/1pm central
+* Sunday July 26th, 2pm eastern/1pm central
 
 ## Previous Meeting Notes
 
