@@ -17,7 +17,6 @@ PIN: 2507 5754 58#
 
 July
 
-* Sunday July 12th, 2pm eastern/1pm central
 * Tuesday July 21th, 9pm eastern/8pm central
 * Sunday July 26th, 2pm eastern/1pm central
 
