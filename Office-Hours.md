@@ -2,9 +2,9 @@ We hold regular Office Hour meetings on an alternating Sunday/Tuesday cadence.
 
 ## Next Meeting
 
-Our next meeting will be ~Sunday July 12th, 2pm eastern/1pm central~.
+Our next meeting will be Tuesday July 21th, 9pm eastern/8pm central.
 
-Collaborative Agenda: TBD
+Collaborative Agenda: https://danielkrol.sandcats.io/shared/sOGHe9VEd6rgPOXdYvP-wlPt5mv1NBet2o8Yl1Xis9G
 
 ## Access information:
 
