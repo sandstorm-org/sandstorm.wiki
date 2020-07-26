@@ -2,10 +2,9 @@ We hold regular Office Hour meetings on an alternating Sunday/Tuesday cadence.
 
 ## Next Meeting
 
-Our next meeting will be Tuesday July 21th, 9pm eastern/8pm central.
+Our next meeting will be Tuesday July 28th, 2pm eastern/1pm central.
 
-Collaborative Agenda: https://danielkrol.sandcats.io/shared/sOGHe9VEd6rgPOXdYvP-wlPt5mv1NBet2o8Yl1Xis9G
-
+Collaborative Agenda: https://thelibrary.sandcats.io/shared/gBb4IxesuweW86DjztBHLeNn70oTApFMx-x90IeYuHb
 ## Access information:
 
 Video link: https://meet.jit.si/sandstorm-officehours
