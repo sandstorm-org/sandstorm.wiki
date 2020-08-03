@@ -24,6 +24,7 @@ August
 ## Previous Meeting Notes
 
 * [July 26, 2020](https://github.com/sandstorm-io/sandstorm/wiki/Office-hour-notes:-2020.07.26)
+* [July 21, 2020](https://github.com/sandstorm-io/sandstorm/wiki/Office-hour-notes:-2020.07.21)
 * [July 12, 2020](https://github.com/sandstorm-io/sandstorm/wiki/Office-hour-notes:-2020.07.12)
 * [June 28, 2020](https://github.com/sandstorm-io/sandstorm/wiki/Office-hour-notes:-2020.06.28)
 * [June 23, 2020](https://github.com/sandstorm-io/sandstorm/wiki/Office-hour-notes:-2020.06.23)
