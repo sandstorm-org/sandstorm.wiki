@@ -2,9 +2,10 @@ We hold regular Office Hour meetings on an alternating Sunday/Tuesday cadence.
 
 ## Next Meeting
 
-Our next meeting will be Tuesday August 4th, 9pm eastern/8pm central.
+Our next meeting will be Sunday August 9th, 2pm eastern/1pm central.
 
-Collaborative Agenda: https://thelibrary.sandcats.io/shared/jBsO3T8iyx-d0iiJHTzzLVHjXSCYhdd4Ht7COfQnPLW
+Collaborative Agenda: https://thelibrary.sandcats.io/shared/WhnROgreUN951dtalGHHLKhYSvvpj_W_pJ8nSPxdzKB
+
 ## Access information:
 
 Video link: https://meet.jit.si/sandstorm-officehours
@@ -16,13 +17,13 @@ PIN: 2507 5754 58#
 
 August
 
-* Tuesday August 4h, 9pm eastern/8pm central
 * Sunday August 9th, 2pm eastern/1pm central
 * Tuesday August 18th, 9pm eastern/8pm central
 * Sunday August 23rd, 2pm eastern/1pm central
 
 ## Previous Meeting Notes
 
+* [August 4, 2020](https://github.com/sandstorm-io/sandstorm/wiki/Office-hour-notes:-2020.08.04)
 * [July 26, 2020](https://github.com/sandstorm-io/sandstorm/wiki/Office-hour-notes:-2020.07.26)
 * [July 21, 2020](https://github.com/sandstorm-io/sandstorm/wiki/Office-hour-notes:-2020.07.21)
 * [July 12, 2020](https://github.com/sandstorm-io/sandstorm/wiki/Office-hour-notes:-2020.07.12)
