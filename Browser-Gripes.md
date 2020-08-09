@@ -6,4 +6,4 @@ The security model of Sandstorm is pretty different from the web in general. Bro
 ## Mobile specific
 1. [No non-persistent notifications](https://stackoverflow.com/questions/31512504/html5-notification-not-working-in-mobile-chrome)
 ## Brainstorming
-1. Broader support of weblinks (maybe similar to text fragment links?)
+1. Broader support of webkeys in urls (maybe similar to text fragment links?)
