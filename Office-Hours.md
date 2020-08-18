@@ -2,9 +2,9 @@ We hold regular Office Hour meetings on an alternating Sunday/Tuesday cadence.
 
 ## Next Meeting
 
-Our next meeting will be Sunday August 9th, 2pm eastern/1pm central.
+Our next meeting will be Tuesday August 18th, 9pm eastern/8pm central.
 
-Collaborative Agenda: https://thelibrary.sandcats.io/shared/WhnROgreUN951dtalGHHLKhYSvvpj_W_pJ8nSPxdzKB
+Collaborative Agenda: https://thelibrary.sandcats.io/shared/RBxsxoBE8E_zGGPKM3M9RpNVH0wfpfvgtoeiC3nKk-t
 
 ## Access information:
 
@@ -17,7 +17,6 @@ PIN: 2507 5754 58#
 
 August
 
-* Sunday August 9th, 2pm eastern/1pm central
 * Tuesday August 18th, 9pm eastern/8pm central
 * Sunday August 23rd, 2pm eastern/1pm central
 
