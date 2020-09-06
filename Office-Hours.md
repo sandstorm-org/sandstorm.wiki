@@ -4,7 +4,7 @@ We hold regular Office Hour meetings on an alternating Sunday/Tuesday cadence.
 
 Our next meeting will be Sunday September 6th, 2pm eastern/1pm central.
 
-Collaborative Agenda: 
+Collaborative Agenda: https://danielkrol.sandcats.io/shared/OHFH7SXG7RhrQf8W8R16dyt64LIABSrMxOIQzpKRMP0
 
 ## Access information:
 
