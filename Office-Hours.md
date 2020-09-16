@@ -17,7 +17,6 @@ PIN: 2507 5754 58#
 
 September
 
-* Sunday September 20th, 2pm eastern/1pm central
 * Tuesday September 29th, 9pm eastern/8pm central
 
 ## Previous Meeting Notes
