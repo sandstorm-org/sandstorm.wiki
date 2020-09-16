@@ -4,7 +4,7 @@ We hold regular Office Hour meetings on an alternating Sunday/Tuesday cadence.
 
 Our next meeting will be Sunday September 20th, 2pm eastern/1pm central.
 
-Collaborative Agenda: (link tbd)
+Collaborative Agenda: https://thelibrary.sandcats.io/shared/DhXrIiU3wUkG3YMrPOVq7F78XOVK1TXwAB11RcPcZmf
 
 ## Access information:
 
