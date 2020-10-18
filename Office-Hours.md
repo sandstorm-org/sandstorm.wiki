@@ -2,9 +2,9 @@ We hold regular Office Hour meetings on an alternating Sunday/Tuesday cadence.
 
 ## Next Meeting
 
-Our next meeting will be Sunday September 20th, 2pm eastern/1pm central.
+Our next meeting will be Sunday October 18th, 2pm eastern/1pm central.
 
-Collaborative Agenda: https://thelibrary.sandcats.io/shared/DhXrIiU3wUkG3YMrPOVq7F78XOVK1TXwAB11RcPcZmf
+Collaborative Agenda: https://thelibrary.sandcats.io/shared/9Ah1nUzsVgrl44Z6mrVUrT-nfTldqutURTZCwP5uHrc
 
 ## Access information:
 
@@ -14,10 +14,6 @@ Dial-in: +1.512.402.2718
 PIN: 2507 5754 58#
 
 ## Upcoming Meeting Dates
-
-September
-
-* Tuesday September 29th, 9pm eastern/8pm central
 
 ## Previous Meeting Notes
 
