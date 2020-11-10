@@ -2,9 +2,9 @@ We hold regular Office Hour meetings on an alternating Sunday/Tuesday cadence.
 
 ## Next Meeting
 
-Our next meeting will be Sunday October 18th, 2pm eastern/1pm central.
+Our next meeting will be Tuesday November 10th, 9pm eastern/8pm central.
 
-Collaborative Agenda: https://thelibrary.sandcats.io/shared/9Ah1nUzsVgrl44Z6mrVUrT-nfTldqutURTZCwP5uHrc
+Collaborative Agenda: https://thelibrary.sandcats.io/shared/J6vXm6te0YyWOM7sghG0ir7u_VkRTMbTsQy5BcJQi5z
 
 ## Access information:
 
