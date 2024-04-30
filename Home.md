@@ -2,7 +2,7 @@ Welcome to the Sandstorm wiki!
 
 # Roadmap
 
-The Sandstorm community has been working on a revival, and our coordination is taking place in a few different places. We need to spend some time to clearly represent the state of things here and on our website. Generally speaking, we could use help.
+The Sandstorm community has been working on a revival, and our coordination is taking place in a few different places. We need to spend some time to clearly represent the state of things here and on our website. Generally speaking, we'd love for you to join. The project can use all the help it can get from interested people.
 
 A few key things to note: Kenton, the originator of the Sandstorm project, has [handed off the project](https://sandstorm.io/news/2024-01-14-move-to-sandstorm-org) to members of the community. We're taking it from here, and the site for the community project is now [sandstorm.org](https://sandstorm.org).
 
