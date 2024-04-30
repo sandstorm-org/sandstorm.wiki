@@ -8,7 +8,7 @@ The Sandstorm community has been working on a revival, and our coordination is t
 * [Our blog](https://sandstorm.org/news/) is a good place to get up to date with major events.
   * Also see [Kenton's announcement](https://sandstorm.io/news/2024-01-14-move-to-sandstorm-org) about handing off the project to the community.
 * [Our Mastodon](https://floss.social/@sandstorm) is a good place to stay up to date with minor events.
-* [Mailing list and Matrix](https://sandstorm.org/community) for support, app development news, etc. Note that we have both a User group and a Developer group.
+* [Mailing list and Matrix](https://sandstorm.org/community) for support, app development news, etc. Note that we now have both User group and Developer group mailing lists.
 * [Office Hours](https://github.com/sandstorm-io/sandstorm/wiki/Office-Hours) - We virtually meet every week, and we take notes on our meetings. Join our mailing list or Matrix to find out how to attend.
 * [Milestones](https://github.com/sandstorm-io/sandstorm/milestones) - a high level overview of our upcoming high level goals, each of which can contain multiple Github Issues.
   * As of May 2024, our roadmap is not well reflected in this list of Milestones. For now, connect with our community.
