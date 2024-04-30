@@ -1,21 +1,8 @@
-We hold regular Office Hour meetings on an alternating Sunday/Tuesday cadence.
+We hold regular Sandstorm Community Meetings on Jitsi, on Wednesday evenings at 9PM Central time USA. We post meeting reminders and instructions to join on our Sandstorm User Group mailing list and our Matrix chat: https://sandstorm.org/community
 
-## Next Meeting
+## Previous Meeting Notes (2019-2020)
 
-Our next meeting will be Tuesday November 10th, 9pm eastern/8pm central.
-
-Collaborative Agenda: https://thelibrary.sandcats.io/shared/J6vXm6te0YyWOM7sghG0ir7u_VkRTMbTsQy5BcJQi5z
-
-## Access information:
-
-Video link: https://meet.jit.si/sandstorm-officehours
-
-Dial-in: +1.512.402.2718
-PIN: 2507 5754 58#
-
-## Upcoming Meeting Dates
-
-## Previous Meeting Notes
+At one point we archived our meetings on Github. Now we archive them elsewhere (link to this will be given with jitsi instructions).
 
 * [September 15, 2020](https://github.com/sandstorm-io/sandstorm/wiki/Office-hour-notes:-2020.09.15)
 * [September 6, 2020](https://github.com/sandstorm-io/sandstorm/wiki/Office-hour-notes:-2020.09.06)
