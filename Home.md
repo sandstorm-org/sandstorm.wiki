@@ -2,8 +2,9 @@ Welcome to the Sandstorm wiki!
 
 # Roadmap
 
-The Sandstorm community has been working on a revival, and our coordination is taking place in a few different places. We are migrating the site from sandstorm.io to [sandstorm.org](https://sandstorm.org).
+The Sandstorm community has been working on a revival, and our coordination is taking place in a few different places.
 
+* [Our new domain, sandstorm.org](https://sandstorm.org) - We are migrating things off of sandstorm.io.
 * [Our blog](https://sandstorm.org/news/) is a good place to get up to date with major events.
   * Also see [Kenton's announcement](https://sandstorm.io/news/2024-01-14-move-to-sandstorm-org) about handing off the project to the community.
 * [Our Mastodon](https://floss.social/@sandstorm) is a good place to stay up to date with minor events.
