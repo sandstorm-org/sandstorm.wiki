@@ -2,11 +2,10 @@ Welcome to the Sandstorm wiki!
 
 # Roadmap
 
-The Sandstorm community has been working on a revival, and our coordination is taking place in a few different places. We need to spend some time to clearly represent the state of things here and on our website. Generally speaking, we'd love for you to join. The project can use all the help it can get from interested people.
-
-A few key things to note: Kenton, the originator of the Sandstorm project, has [handed off the project](https://sandstorm.io/news/2024-01-14-move-to-sandstorm-org) to members of the community. We're taking it from here, and the site for the community project is now [sandstorm.org](https://sandstorm.org), though some things will depend on the old sandstorm.io domain as we migrate over.
+The Sandstorm community has been working on a revival, and our coordination is taking place in a few different places. We are migrating the site from sandstorm.io to [sandstorm.org](https://sandstorm.org).
 
 * [Our blog](https://sandstorm.org/news/) is a good place to get up to date with major events.
+  * Also see [Kenton's announcement](https://sandstorm.io/news/2024-01-14-move-to-sandstorm-org) about handing off the project to the community.
 * [Our Mastodon](https://floss.social/@sandstorm) is a good place to stay up to date with minor events.
 * [Mailing list and Matrix](https://sandstorm.org/community) for support, app development news, etc. Note that we have both a User group and a Developer group.
 * [Office Hours](https://github.com/sandstorm-io/sandstorm/wiki/Office-Hours) - We virtually meet every week, and we take notes on our meetings. Join our mailing list or Matrix to find out how to attend.
