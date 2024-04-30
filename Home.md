@@ -4,7 +4,7 @@ Welcome to the Sandstorm wiki!
 
 The Sandstorm community has been working on a revival, and our coordination is taking place in a few different places. We need to spend some time to clearly represent the state of things here and on our website. Generally speaking, we'd love for you to join. The project can use all the help it can get from interested people.
 
-A few key things to note: Kenton, the originator of the Sandstorm project, has [handed off the project](https://sandstorm.io/news/2024-01-14-move-to-sandstorm-org) to members of the community. We're taking it from here, and the site for the community project is now [sandstorm.org](https://sandstorm.org).
+A few key things to note: Kenton, the originator of the Sandstorm project, has [handed off the project](https://sandstorm.io/news/2024-01-14-move-to-sandstorm-org) to members of the community. We're taking it from here, and the site for the community project is now [sandstorm.org](https://sandstorm.org), though some things will depend on the old sandstorm.io domain as we migrate over.
 
 * [Our blog](https://sandstorm.org/news/) is a good place to get up to date with major events.
 * [Our Mastodon](https://floss.social/@sandstorm) is a good place to stay up to date with minor events.
@@ -21,6 +21,11 @@ Various resources for users and developers
 
 * [docs.sandstorm.io](https://docs.sandstorm.io/) contains documentation on how to **use**, **develop apps** for, or **administer** Sandstorm.
 * To edit the docs, submit pull requests to the `docs` folder in the [main Sandstorm repo](https://github.com/sandstorm-io/sandstorm). Preview docs changes by running [mkdocs](http://www.mkdocs.org/) on your computer. Read the [docs on the docs](https://github.com/sandstorm-io/sandstorm/tree/master/docs) for more info.
+
+## App development
+
+* Again, our docs are a great place to start for basic app development. We recommended [Vagrant-based development](https://docs.sandstorm.io/en/latest/vagrant-spk/packaging-tutorial/), but [raw packaging](https://docs.sandstorm.io/en/latest/developing/raw-packaging-guide/) is available if your needs differ (such as QubesOS where Vagrant isn't an option).
+* [[Graveyard of App Ideas]] - apps that have been abandoned, but which may be useful for future app developers. Maybe they want to pick up where someone left off. Maybe they got a certain database to run that could be useful for a totally different project. Etc.
 
 ## How to contribute to Sandstorm core
 
