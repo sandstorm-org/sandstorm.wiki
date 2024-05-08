@@ -1,6 +1,6 @@
 We hold regular Sandstorm Community Meetings on Jitsi, Wednesday evenings at 9PM Central time USA. We post meeting reminders and instructions to join on our Sandstorm User Group mailing list and our Matrix chat: https://sandstorm.org/community
 
-## Previous Meeting Notes (2019-2020)
+## Previous Meeting Notes ("Office Hours" 2019-2020)
 
 At one point we archived our meetings on Github. Now we archive them elsewhere (link to this will be given with jitsi instructions).
 
