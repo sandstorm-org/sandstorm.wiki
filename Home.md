@@ -25,7 +25,7 @@ Various resources for users and developers
 ## App development
 
 * Again, our docs are a great place to start for basic app development. We recommended [Vagrant-based development](https://docs.sandstorm.io/en/latest/vagrant-spk/packaging-tutorial/), but [raw packaging](https://docs.sandstorm.io/en/latest/developing/raw-packaging-guide/) is available if your needs differ (such as QubesOS where Vagrant isn't an option).
-* [[Graveyard of App Ideas]] - apps that have been abandoned, but which may be useful for future app developers. Maybe they want to pick up where someone left off. Maybe they got a certain database to run that could be useful for a totally different project. Etc.
+* [[App Scrap Yard]] - apps that have been abandoned, but which may be useful for future app developers. Maybe they want to pick up where someone left off. Maybe they got a certain database to run that could be useful for a totally different project. Etc.
 
 ## How to contribute to Sandstorm core
 
