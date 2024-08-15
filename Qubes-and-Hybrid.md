@@ -40,8 +40,8 @@ Here's the real secret. It tripped me up a lot trying to go back and forth betwe
 So I recommend putting your project in your home directory as usual. Can you symlink `/opt/app` to your repo? Turns out Sandstorm doesn't like that. What you can do instead is something called a [bind mount](https://unix.stackexchange.com/questions/198590/what-is-a-bind-mount).
 
 ```
-ls /opt/app/ || sudo mkdir /opt/app
-ls /opt/app/.sandstorm || sudo mount --bind /home/user/my-cool-app /opt/app
+sudo mkdir /opt/app
+sudo mount --bind /home/user/my-cool-app /opt/app
 ```
 
 Again, run this every time you start up.
