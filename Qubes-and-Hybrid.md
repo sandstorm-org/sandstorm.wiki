@@ -23,7 +23,7 @@ sudo su user
 spk dev
 ```
 
-:shrug: At this point you'll start a new shell with your same user, but you'll have the `sandstorm` group.
+:shrug: At this point you'll start a new shell with your same user, but you'll have the `sandstorm` group. (You may need this for other commands as well, I forget.)
 
 # Hybrid
 
