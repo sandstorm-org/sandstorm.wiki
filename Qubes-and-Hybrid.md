@@ -19,11 +19,8 @@ sudo usermod -a -G sandstorm user
 Now, for whatever reason your Qubes VM won't have the user's group associations with Sandstorm on a normal bash session (if someone can fix this please put it in here! and maybe in a more current version of Qubes they fix it?). So you'll get an error if you try to run `spk dev`. To fix this, do:
 
 ```
-> spk dev
-(error)
-> sudo su user
-> spk dev
-(success)
+sudo su user
+spk dev
 ```
 
 :shrug: At this point you'll start a new shell with your same user, but you'll have the `sandstorm` group.
