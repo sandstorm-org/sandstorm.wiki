@@ -45,9 +45,9 @@ ls /opt/app/.sandstorm || sudo mount --bind /home/user/my-cool-app /opt/app
 
 Again, run this every time you start up.
 
-## A startup script
+# A startup script
 
-Putting it all together you might want a startup script that looks something like this:
+Putting the Qubes and Hybrid concerns all together you might want a startup script that looks something like this:
 
 ```
 #!/bin/bash
