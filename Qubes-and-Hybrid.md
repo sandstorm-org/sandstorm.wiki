@@ -68,4 +68,4 @@ cd /opt/app/.sandstorm/
 sudo setup.sh
 ```
 
-Note that I tried to make it idempotent so that it could be re-run after any changes to setup. (You might add build if that has sudo stuff in there as well).
+Note that I tried to make it idempotent so that it could be re-run after any changes to `setup.sh`. (You might add build if that has sudo stuff in there as well).
