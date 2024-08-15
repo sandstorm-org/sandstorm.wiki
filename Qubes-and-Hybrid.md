@@ -1,5 +1,3 @@
-_TODO look at Hockeypuck app, there may be more to glean from that_
-
 This guide is for two different concerns which intersect: Developing Sandstorm apps on QubesOS, and creating SPK (raw) apps that can _also_ be built with Vagrant SPK. I can't guarantee this will be everything you need to do. You may need to play around with it. But it'll take care of a lot of what will go wrong.
 
 Given popular demand they can be separated. Dan the author does both at once, so in the interest of time he made one guide. **Please be careful** if you're doing raw development on something other than a dedicated Qubes VM, since it alters your system. I wrote this guide with a dedicated Qubes VM in mind.
