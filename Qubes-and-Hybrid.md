@@ -64,7 +64,8 @@ sudo usermod -a -G sandstorm user
 ls /opt/app/ || sudo mkdir /opt/app
 ls /opt/app/.sandstorm || sudo mount --bind /home/user/my-cool-app /opt/app
 
-sudo /opt/app/.sandstorm/setup.sh
+cd /opt/app/.sandstorm/
+sudo setup.sh
 ```
 
 Note that I tried to make it idempotent so that it could be re-run after any changes to setup. (You might add build if that has sudo stuff in there as well).
