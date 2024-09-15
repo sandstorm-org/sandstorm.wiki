@@ -31,7 +31,7 @@ You might want to start by bootstrapping a Vagrant-SPK project. Maybe even on an
 
 Vagrant SPK has a handful of scripts and config files under `.sandstorm/` directory.
 
-`Vagrantfile` specifies the OS and other Vagrant stuff. As the comments in the file says, you shouldn't edit it. However for your SPK setup, you should probably make sure to have the same version of Debian on the system you're developing on (such as your Qubes VM).
+`Vagrantfile` specifies the OS and other Vagrant stuff. As the comments in the file says, you shouldn't edit it. However for your SPK setup, you should probably make sure to have the same version of Debian on the system you're developing on (such as your Qubes VM) as the one mentioned in this file.
 
 `build.sh` and `sudo setup.sh` are run automatically by Vagrant SPK during the build process. When developing with SPK, assuming you set everything up correctly (particularly paths, mentioned below), you can just run them manually. Put all your setup and dependencies etc into these files, so that it works for Vagrant SPK developers as well. Qubes users: just keep in mind that if they install anything on the system, you'll have to run this every time you start up your VM.
 
