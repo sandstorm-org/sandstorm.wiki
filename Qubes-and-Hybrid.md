@@ -44,6 +44,12 @@ sudo mount --bind /home/user/my-cool-app /opt/app
 
 Again, run this every time you start up.
 
+## User
+
+I think that the user account name when building (not running) under Vagrant is `vagrant`. This can be used to your advantage for the rare case where you need to do something special in one case and not the other. Best of course to minimize such things.
+
+Just make sure your `spk` environment doesn't _happen_ to also use a username `vagrant`. (Again in Qubes it'll be `user` so you're set).
+
 # A startup script
 
 Putting the Qubes and Hybrid concerns all together you might want a startup script that looks something like this:
