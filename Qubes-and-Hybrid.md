@@ -29,7 +29,13 @@ You might want to start by bootstrapping a Vagrant-SPK project. Maybe even on an
 
 ## Scripts
 
-With Vagrant SPK you have your four scripts. `global-setup.sh` installs the OS and other Vagrant stuff. For your hybrid setup, your only concern here should be that you have the same version of Debian on the system you're developing on (such as your Qubes VM). `build.sh` and `sudo setup.sh` can be run manually. Just keep in mind that if they install anything on the system, you'll have to run this every time you start up your VM. `launch.sh` is straightforward as usual so long as you have the paths set up properly below.
+Vagrant SPK has a handful of scripts and config files under `.sandstorm/` directory.
+
+`Vagrantfile` specifies the OS and other Vagrant stuff. As the comments in the file says, you shouldn't edit it. However for your SPK setup, you should probably make sure to have the same version of Debian on the system you're developing on (such as your Qubes VM).
+
+`build.sh` and `sudo setup.sh` are run automatically by Vagrant SPK during the build process. When developing with SPK, assuming you set everything up correctly (particularly paths, mentioned below), you can just run them manually. Put all your setup and dependencies etc into these files, so that it works for Vagrant SPK developers as well. Qubes users: just keep in mind that if they install anything on the system, you'll have to run this every time you start up your VM.
+
+`launch.sh`, `sandstorm-pkgdef.capnp`, and `sandstorm-files.list` also work straightforwardly, again so long as you have the paths set up properly below.
 
 ## Paths
 
@@ -48,7 +54,7 @@ Again, run this every time you start up.
 
 I think that the user account name when building (not running) under Vagrant is `vagrant`. This can be used to your advantage for the rare case where you need to do something special in one case and not the other. Best of course to minimize such things.
 
-Just make sure your `spk` environment doesn't _happen_ to also use a username `vagrant`. (Again in Qubes it'll be `user` so you're set).
+Just make sure your SPK environment doesn't _happen_ to also use a username `vagrant`. (Again in Qubes it'll be `user` so you're set).
 
 # A startup script
 
