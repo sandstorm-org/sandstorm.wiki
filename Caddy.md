@@ -109,7 +109,7 @@ my-app&
 # Caddy saves certs and admin-API generated configs in the home
 # directory. We don't care about either of these things.
 FAKE_CADDY_HOME=/tmp/fake-caddy-home
-mkdir $FAKE_CADDY_HOME
+mkdir -p $FAKE_CADDY_HOME
 
 # Don't export the fake HOME; only apply it to caddy.
 # By default caddy looks for `Caddyfile` in the current directory, but
