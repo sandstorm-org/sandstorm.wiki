@@ -98,7 +98,9 @@ my-app&
 FAKE_CADDY_HOME=/tmp/fake-caddy-home
 mkdir $FAKE_CADDY_HOME
 
-# Don't export the fake HOME; only apply it to caddy
+# Don't export the fake HOME; only apply it to caddy.
+# By default caddy looks for `Caddyfile` in the current directory, but
+# we are currently in /opt/app so we pass it in explicitly.
 HOME=$FAKE_CADDY_HOME caddy run --config .sandstorm/Caddyfile
 
 exit 0
