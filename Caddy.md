@@ -48,7 +48,7 @@ Here's a basic `Caddyfile` that works for Sandstorm:
 	}
 
 	# `handle_path` will trip the prefix. (if you don't want this, use `handle`)
-	# Ex: /static/cat.png -> /cat.png
+	# Ex: /static/img/cat.png -> /img/cat.png
 	handle_path /static/* {
 		file_server {
 			# Ex: /img/cat.png -> /opt/app/static/img/cat.png
