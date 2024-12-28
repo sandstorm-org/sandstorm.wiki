@@ -79,6 +79,31 @@ A few things that I'm unsure of related to this (that I would like to sort out a
 
 ## `launcher.sh`
 
+```
+#!/bin/bash
+set -euo pipefail
+
+# App configs go here
+
+# Set your app to work on port 8081. How it is done depends on your
+# app of course, but in our example we'll pretend that it's an
+# environmental variable.
+export MY_APP_PORT=8081
+
+cd /opt/app
+my-app&
+
+# Caddy saves certs and admin-API generated configs in the home
+# directory. We don't care about either of these things.
+FAKE_CADDY_HOME=/tmp/fake-caddy-home
+mkdir $FAKE_CADDY_HOME
+
+# Don't export the fake HOME; only apply it to caddy
+HOME=$FAKE_CADDY_HOME caddy run --config .sandstorm/Caddyfile
+
+exit 0
+```
+
 You'll see above that Caddy lets you change the config via an admin API. By default it saves the config to a file in the user directory's config directory. This is one of the reasons for the 
 
 ALso saving certs.
