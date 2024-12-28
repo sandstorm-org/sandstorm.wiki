@@ -20,7 +20,7 @@ If you want a more updated version, you can look at options [here](https://caddy
 
 ## `Caddyfile`
 
-For Sandstorm, we will configure Caddy with what's called a `Caddyfile`. (Other config options offered by Caddy include an admin json API [for some reason] and mere command line options for common use cases)
+For Sandstorm, we will configure Caddy with what's called a `Caddyfile` (though Caddy offers a couple other options for configuration).
 
 Here's a basic `Caddyfile` that works for Sandstorm:
 ```
