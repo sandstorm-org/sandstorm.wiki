@@ -6,10 +6,6 @@ Batteries include very useful things like load balancing. That sounds like overk
 
 Caddy is known for being "fast enough" but not quite as fast as Nginx. This is no problem for Sandstorm. Easy is what we're going for, even for developers.
 
-# Vagrant-SPK
-
-If we decide that it's useful, we can update `vagrant-spk` to use this instead of Nginx.
-
 # Installation
 
 You can install in `setup.sh` like Nginx:
@@ -53,6 +49,12 @@ You'll see above that Caddy lets you change the config via an admin API. By defa
 ALso saving certs.
 
 # Future ideas
+
+## Vagrant-SPK
+
+If we decide that it's useful, we can update `vagrant-spk` to use this instead of Nginx.
+
+## Turning off "persist"
 
 One global option we could add is turning off "persisting" configs.
 
