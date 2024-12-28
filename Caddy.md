@@ -47,31 +47,7 @@ Here's a basic `Caddyfile` that works for Sandstorm:
 		level error
 	}
 
-	#
-	# Some example path handling. For more details (including the order of evaluation/precedence) see:
-	#
-	# https://caddyserver.com/docs/caddyfile/directives/handle
-	# https://caddyserver.com/docs/caddyfile/directives/handle_path
-	# https://caddyserver.com/docs/caddyfile/directives/rewrite
-	# https://caddyserver.com/docs/caddyfile/directives/uri
-	#
-
-	# `handle` will handle urls that match
-	handle /admin/* {
-		# `rewrite` will alter the incoming url
-		# (For more advanced path editing, see `uri`)
-		#
-		# Ex: /admin/home -> /app/admin/home
-		rewrite * /app/{uri}
-	}
-
-	# `handle_path` is like handle except that it strips the prefix
-	# Ex: /run/doc -> /doc
-	handle_path /run/* {
-		# Ex: /doc -> /app/doc
-		rewrite * /app/{uri}
-	}
-
+	# `handle_path` will trip the prefix. (if you don't want this, use `handle`)
 	# Ex: /static/images/cat.png -> /images/cat.png
 	handle_path /static/* {
 		file_server {
@@ -83,14 +59,6 @@ Here's a basic `Caddyfile` that works for Sandstorm:
 		}
 	}
 
-	# Reject all paths we did not handle
-	handle {
-		respond 404
-	}
-
-	# If we don't hit the file_server or 404, we pass the request to our app.
-	# Any `uri`, `rewrite`, or `handle_path` modifications to the path will
-	# apply here.
 	reverse_proxy :8081 {
 		# See: https://caddyserver.com/docs/caddyfile/directives/reverse_proxy#load-balancing
 		
@@ -109,6 +77,8 @@ Here's a basic `Caddyfile` that works for Sandstorm:
 ```
 
 Again, for your specific needs, you will likely want to consult the [documentiation](https://caddyserver.com/docs/).
+
+We saw [handle](https://caddyserver.com/docs/caddyfile/directives/handle), [handle_path](https://caddyserver.com/docs/caddyfile/directives/handle_path), [file_server](https://caddyserver.com/docs/caddyfile/directives/file_server), and [reverse_proxy](https://caddyserver.com/docs/caddyfile/directives/reverse_proxy) here. I also recommend checking out these path editing directives: [rewrite](https://caddyserver.com/docs/caddyfile/directives/rewrite) and [uri](https://caddyserver.com/docs/caddyfile/directives/uri). From my recollection of playing with paths in Nginx, this was a lot simpler. But, it was a while ago so I could be wrong.
 
 For this example, we will place the `Caddyfile` in the `.sandstorm` directory, but you can put it anywhere.
 
