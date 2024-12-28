@@ -31,7 +31,7 @@ Here's a basic `Caddyfile` that works for Sandstorm:
 	auto_https off
 
 	# The admin API would let you edit this config over http (!) at localhost:2019.
-	# Sandstorm presumably wouldn't allow outside requests to hit it, but why risk it.
+	# Sandstorm presumably wouldn't allow outside requests to hit it, but why add the risk?
 	admin off
 }
 
