@@ -20,7 +20,7 @@ If you want a more updated version, you can look at options [here](https://caddy
 
 ## `Caddyfile`
 
-Caddy offers a few options for configuration. For Sandstorm, we will use a file called `Caddyfile`.
+Caddy offers a few options for configuration. For Sandstorm, we will use what's called a `Caddyfile`.
 
 Here's a basic `Caddyfile` that works for Sandstorm:
 ```
