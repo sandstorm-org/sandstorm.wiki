@@ -74,7 +74,7 @@ Here's a basic `Caddyfile` that works for Sandstorm:
 }
 ```
 
-Again, for your specific needs, you will likely want to consult the [documentiation](https://caddyserver.com/docs/). In particular I recommend checking out these path editing directives: [rewrite](https://caddyserver.com/docs/caddyfile/directives/rewrite) and [uri](https://caddyserver.com/docs/caddyfile/directives/uri). I could be recalling my struggles with Nginx wrong, but I think Caddy was a lot easier to understand here.
+Again, for your specific needs, you will likely want to consult the [documentiation](https://caddyserver.com/docs/). I could be recalling my struggles with Nginx wrong, but I think Caddy was a lot easier to understand with path editing directives in particular: [rewrite](https://caddyserver.com/docs/caddyfile/directives/rewrite) and [uri](https://caddyserver.com/docs/caddyfile/directives/uri)
 
 ### TODO: `:8080` questions
 
