@@ -87,7 +87,7 @@ A few things that I'm unsure of related to this (that I would like to sort out a
 
 Like with Nginx, we start the app on the port that Caddy expects, we run the app in the background, and we run Caddy in the foreground.
 
-However, unlike with Nginx, we have _no need to have a retry loop_ to wait for the app to start before starting Caddy. Caddy's built-in load balancer does this job for us!
+However, unlike with Nginx, we have _no need to have a retry loop_ to wait for the app to start before starting Caddy. We already told Caddy's built-in load balancer to do this job for us!
 
 For this example, we will place the `Caddyfile` in the `.sandstorm` directory, but you can put it anywhere.
 
