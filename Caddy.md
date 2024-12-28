@@ -78,8 +78,6 @@ Here's a basic `Caddyfile` that works for Sandstorm:
 
 Again, for your specific needs, you will likely want to consult the [documentiation](https://caddyserver.com/docs/). In particular I recommend checking out these path editing directives: [rewrite](https://caddyserver.com/docs/caddyfile/directives/rewrite) and [uri](https://caddyserver.com/docs/caddyfile/directives/uri). I could be recalling my struggles with Nginx wrong, but I think Caddy was a lot easier to understand here.
 
-For this example, we will place the `Caddyfile` in the `.sandstorm` directory, but you can put it anywhere.
-
 ### TODO: `:8080` questions
 
 A few things that I'm unsure of related to this (that I would like to sort out and remove from this doc)
@@ -90,7 +88,7 @@ A few things that I'm unsure of related to this (that I would like to sort out a
 
 ## `launcher.sh`
 
-As with Nginx, we start the app on the port that Caddy expects. We run the app in the background and run caddy in the foreground.
+As with Nginx, we start the app on the port that Caddy expects. We run the app in the background and run caddy in the foreground. For this example, we will place the `Caddyfile` in the `.sandstorm` directory, but you can put it anywhere.
 
 However, unlike with Nginx, we have _no need to have a retry loop_ to wait for the app to start before starting Caddy. Caddy's built-in load balancer does this job for us!
 
