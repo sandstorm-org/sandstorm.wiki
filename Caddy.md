@@ -76,9 +76,7 @@ Here's a basic `Caddyfile` that works for Sandstorm:
 }
 ```
 
-Again, for your specific needs, you will likely want to consult the [documentiation](https://caddyserver.com/docs/).
-
-We saw [handle](https://caddyserver.com/docs/caddyfile/directives/handle), [handle_path](https://caddyserver.com/docs/caddyfile/directives/handle_path), [file_server](https://caddyserver.com/docs/caddyfile/directives/file_server), and [reverse_proxy](https://caddyserver.com/docs/caddyfile/directives/reverse_proxy) here. I also recommend checking out these path editing directives: [rewrite](https://caddyserver.com/docs/caddyfile/directives/rewrite) and [uri](https://caddyserver.com/docs/caddyfile/directives/uri). From my recollection of playing with paths in Nginx, this was a lot simpler. But, it was a while ago so I could be wrong.
+Again, for your specific needs, you will likely want to consult the [documentiation](https://caddyserver.com/docs/). In particular I recommend checking out these path editing directives: [rewrite](https://caddyserver.com/docs/caddyfile/directives/rewrite) and [uri](https://caddyserver.com/docs/caddyfile/directives/uri). I could be recalling my struggles with Nginx wrong, but I think Caddy was a lot easier to understand here.
 
 For this example, we will place the `Caddyfile` in the `.sandstorm` directory, but you can put it anywhere.
 
