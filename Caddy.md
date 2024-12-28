@@ -40,7 +40,7 @@ Here's a basic `Caddyfile` that works for Sandstorm:
 
 Again, for your specific needs, you will likely want to consult the [documentiation](https://caddyserver.com/docs/).
 
-You can place the `Caddyfile` in the `.sandstorm` directory, or anywhere else. (Perhaps for vagrant we'll want it in the `service-configs` directory, but unlike Nginx I don't think we'll need a separate `mime.types` file)
+For this example, we will place the `Caddyfile` in the `.sandstorm` directory, but you can put it anywhere.
 
 ## `launcher.sh`
 
@@ -53,6 +53,8 @@ ALso saving certs.
 ## Vagrant-SPK
 
 If we decide that it's useful, we can update `vagrant-spk` to use this instead of Nginx.
+
+Perhaps we'll want the `Caddyfile` in the `service-configs` directory, but unlike Nginx I don't think we'll need a separate `mime.types` file.
 
 ## Turning off "persist"
 
