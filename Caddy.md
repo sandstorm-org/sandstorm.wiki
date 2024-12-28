@@ -80,7 +80,7 @@ Again, for your specific needs, you will likely want to consult the [documentiat
 
 A few things that I'm unsure of related to this (that I would like to sort out and remove from this doc)
 
-* It's not 100% clear to me why this is expecting http rather than https, but that is what we want and it's less verbose than http://:8080
+* It's not 100% clear to me why this clause applies to http rather than https, but that is what we want and it's less verbose than `http://:8080`.
 * If you put localhost:8080, the server will receive requests from Sandstorm, but the page does not show up in the browser. I guess `:8080` means `0.0.0.0:8080`, which I hope is safe.
 * All of these must be safe, it's Sandstorm, right?
 
