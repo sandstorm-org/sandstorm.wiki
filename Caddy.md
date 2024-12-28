@@ -52,24 +52,26 @@ Here's a basic `Caddyfile` that works for Sandstorm:
 	#
 	# https://caddyserver.com/docs/caddyfile/directives/handle
 	# https://caddyserver.com/docs/caddyfile/directives/handle_path
+	# https://caddyserver.com/docs/caddyfile/directives/rewrite
+	# https://caddyserver.com/docs/caddyfile/directives/uri
 	#
 
 	# `handle` will handle urls that match
 	handle /admin/* {
 		# `rewrite` will alter the incoming url
-		# Ex: /admin/home -> /app/special/admin/home
-		rewrite * /app/special/{uri}
+		# (For more advanced path editing, see `uri`)
+		#
+		# Ex: /admin/home -> /app/admin/home
+		rewrite * /app/{uri}
 	}
 
 	# `handle_path` is like handle except that it strips the prefix
-	# For more advanced path editing: https://caddyserver.com/docs/caddyfile/directives/uri
 	# Ex: /run/doc -> /doc
 	handle_path /run/* {
 		# Ex: /doc -> /app/doc
 		rewrite * /app/{uri}
 	}
 
-	# Handle paths handles a path and strips the prefix
 	# Ex: /static/images/cat.png -> /images/cat.png
 	handle_path /static/* {
 		file_server {
@@ -86,8 +88,9 @@ Here's a basic `Caddyfile` that works for Sandstorm:
 		respond 404
 	}
 
-	# If we don't hit the file_server, we pass the request to our app.
-	# Any `uri` or `rewrite` modifications to the path will apply here.
+	# If we don't hit the file_server or 404, we pass the request to our app.
+	# Any `uri`, `rewrite`, or `handle_path` modifications to the path will
+	# apply here.
 	reverse_proxy :8081 {
 		# See: https://caddyserver.com/docs/caddyfile/directives/reverse_proxy#load-balancing
 		
