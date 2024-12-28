@@ -87,12 +87,12 @@ However, unlike with Nginx, we have _no need to have a retry loop_ to wait for t
 #!/bin/bash
 set -euo pipefail
 
-# App configs go here
-
 # Set your app to work on port 8081. How it is done depends on your
 # app of course, but in our example we'll pretend that it's an
 # environmental variable.
 export MY_APP_PORT=8081
+
+# <Other app configs go here>
 
 cd /opt/app
 my-app&
