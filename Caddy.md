@@ -1,5 +1,3 @@
-# This is a WIP sorry for dust
-
 Caddy is a web server written in Go. It is known for being simple to install, and has batteries included. It won't hurt to look over the [documentiation](https://caddyserver.com/docs/) but here I'm going to give us a "quick start" as it pertains to Sandstorm. I will say that while I did have frustrations in the process of figuring this out, it was less than with Nginx.
 
 Batteries include very useful things like load balancing. That sounds like overkill but it's actually useful for us. They also include things like automatic HTTPS and Let's Encrypt, which are very cool but only get in our way for Sandstorm development, so we disable them.
