@@ -36,17 +36,54 @@ Here's a basic `Caddyfile` that works for Sandstorm:
 	# Sandstorm presumably wouldn't allow outside requests to hit it but who knows.
 	admin off
 }
+
+# This is a "site block" which handles requests to port :8080 (See ":8080 questions" below)
+:8080 {
+	log {
+		output stdout
+		format json
+
+		# If you want to log every request, remove this line or replace it with "level info"
+		level error
+	}
+
+	# our app
+	reverse_proxy :8081 {
+		# See: https://caddyserver.com/docs/caddyfile/directives/reverse_proxy#load-balancing
+		
+		# If Caddy starts before our app does, we want it to stall any incoming
+		# requests instead of returning an error. We can do this using Caddy's
+		# built-in load balancer (this may be overkill but it's a very simple
+		# solution).
+
+		# Retry for up to 5 seconds if the app hasn't started yet.
+		lb_try_duration 5s
+
+		# By default lb_try_interval is .250. To match 5 seconds we want 20 retries.
+		lb_retries 20
+	}
+}
 ```
 
 Again, for your specific needs, you will likely want to consult the [documentiation](https://caddyserver.com/docs/).
 
 For this example, we will place the `Caddyfile` in the `.sandstorm` directory, but you can put it anywhere.
 
+### :8080 questions
+
+A few things that I'm unsure of related to this (that I would like to sort out and remove from this doc)
+
+* It's not 100% clear to me why this is expecting http rather than https, but that is what we want and it's less verbose than http://:8080
+* If you put localhost:8080, the server will receive requests from Sandstorm, but the page does not show up in the browser
+* I hope omitting localhost is still safe.
+
 ## `launcher.sh`
 
 You'll see above that Caddy lets you change the config via an admin API. By default it saves the config to a file in the user directory's config directory. This is one of the reasons for the 
 
 ALso saving certs.
+
+Note that unlike with Nginx, we have no need to have a retry loop to wait for the app to start before starting Caddy. Caddy's built-in load balancer does this job for us.
 
 # Future ideas
 
