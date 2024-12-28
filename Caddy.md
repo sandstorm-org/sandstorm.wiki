@@ -106,10 +106,6 @@ HOME=$FAKE_CADDY_HOME caddy run --config .sandstorm/Caddyfile
 exit 0
 ```
 
-You'll see above that Caddy lets you change the config via an admin API. By default it saves the config to a file in the user directory's config directory. This is one of the reasons for the 
-
-ALso saving certs.
-
 Note that unlike with Nginx, we have no need to have a retry loop to wait for the app to start before starting Caddy. Caddy's built-in load balancer does this job for us.
 
 # Future ideas
