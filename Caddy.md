@@ -69,7 +69,7 @@ Again, for your specific needs, you will likely want to consult the [documentiat
 
 For this example, we will place the `Caddyfile` in the `.sandstorm` directory, but you can put it anywhere.
 
-### :8080 questions
+### TODO: `:8080` questions
 
 A few things that I'm unsure of related to this (that I would like to sort out and remove from this doc)
 
