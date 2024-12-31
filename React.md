@@ -32,7 +32,7 @@ var copyIframeURLToElement = function(event) {
 window.addEventListener("message", copyIframeURLToElement);
 ```
 
-It's basically the example code from the docs with a small difference: the original version calls `requestIframeURL` when the dom loads. For React, we need to wait for the component to load. We can do this with `useEffect`. Then put the `<frame>` tag within the `return` statement, and set the style using a particular syntax.
+It's basically the example code from the docs with a small difference: the original version calls `requestIframeURL` when the dom loads. For React, we need to wait for the component to load. We export `requestIframeURL`, and we can call it after the component loads with `useEffect`. We put the `<frame>` tag within the `return` statement, and set the style using a particular syntax (we can't just use a string like with HTML).
 
 In our component directory (let's say `components/MyComponents.jsx`):
 
