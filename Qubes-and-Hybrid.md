@@ -2,6 +2,8 @@ This guide is for two different concerns which intersect: Developing Sandstorm a
 
 Given popular demand they can be separated. Dan the author does both at once, so in the interest of time he made one guide. **Please be careful** if you're doing raw development on something other than a dedicated Qubes VM, since it alters your system. I wrote this guide with a dedicated Qubes VM in mind.
 
+If you're not familiar with raw packaging for Sandstorm, [start here](https://docs.sandstorm.io/en/latest/developing/raw-packaging-guide/).
+
 # Qubes
 
 One nice benefit of Qubes is that you can keep everything separate. As such you may consider creating a new VM for each Sandstorm project. Though, perhaps this isn't necessary if you use a normal AppVM which wipes the system (everything but home directory) for each restart anyway. I guess this is up to you.
