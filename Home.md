@@ -30,6 +30,7 @@ Various resources for users and developers
         * If you want to do raw packaging anyway, and you want vagrant users to be able to build your app.
 * [[App Scrap Yard]] - apps that have been abandoned, but which may be useful for future app developers. Maybe they want to pick up where someone left off. Maybe they got a certain database to run that could be useful for a totally different project. Etc.
 * [[Caddy]] - A web server we can use instead of Nginx for Sandstorm apps. Batteries included, simple and succinct configuration.
+* [[React]] - Tips for making and packaging Sandstorm apps with React. Integrating Sandstorm, etc.
 
 ## How to contribute to Sandstorm core
 
