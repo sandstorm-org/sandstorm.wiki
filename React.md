@@ -6,7 +6,7 @@ As of this writing it's only one but we could dump them all here.
 
 The instructions for [HTTP APIs](https://docs.sandstorm.io/en/latest/developing/http-apis/) shows how to make an "offer template", where you create a frame and Sandstorm fills it with a message that includes an API key for the user to copy. React apps are built in a special way. Components get loaded dynamically, sometimes `jsx` files are used instead of plain `js`. We'll make a couple adjustments to make it work.
 
-Start by making `sandstorm.jsx` in an appropriate place within the project:
+Start by making `sandstorm.jsx` in an appropriate place within the project. In our example we'll put it in the `app/` directory:
 
 ```
 export function requestIframeURL() {
@@ -32,14 +32,16 @@ var copyIframeURLToElement = function(event) {
 window.addEventListener("message", copyIframeURLToElement);
 ```
 
-It's basically the example code from the docs with a small difference: the original version calls `requestIframeURL` when the dom loads. For React, we need to wait for the component to load. We can do this with `useEffect`. Then put the `<frame>` tag within the `return` statement, and set the style using a particular syntax:
+It's basically the example code from the docs with a small difference: the original version calls `requestIframeURL` when the dom loads. For React, we need to wait for the component to load. We can do this with `useEffect`. Then put the `<frame>` tag within the `return` statement, and set the style using a particular syntax.
+
+In our component directory (let's say `components/MyComponents.jsx`):
 
 ```
 import { requestIframeURL } from "../app/sandstorm";
 
 ...
 
-const MyComponent = () => {
+const ExampleComponent = () => {
   useEffect(() => {
     requestIframeURL()
   })
