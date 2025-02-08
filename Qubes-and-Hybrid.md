@@ -35,7 +35,7 @@ Vagrant SPK has a handful of scripts and config files under `.sandstorm/` direct
 
 `Vagrantfile` specifies the OS and other Vagrant stuff. As the comments in the file says, you shouldn't edit it. However for your SPK setup, you should probably make sure to have the same version of Debian on the system you're developing on (such as your Qubes VM) as the one mentioned in this file.
 
-`build.sh` and `sudo setup.sh` are run automatically by Vagrant SPK during the build process. When developing with SPK, assuming you set everything up correctly (particularly paths, mentioned below), you can just run them manually. Put all your setup and dependencies etc into these files, so that it works for Vagrant SPK developers as well. Qubes users: just keep in mind that if these scripts install anything on the system, you'll have to run this every time you start up your VM.
+`bash build.sh` and `sudo bash setup.sh` are run automatically by Vagrant SPK during the build process. When developing with SPK, assuming you set everything up correctly (particularly paths, mentioned below), you can just run them manually. Put all your setup and dependencies etc into these files, so that it works for Vagrant SPK developers as well. Qubes users: just keep in mind that if these scripts install anything on the system, you'll have to run this every time you start up your VM.
 
 `launch.sh`, `sandstorm-pkgdef.capnp`, and `sandstorm-files.list` also work straightforwardly, again so long as you have the paths set up properly below.
 
@@ -77,7 +77,7 @@ ls /opt/app/ || sudo mkdir /opt/app
 ls /opt/app/.sandstorm || sudo mount --bind /home/user/my-cool-app /opt/app
 
 cd /opt/app/.sandstorm/
-sudo setup.sh
+sudo bash setup.sh
 ```
 
 Note that I tried to make it idempotent so that it could be re-run after any changes to `setup.sh`. (You might add build if that has sudo stuff in there as well).
