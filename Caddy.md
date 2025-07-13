@@ -85,7 +85,7 @@ A few things that I'm unsure of related to this (that I would like to sort out a
 
 ## `sandstorm-files.list`
 
-Among other things, Caddy seems to add `/etc/machine-id`. From a [quick look](https://superuser.com/questions/1214704/can-an-attacker-exploit-my-etc-machine-id) it seems that sharing this with the world is not ideal. We should look into what Caddy needs this for, and if we should consider generating a random one, either on app creation in rootfs, or on grain creation or startup (and making `/etc/machine-id` into a symlink).
+Among other things, Caddy seems to add `/etc/machine-id`. From a [quick look](https://superuser.com/questions/1214704/can-an-attacker-exploit-my-etc-machine-id) it seems that sharing this with the world is not ideal. We should look into what Caddy needs this for, and if we should consider generating a random one, either on app creation in rootfs, or on grain creation or startup (and making `/etc/machine-id` into a symlink). Or, maybe we can configure Caddy to not need it.
 
 ## `launcher.sh`
 
