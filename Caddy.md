@@ -83,6 +83,10 @@ A few things that I'm unsure of related to this (that I would like to sort out a
 * It's not 100% clear to me why this clause applies to http rather than https, but that is what we want and it's less verbose than `http://:8080`. If it's something that tends to be be finicky, maybe we should just recommend `http://8080` to avoid debugging problems.
 * If you put `localhost:8080` instead of `:8080`, the server will receive requests from Sandstorm (i.e. I can get log entries), but the page does not show up in the browser. I guess `:8080` means `0.0.0.0:8080`, which I hope is safe. (It must be safe, it's Sandstorm, right?)
 
+## `sandstorm-files.list`
+
+Among other things, Caddy seems to add `/etc/machine-id`. From a [quick look](https://superuser.com/questions/1214704/can-an-attacker-exploit-my-etc-machine-id) it seems that sharing this with the world is not ideal. We should look into what Caddy needs this for, and if we should consider generating a random one, either on app creation in rootfs, or on grain creation or startup (and making `/etc/machine-id` into a symlink).
+
 ## `launcher.sh`
 
 Like with Nginx, we start the app on the port that Caddy expects, we run the app in the background, and we run Caddy in the foreground.
